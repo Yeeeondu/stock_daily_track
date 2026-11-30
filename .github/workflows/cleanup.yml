@@ -1,0 +1,30 @@
+name: History cleanup
+# 쌓인 수정 이력을 비우고 현재 파일만 남긴다 (사이트 화면·데이터는 그대로).
+# 매달 1일 Claude 예약 작업이 실행한다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  squash:
+    concurrency:
+      group: daily-update   # 데이터 갱신과 겹치지 않게
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: 이력 정리 (현재 상태 하나의 커밋으로)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before=$(du -sh .git | cut -f1)
+          git checkout --orphan fresh
+          git add -A
+          git commit -q -m "기록 정리 $(date -u +%F) — 이전 이력 비움"
+          git push -f origin fresh:main
+          echo "정리 완료 (작업 전 로컬 .git: $before)"

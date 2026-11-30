@@ -1,0 +1,106 @@
+{
+  "lookback_days": 252,
+  "min_history_days": 240,
+  "rules": {
+    "high_require_up": true,
+    "high_require_bullish": true,
+    "low_require_down": true,
+    "low_require_bearish": true
+  },
+  "chart_days": 365,
+  "chunk_size": 200,
+  "sleep_sec": 2,
+  "jp_english_names": true,
+  "top_n": 50,
+  "us_min_mcap": 100000000.0,
+  "etf_min_days": 126,
+  "weekly_years": 5,
+  "cap_buckets_usd": [
+    10000000000.0,
+    1000000000.0,
+    100000000.0
+  ],
+  "etf_min_aum_krw": 1000000000000.0,
+  "etf_min_holdings": 10,
+  "etf_min_age_days": 183,
+  "top_n_by_market": {
+    "kr": 100
+  },
+  "ma_signals": {
+    "kr": {
+      "price": [
+        20,
+        60,
+        120
+      ],
+      "pairs": [
+        [
+          20,
+          60
+        ],
+        [
+          60,
+          120
+        ]
+      ],
+      "near_pct": 3,
+      "touch_pct": 1,
+      "signals": [
+        "up"
+      ]
+    },
+    "us": {
+      "price": [
+        20,
+        50,
+        200
+      ],
+      "pairs": [
+        [
+          20,
+          60
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          50,
+          200
+        ]
+      ],
+      "near_pct": 1,
+      "touch_pct": 1,
+      "signals": [
+        "up"
+      ]
+    },
+    "jp": {
+      "price": [
+        20,
+        50,
+        200
+      ],
+      "pairs": [
+        [
+          20,
+          60
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          50,
+          200
+        ]
+      ],
+      "near_pct": 1,
+      "touch_pct": 1,
+      "signals": [
+        "up"
+      ]
+    }
+  },
+  "ma_signal_charts": 5000
+}
