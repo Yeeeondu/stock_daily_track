@@ -1,7 +1,7 @@
 {
  "market": "us",
  "date": "2026-11-30",
- "generated_at": "2026-11-30T22:22:44+00:00",
+ "generated_at": "2026-12-01T10:53:34+00:00",
  "universe": 3937,
  "priced": 3904,
  "criteria": "상승·양봉 마감 · 장중 52주(252거래일) 고가 돌파",
@@ -43,13 +43,11 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 508877481,
+   "turnover": 509547198,
    "ref": 97.97,
    "ath": false,
    "since": "2018-02-01",
-   "rs": 99,
-   "per": null,
-   "psr": 441.94
+   "rs": 99
   },
   {
    "ticker": "LIND",
@@ -83,13 +81,11 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 551744472,
+   "turnover": 551745811,
    "ref": 38.85,
    "ath": true,
    "since": "2013-07-03",
-   "rs": 98,
-   "per": null,
-   "psr": 3.1
+   "rs": 98
   },
   {
    "ticker": "REPL",
@@ -114,9 +110,7 @@
    "ref": 23.54,
    "ath": false,
    "since": "2018-07-20",
-   "rs": 98,
-   "per": null,
-   "psr": null
+   "rs": 98
   },
   {
    "ticker": "KOD",
@@ -141,9 +135,7 @@
    "ref": 115.91,
    "ath": false,
    "since": "2018-10-04",
-   "rs": 99,
-   "per": null,
-   "psr": null
+   "rs": 99
   },
   {
    "ticker": "FENC",
@@ -168,9 +160,7 @@
    "ref": 13.85,
    "ath": false,
    "since": "2017-09-15",
-   "rs": 94,
-   "per": 481.0,
-   "psr": 7.68
+   "rs": 94
   },
   {
    "ticker": "ZIP",
@@ -195,9 +185,8 @@
    "ref": 6.72,
    "ath": false,
    "since": "2021-05-26",
-   "per": 12.7,
-   "rs": 98,
-   "psr": 1.01
+   "per": 12.1,
+   "rs": 98
   },
   {
    "ticker": "GTN",
@@ -222,9 +211,7 @@
    "ref": 6.44,
    "ath": false,
    "since": "2002-08-30",
-   "rs": 92,
-   "per": 20.7,
-   "psr": 0.18
+   "rs": 92
   },
   {
    "ticker": "BIP",
@@ -249,9 +236,7 @@
    "ref": 47.54,
    "ath": true,
    "since": "2008-01-10",
-   "rs": 88,
-   "per": 346.4,
-   "psr": 1.49
+   "rs": 88
   },
   {
    "ticker": "ACOG",
@@ -276,9 +261,7 @@
    "ref": 10.14,
    "ath": false,
    "since": "2024-11-12",
-   "rs": 93,
-   "per": null,
-   "psr": 11.13
+   "rs": 93
   },
   {
    "ticker": "CTKB",
@@ -303,9 +286,7 @@
    "ref": 6.7,
    "ath": false,
    "since": "2021-07-23",
-   "rs": 93,
-   "per": null,
-   "psr": 4.21
+   "rs": 93
   },
   {
    "ticker": "ROIV",
@@ -330,9 +311,7 @@
    "ref": 43.28,
    "ath": true,
    "since": "2020-12-08",
-   "rs": 95,
-   "per": null,
-   "psr": 786.08
+   "rs": 95
   },
   {
    "ticker": "ONC",
@@ -357,9 +336,7 @@
    "ref": 424.73,
    "ath": true,
    "since": "2016-02-03",
-   "rs": 90,
-   "per": 54.6,
-   "psr": 6.86
+   "rs": 90
   },
   {
    "ticker": "ALEC",
@@ -384,9 +361,7 @@
    "ref": 2.84,
    "ath": false,
    "since": "2019-02-07",
-   "rs": 94,
-   "per": 7.7,
-   "psr": 2.44
+   "rs": 94
   },
   {
    "ticker": "S",
@@ -411,9 +386,7 @@
    "ref": 26.5,
    "ath": false,
    "since": "2021-06-30",
-   "rs": 94,
-   "per": null,
-   "psr": 8.06
+   "rs": 94
   },
   {
    "ticker": "OPK",
@@ -438,9 +411,7 @@
    "ref": 1.87,
    "ath": false,
    "since": "1995-11-02",
-   "rs": 91,
-   "per": null,
-   "psr": 2.13
+   "rs": 91
   },
   {
    "ticker": "TLS",
@@ -465,9 +436,7 @@
    "ref": 8.61,
    "ath": false,
    "since": "2020-11-19",
-   "rs": 97,
-   "per": null,
-   "psr": 3.26
+   "rs": 97
   },
   {
    "ticker": "CODI",
@@ -492,9 +461,7 @@
    "ref": 13.87,
    "ath": false,
    "since": "2006-05-18",
-   "rs": 95,
-   "per": null,
-   "psr": 0.61
+   "rs": 95
   },
   {
    "ticker": "SAIL",
@@ -519,9 +486,7 @@
    "ref": 23.95,
    "ath": false,
    "since": "2025-02-13",
-   "rs": 89,
-   "per": null,
-   "psr": 11.71
+   "rs": 89
   },
   {
    "ticker": "RDWR",
@@ -546,9 +511,7 @@
    "ref": 38.5,
    "ath": false,
    "since": "1999-09-30",
-   "rs": 93,
-   "per": 80.5,
-   "psr": 4.87
+   "rs": 93
   },
   {
    "ticker": "GCT",
@@ -573,9 +536,7 @@
    "ref": 67.4,
    "ath": true,
    "since": "2022-08-18",
-   "rs": 96,
-   "per": 14.5,
-   "psr": 1.26
+   "rs": 96
   },
   {
    "ticker": "BGIN",
@@ -600,9 +561,7 @@
    "ref": 5.85,
    "ath": false,
    "since": "2025-10-21",
-   "rs": 98,
-   "per": null,
-   "psr": 19.11
+   "rs": 98
   },
   {
    "ticker": "DIS",
@@ -627,9 +586,7 @@
    "ref": 127.48,
    "ath": false,
    "since": "1962-01-02",
-   "rs": 84,
-   "per": 22.8,
-   "psr": 2.15
+   "rs": 84
   },
   {
    "ticker": "VRSN",
@@ -654,9 +611,7 @@
    "ref": 324.63,
    "ath": true,
    "since": "1998-01-30",
-   "per": 34.7,
-   "rs": 83,
-   "psr": 16.74
+   "rs": 83
   },
   {
    "ticker": "ANF",
@@ -681,9 +636,7 @@
    "ref": 185.81,
    "ath": false,
    "since": "1996-09-26",
-   "rs": 97,
-   "per": 14.2,
-   "psr": 1.43
+   "rs": 97
   },
   {
    "ticker": "AXGN",
@@ -708,9 +661,7 @@
    "ref": 60.93,
    "ath": true,
    "since": "1986-12-17",
-   "rs": 96,
-   "per": null,
-   "psr": 13.67
+   "rs": 96
   },
   {
    "ticker": "COTY",
@@ -735,9 +686,7 @@
    "ref": 4.4,
    "ath": false,
    "since": "2013-06-13",
-   "rs": 96,
-   "per": null,
-   "psr": 0.67
+   "rs": 96
   },
   {
    "ticker": "LKFT",
@@ -762,9 +711,7 @@
    "ref": 36.24,
    "ath": false,
    "since": "2012-02-27",
-   "rs": 84,
-   "per": 2.6,
-   "psr": 2.4
+   "rs": 84
   },
   {
    "ticker": "CRAI",
@@ -789,9 +736,7 @@
    "ref": 232.31,
    "ath": true,
    "since": "1998-04-24",
-   "rs": 91,
-   "per": 28.5,
-   "psr": 1.76
+   "rs": 91
   },
   {
    "ticker": "NTSK",
@@ -816,9 +761,7 @@
    "ref": 28.84,
    "ath": true,
    "since": "2025-09-18",
-   "rs": 98,
-   "per": null,
-   "psr": 9.49
+   "rs": 98
   },
   {
    "ticker": "DRI",
@@ -843,9 +786,7 @@
    "ref": 244.35,
    "ath": true,
    "since": "1995-05-09",
-   "rs": 83,
-   "per": 23.7,
-   "psr": 2.07
+   "rs": 83
   },
   {
    "ticker": "IBEX",
@@ -870,9 +811,7 @@
    "ref": 58.8,
    "ath": true,
    "since": "2020-08-07",
-   "rs": 97,
-   "per": 17.8,
-   "psr": 1.17
+   "rs": 97
   },
   {
    "ticker": "GDYN",
@@ -897,9 +836,7 @@
    "ref": 14.5,
    "ath": false,
    "since": "2018-10-30",
-   "rs": 97,
-   "per": 160.8,
-   "psr": 2.69
+   "rs": 97
   },
   {
    "ticker": "TECH",
@@ -924,9 +861,7 @@
    "ref": 72.89,
    "ath": false,
    "since": "1989-02-09",
-   "per": 66.9,
-   "rs": 80,
-   "psr": 9.32
+   "rs": 80
   },
   {
    "ticker": "HZO",
@@ -951,9 +886,7 @@
    "ref": 52.97,
    "ath": false,
    "since": "1998-06-03",
-   "rs": 94,
-   "per": null,
-   "psr": 0.55
+   "rs": 94
   }
  ],
  "top_d1": [
@@ -984,11 +917,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4842145347,
+   "turnover": 5010520542,
    "chart": true,
-   "rs": 74,
-   "per": 98.8,
-   "psr": 12.58
+   "rs": 74
   },
   {
    "ticker": "ANT",
@@ -1010,9 +941,7 @@
    "rel1m": null,
    "above50": null,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": 23.32
+   "rs": null
   },
   {
    "ticker": "NET",
@@ -1041,12 +970,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2178626468,
+   "turnover": 2179663850,
    "score": 26.15,
    "chart": true,
-   "rs": 92,
-   "per": null,
-   "psr": 39.46
+   "rs": 92
   },
   {
    "ticker": "STX",
@@ -1075,11 +1002,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3480292406,
+   "turnover": 3497245194,
    "chart": true,
-   "per": 29.6,
-   "rs": 71,
-   "psr": 9.38
+   "rs": 71
   },
   {
    "ticker": "LSCC",
@@ -1113,12 +1038,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 421102837,
+   "turnover": 421108900,
    "score": 26.03,
    "chart": true,
-   "rs": 72,
-   "per": 346.7,
-   "psr": 20.12
+   "rs": 72
   },
   {
    "ticker": "PANW",
@@ -1141,9 +1064,7 @@
    "above50": true,
    "above200": true,
    "score": 22.39,
-   "rs": 96,
-   "per": 708.7,
-   "psr": 26.64
+   "rs": 96
   },
   {
    "ticker": "WDC",
@@ -1172,11 +1093,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4785760235,
+   "turnover": 5019261367,
    "chart": true,
-   "per": 11.3,
-   "rs": 62,
-   "psr": 8.31
+   "rs": 62
   },
   {
    "ticker": "ZS",
@@ -1199,9 +1118,7 @@
    "above50": true,
    "above200": true,
    "score": 37.38,
-   "rs": 93,
-   "per": null,
-   "psr": 11.19
+   "rs": 93
   },
   {
    "ticker": "CRWV",
@@ -1223,9 +1140,7 @@
    "rel1m": -16.17,
    "above50": false,
    "above200": false,
-   "rs": 8,
-   "per": null,
-   "psr": 2.26
+   "rs": 8
   },
   {
    "ticker": "CLS",
@@ -1247,9 +1162,7 @@
    "rel1m": -17.2,
    "above50": false,
    "above200": false,
-   "rs": 15,
-   "per": 20.8,
-   "psr": 1.52
+   "rs": 15
   },
   {
    "ticker": "COHR",
@@ -1272,9 +1185,7 @@
    "above50": false,
    "above200": false,
    "score": 30.47,
-   "rs": 46,
-   "per": 46.3,
-   "psr": 5.57
+   "rs": 46
   },
   {
    "ticker": "CRWD",
@@ -1303,11 +1214,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4106517262,
+   "turnover": 4110795572,
    "chart": true,
-   "rs": 95,
-   "per": 1960.3,
-   "psr": 42.2
+   "rs": 95
   },
   {
    "ticker": "FLEX",
@@ -1336,11 +1245,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 401756919,
+   "turnover": 403672992,
    "chart": true,
-   "rs": 30,
-   "per": 27.1,
-   "psr": 0.9
+   "rs": 30
   },
   {
    "ticker": "CIEN",
@@ -1369,11 +1276,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 809087461,
+   "turnover": 810406490,
    "chart": true,
-   "rs": 25,
-   "per": 54.7,
-   "psr": 6.51
+   "rs": 25
   },
   {
    "ticker": "ENTG",
@@ -1407,11 +1312,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 568277976,
+   "turnover": 568316461,
    "chart": true,
-   "rs": 87,
-   "per": 56.9,
-   "psr": 6.34
+   "rs": 87
   },
   {
    "ticker": "GOOGL",
@@ -1440,12 +1343,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20380781429,
+   "turnover": 20762292558,
    "score": 13.83,
    "chart": true,
-   "rs": 32,
-   "per": 15.4,
-   "psr": 3.69
+   "rs": 32
   },
   {
    "ticker": "GOOG",
@@ -1474,12 +1375,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12692032543,
+   "turnover": 13022374770,
    "score": 12.46,
    "chart": true,
-   "rs": 32,
-   "per": 15.2,
-   "psr": 3.46
+   "rs": 32
   },
   {
    "ticker": "TEM",
@@ -1508,11 +1407,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 473220734,
+   "turnover": 473571692,
    "chart": true,
-   "rs": 50,
-   "per": null,
-   "psr": 7.04
+   "rs": 51
   },
   {
    "ticker": "LITE",
@@ -1534,9 +1431,7 @@
    "rel1m": -35.24,
    "above50": false,
    "above200": false,
-   "rs": 29,
-   "per": null,
-   "psr": 13.34
+   "rs": 29
   },
   {
    "ticker": "MTSI",
@@ -1565,11 +1460,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 267036045,
+   "turnover": 267500757,
    "chart": true,
-   "rs": 36,
-   "per": 51.9,
-   "psr": 12.95
+   "rs": 36
   },
   {
    "ticker": "MU",
@@ -1591,9 +1484,7 @@
    "rel1m": -21.23,
    "above50": false,
    "above200": false,
-   "rs": 91,
-   "per": 9.3,
-   "psr": 5.88
+   "rs": 91
   },
   {
    "ticker": "SITM",
@@ -1622,11 +1513,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 423141805,
+   "turnover": 423312012,
    "chart": true,
-   "rs": 44,
-   "per": 412.1,
-   "psr": 19.5
+   "rs": 44
   },
   {
    "ticker": "RKLB",
@@ -1655,11 +1544,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 926726250,
+   "turnover": 928847339,
    "chart": true,
-   "rs": 27,
-   "per": null,
-   "psr": 38.89
+   "rs": 27
   },
   {
    "ticker": "SKHY",
@@ -1681,9 +1568,7 @@
    "rel1m": -16.5,
    "above50": false,
    "above200": null,
-   "rs": null,
-   "per": 6.2,
-   "psr": 0.0
+   "rs": null
   },
   {
    "ticker": "MRNA",
@@ -1706,9 +1591,7 @@
    "above50": true,
    "above200": true,
    "score": 33.05,
-   "rs": 99,
-   "per": null,
-   "psr": 36.64
+   "rs": 99
   },
   {
    "ticker": "NBIS",
@@ -1730,9 +1613,7 @@
    "rel1m": -39.71,
    "above50": false,
    "above200": false,
-   "rs": 13,
-   "per": null,
-   "psr": 11.3
+   "rs": 13
   },
   {
    "ticker": "ASTS",
@@ -1754,9 +1635,7 @@
    "rel1m": -28.75,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": null,
-   "psr": 58.51
+   "rs": 3
   },
   {
    "ticker": "ASX",
@@ -1778,9 +1657,7 @@
    "rel1m": -20.45,
    "above50": false,
    "above200": false,
-   "rs": 88,
-   "per": 28.2,
-   "psr": 0.09
+   "rs": 88
   },
   {
    "ticker": "TER",
@@ -1802,9 +1679,7 @@
    "rel1m": -15.26,
    "above50": false,
    "above200": false,
-   "per": 27.2,
-   "rs": 24,
-   "psr": 7.39
+   "rs": 24
   },
   {
    "ticker": "FN",
@@ -1833,11 +1708,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1170892615,
+   "turnover": 1171439108,
    "chart": true,
-   "rs": 13,
-   "per": 24.6,
-   "psr": 2.27
+   "rs": 13
   },
   {
    "ticker": "ALAB",
@@ -1866,11 +1739,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1005764210,
+   "turnover": 1017911975,
    "chart": true,
-   "rs": 67,
-   "per": 81.8,
-   "psr": 23.23
+   "rs": 67
   },
   {
    "ticker": "BIP",
@@ -1893,9 +1764,7 @@
    "above50": true,
    "above200": true,
    "score": 41.76,
-   "rs": 88,
-   "per": 346.4,
-   "psr": 1.49
+   "rs": 88
   },
   {
    "ticker": "GH",
@@ -1917,9 +1786,7 @@
    "rel1m": -6.15,
    "above50": false,
    "above200": true,
-   "rs": 90,
-   "per": null,
-   "psr": 17.44
+   "rs": 90
   },
   {
    "ticker": "CBRS",
@@ -1948,11 +1815,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1039173305,
+   "turnover": 1060742082,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 21.09
+   "rs": null
   },
   {
    "ticker": "GEV",
@@ -1974,9 +1839,7 @@
    "rel1m": -7.7,
    "above50": false,
    "above200": false,
-   "rs": 43,
-   "per": 20.4,
-   "psr": 4.67
+   "rs": 43
   },
   {
    "ticker": "APH",
@@ -2010,12 +1873,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1748991376,
+   "turnover": 1749122901,
    "score": 8.88,
    "chart": true,
-   "rs": 67,
-   "per": 34.5,
-   "psr": 5.92
+   "rs": 67
   },
   {
    "ticker": "SNOW",
@@ -2044,11 +1905,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3029408327,
+   "turnover": 3030331171,
    "chart": true,
-   "rs": 75,
-   "per": null,
-   "psr": 18.9
+   "rs": 75
   },
   {
    "ticker": "NTRA",
@@ -2077,11 +1936,31 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 987297436,
+   "turnover": 987361114,
    "chart": true,
-   "rs": 88,
-   "per": null,
-   "psr": 15.95
+   "rs": 88
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "name_local": "",
+   "sector": "IT",
+   "industry": "하드웨어·저장장치",
+   "small": false,
+   "close": 89.83,
+   "d1": 5.24,
+   "w1": 5.24,
+   "w1_prev": 7.72,
+   "cap": "L",
+   "mcap": 109312491114.0,
+   "mcap_usd": 109312491114,
+   "r1w": 13.36,
+   "r1m": -45.97,
+   "rel1w": 7.08,
+   "rel1m": -41.1,
+   "above50": false,
+   "above200": false,
+   "rs": 79
   },
   {
    "ticker": "IONQ",
@@ -2103,9 +1982,7 @@
    "rel1m": -12.35,
    "above50": false,
    "above200": false,
-   "rs": 9,
-   "per": 13.6,
-   "psr": 30.38
+   "rs": 9
   },
   {
    "ticker": "VRT",
@@ -2127,9 +2004,7 @@
    "rel1m": -18.79,
    "above50": false,
    "above200": false,
-   "per": 35.1,
-   "rs": 20,
-   "psr": 5.51
+   "rs": 20
   },
   {
    "ticker": "NVT",
@@ -2158,11 +2033,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 482590290,
+   "turnover": 482660277,
    "chart": true,
-   "rs": 26,
-   "per": 27.4,
-   "psr": 3.44
+   "rs": 26
   },
   {
    "ticker": "FROG",
@@ -2185,9 +2058,7 @@
    "above50": true,
    "above200": true,
    "score": 32.61,
-   "rs": 96,
-   "per": null,
-   "psr": 22.68
+   "rs": 96
   },
   {
    "ticker": "MKSI",
@@ -2209,9 +2080,7 @@
    "rel1m": -3.33,
    "above50": false,
    "above200": false,
-   "rs": 29,
-   "per": 23.5,
-   "psr": 2.81
+   "rs": 29
   },
   {
    "ticker": "P",
@@ -2240,11 +2109,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 550172698,
+   "turnover": 550897278,
    "chart": true,
-   "rs": 88,
-   "per": 123.4,
-   "psr": 7.44
+   "rs": 88
   },
   {
    "ticker": "BEPC",
@@ -2267,9 +2134,7 @@
    "above50": true,
    "above200": false,
    "score": 22.16,
-   "rs": 34,
-   "per": null,
-   "psr": 1.24
+   "rs": 34
   },
   {
    "ticker": "HPE",
@@ -2298,11 +2163,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1270896747,
+   "turnover": 1290393974,
    "chart": true,
-   "rs": 91,
-   "per": 14.5,
-   "psr": 1.26
+   "rs": 91
   },
   {
    "ticker": "NOK",
@@ -2331,11 +2194,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 491050686,
+   "turnover": 491481513,
    "chart": true,
-   "rs": 30,
-   "per": 49.4,
-   "psr": 2.15
+   "rs": 30
   },
   {
    "ticker": "JBL",
@@ -2357,9 +2218,7 @@
    "rel1m": -9.67,
    "above50": false,
    "above200": false,
-   "rs": 33,
-   "per": 24.4,
-   "psr": 0.7
+   "rs": 33
   },
   {
    "ticker": "ANET",
@@ -2388,36 +2247,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1837590303,
+   "turnover": 1839676966,
    "score": 6.1,
    "chart": true,
-   "rs": 78,
-   "per": 48.8,
-   "psr": 19.35
-  },
-  {
-   "ticker": "CRDO",
-   "name": "Credo Technology Group Holding Ltd",
-   "name_local": "",
-   "sector": "IT",
-   "industry": "Semiconductors",
-   "small": false,
-   "close": 120.43,
-   "d1": 4.21,
-   "w1": 4.21,
-   "w1_prev": 15.73,
-   "cap": "L",
-   "mcap": 21721603163.0,
-   "mcap_usd": 21721603163,
-   "r1w": 20.6,
-   "r1m": -27.14,
-   "rel1w": 14.31,
-   "rel1m": -22.27,
-   "above50": false,
-   "above200": false,
-   "rs": 13,
-   "per": 41.0,
-   "psr": 13.65
+   "rs": 77
   },
   {
    "ticker": "SMMT",
@@ -2456,12 +2289,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1285426893,
+   "turnover": 1287689341,
    "score": 129.69,
    "chart": true,
-   "rs": 90,
-   "per": null,
-   "psr": null
+   "rs": 90
   },
   {
    "ticker": "LIND",
@@ -2495,12 +2326,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 551744472,
+   "turnover": 551745811,
    "score": 41.12,
    "chart": true,
-   "rs": 98,
-   "per": null,
-   "psr": 3.1
+   "rs": 98
   },
   {
    "ticker": "AGLT",
@@ -2529,11 +2358,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 42906023,
+   "turnover": 42932063,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 4573.45
+   "rs": null
   },
   {
    "ticker": "CTY",
@@ -2556,9 +2383,7 @@
    "above50": null,
    "above200": null,
    "score": 42.16,
-   "rs": null,
-   "per": null,
-   "psr": 93.55
+   "rs": null
   },
   {
    "ticker": "VVVV",
@@ -2580,9 +2405,7 @@
    "rel1m": null,
    "above50": null,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": 14.14
+   "rs": null
   },
   {
    "ticker": "AAPG",
@@ -2616,12 +2439,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 677942,
+   "turnover": 688307,
    "score": 39.32,
    "chart": true,
-   "rs": 21,
-   "per": null,
-   "psr": 2.32
+   "rs": 21
   },
   {
    "ticker": "WWB",
@@ -2643,9 +2464,7 @@
    "rel1m": null,
    "above50": null,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "ATEX",
@@ -2668,9 +2487,7 @@
    "above50": true,
    "above200": true,
    "score": 45.59,
-   "rs": 98,
-   "per": 220.2,
-   "psr": 221.02
+   "rs": 98
   },
   {
    "ticker": "VSAT",
@@ -2709,11 +2526,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 212879974,
+   "turnover": 212919025,
    "chart": true,
-   "rs": 92,
-   "per": null,
-   "psr": 2.2
+   "rs": 92
   },
   {
    "ticker": "NN",
@@ -2735,9 +2550,7 @@
    "rel1m": -5.81,
    "above50": false,
    "above200": false,
-   "rs": 13,
-   "per": null,
-   "psr": 344.55
+   "rs": 13
   },
   {
    "ticker": "RXRX",
@@ -2759,9 +2572,7 @@
    "rel1m": -23.44,
    "above50": false,
    "above200": false,
-   "rs": 25,
-   "per": null,
-   "psr": 27.75
+   "rs": 25
   },
   {
    "ticker": "IQMX",
@@ -2783,9 +2594,7 @@
    "rel1m": -0.91,
    "above50": false,
    "above200": false,
-   "rs": 24,
-   "per": null,
-   "psr": 54.98
+   "rs": 24
   },
   {
    "ticker": "CIFR",
@@ -2807,9 +2616,7 @@
    "rel1m": -17.11,
    "above50": false,
    "above200": false,
-   "rs": 2,
-   "per": null,
-   "psr": 19.74
+   "rs": 2
   },
   {
    "ticker": "KRSA",
@@ -2832,9 +2639,7 @@
    "above50": true,
    "above200": true,
    "score": 65.27,
-   "rs": 99,
-   "per": null,
-   "psr": null
+   "rs": 99
   },
   {
    "ticker": "WULF",
@@ -2863,11 +2668,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 595041862,
+   "turnover": 597834352,
    "chart": true,
-   "rs": 16,
-   "per": null,
-   "psr": 31.3
+   "rs": 16
   },
   {
    "ticker": "AADX",
@@ -2889,9 +2692,7 @@
    "rel1m": -25.25,
    "above50": false,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": 2.24
+   "rs": null
   },
   {
    "ticker": "ACCV",
@@ -2920,11 +2721,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 13799901,
+   "turnover": 14084570,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 1.72
+   "rs": null
   },
   {
    "ticker": "SIMO",
@@ -2953,11 +2752,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 217904963,
+   "turnover": 220224025,
    "chart": true,
-   "rs": 58,
-   "per": 17.8,
-   "psr": 3.44
+   "rs": 58
   },
   {
    "ticker": "SG",
@@ -2986,11 +2783,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 92712446,
+   "turnover": 94350960,
    "chart": true,
-   "rs": 97,
-   "per": 83.6,
-   "psr": 1.96
+   "rs": 97
   },
   {
    "ticker": "WGS",
@@ -3012,9 +2807,7 @@
    "rel1m": -19.18,
    "above50": false,
    "above200": false,
-   "rs": 13,
-   "per": null,
-   "psr": 3.51
+   "rs": 13
   },
   {
    "ticker": "NEO",
@@ -3043,11 +2836,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 38110697,
+   "turnover": 38343444,
    "chart": true,
-   "rs": 89,
-   "per": null,
-   "psr": 2.68
+   "rs": 89
   },
   {
    "ticker": "BLLN",
@@ -3086,11 +2877,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 70259993,
+   "turnover": 70274468,
    "chart": true,
-   "rs": 75,
-   "per": 112.4,
-   "psr": 10.47
+   "rs": 75
   },
   {
    "ticker": "LUNR",
@@ -3119,11 +2908,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 135271236,
+   "turnover": 135342848,
    "chart": true,
-   "rs": 15,
-   "per": null,
-   "psr": 2.75
+   "rs": 15
   },
   {
    "ticker": "IREN",
@@ -3145,9 +2932,7 @@
    "rel1m": -38.41,
    "above50": false,
    "above200": false,
-   "rs": 2,
-   "per": null,
-   "psr": 9.09
+   "rs": 2
   },
   {
    "ticker": "VSXY",
@@ -3176,12 +2961,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 240668508,
+   "turnover": 240702112,
    "score": 11.55,
    "chart": true,
-   "per": 22.4,
-   "rs": 97,
-   "psr": 1.19
+   "rs": 97
   },
   {
    "ticker": "QNT",
@@ -3204,9 +2987,7 @@
    "above50": false,
    "above200": null,
    "score": 30.32,
-   "rs": null,
-   "per": null,
-   "psr": 52.88
+   "rs": null
   },
   {
    "ticker": "INIO",
@@ -3235,11 +3016,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 137390451,
+   "turnover": 137408281,
    "chart": true,
-   "rs": null,
-   "per": 101.0,
-   "psr": 3.02
+   "rs": null
   },
   {
    "ticker": "IEP",
@@ -3261,9 +3040,7 @@
    "rel1m": -41.8,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": null,
-   "psr": 0.19
+   "rs": 3
   },
   {
    "ticker": "TH",
@@ -3285,9 +3062,7 @@
    "rel1m": -1.17,
    "above50": false,
    "above200": false,
-   "rs": 76,
-   "per": null,
-   "psr": 3.47
+   "rs": 76
   },
   {
    "ticker": "CORZ",
@@ -3309,9 +3084,7 @@
    "rel1m": -9.83,
    "above50": false,
    "above200": false,
-   "rs": 14,
-   "per": null,
-   "psr": 6.7
+   "rs": 14
   },
   {
    "ticker": "FORM",
@@ -3333,9 +3106,7 @@
    "rel1m": -12.46,
    "above50": false,
    "above200": false,
-   "rs": 39,
-   "per": 37.0,
-   "psr": 6.43
+   "rs": 39
   },
   {
    "ticker": "REPL",
@@ -3358,9 +3129,7 @@
    "above50": true,
    "above200": true,
    "score": 65.96,
-   "rs": 98,
-   "per": null,
-   "psr": null
+   "rs": 98
   },
   {
    "ticker": "VIAV",
@@ -3389,11 +3158,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 188917310,
+   "turnover": 189029359,
    "chart": true,
-   "per": 112.7,
-   "rs": 48,
-   "psr": 4.43
+   "rs": 48
   },
   {
    "ticker": "PBLS",
@@ -3402,23 +3169,21 @@
    "sector": "헬스케어",
    "industry": "Biotechnology: Pharmaceutical Preparations",
    "small": false,
-   "close": 35.72,
-   "d1": 8.03,
-   "w1": 8.03,
+   "close": 35.73,
+   "d1": 8.04,
+   "w1": 8.04,
    "w1_prev": 20.52,
    "cap": "M",
    "mcap": 4089985658.0,
    "mcap_usd": 4089985658,
-   "r1w": 30.19,
-   "r1m": 24.48,
-   "rel1w": 23.91,
-   "rel1m": 29.34,
+   "r1w": 30.21,
+   "r1m": 24.49,
+   "rel1w": 23.93,
+   "rel1m": 29.36,
    "above50": true,
    "above200": null,
-   "score": 53.25,
-   "rs": null,
-   "per": null,
-   "psr": 1953.02
+   "score": 53.29,
+   "rs": null
   },
   {
    "ticker": "MPT",
@@ -3440,9 +3205,7 @@
    "rel1m": -13.58,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": 4.6,
-   "psr": 1.08
+   "rs": 3
   },
   {
    "ticker": "FRMI",
@@ -3471,11 +3234,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 73061800,
+   "turnover": 73077140,
    "chart": true,
-   "rs": 1,
-   "per": null,
-   "psr": null
+   "rs": 1
   },
   {
    "ticker": "HUT",
@@ -3504,11 +3265,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 313330447,
+   "turnover": 344253411,
    "chart": true,
-   "rs": 28,
-   "per": null,
-   "psr": 22.14
+   "rs": 28
   },
   {
    "ticker": "FSLY",
@@ -3537,11 +3296,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 101582448,
+   "turnover": 101583440,
    "chart": true,
-   "rs": 46,
-   "per": null,
-   "psr": 3.97
+   "rs": 46
   },
   {
    "ticker": "LYCA",
@@ -3550,22 +3307,20 @@
    "sector": "헬스케어",
    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
    "small": true,
-   "close": 34.62,
-   "d1": 7.16,
-   "w1": 7.16,
+   "close": 34.63,
+   "d1": 7.18,
+   "w1": 7.18,
    "w1_prev": -2.3,
    "cap": "M",
    "mcap": 1683175201.0,
    "mcap_usd": 1683175201,
-   "r1w": 4.7,
-   "r1m": 24.86,
-   "rel1w": -1.58,
-   "rel1m": 29.73,
+   "r1w": 4.72,
+   "r1m": 24.88,
+   "rel1w": -1.57,
+   "rel1m": 29.75,
    "above50": null,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": 450.26
+   "rs": null
   },
   {
    "ticker": "FORTY",
@@ -3604,12 +3359,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 107087,
+   "turnover": 112329,
    "score": 14.71,
    "chart": true,
-   "rs": 47,
-   "per": 26.4,
-   "psr": 0.62
+   "rs": 47
   },
   {
    "ticker": "QBTS",
@@ -3631,9 +3384,7 @@
    "rel1m": -24.89,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": null,
-   "psr": 231.86
+   "rs": 3
   },
   {
    "ticker": "IESC",
@@ -3655,9 +3406,7 @@
    "rel1m": -9.67,
    "above50": false,
    "above200": false,
-   "rs": 15,
-   "per": 14.4,
-   "psr": 1.7
+   "rs": 15
   },
   {
    "ticker": "ADPT",
@@ -3680,9 +3429,7 @@
    "above50": true,
    "above200": true,
    "score": 18.83,
-   "rs": 96,
-   "per": null,
-   "psr": 16.78
+   "rs": 96
   },
   {
    "ticker": "GENB",
@@ -3711,11 +3458,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7969456,
+   "turnover": 7981512,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 70.65
+   "rs": null
   },
   {
    "ticker": "ADRX",
@@ -3744,11 +3489,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7937572,
+   "turnover": 7937902,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 245.35
+   "rs": null
   },
   {
    "ticker": "COGT",
@@ -3771,9 +3514,7 @@
    "above50": true,
    "above200": true,
    "score": 60.41,
-   "rs": 61,
-   "per": null,
-   "psr": null
+   "rs": 61
   },
   {
    "ticker": "SMR",
@@ -3795,9 +3536,7 @@
    "rel1m": -32.3,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 559.66
+   "rs": 1
   },
   {
    "ticker": "APLD",
@@ -3819,9 +3558,7 @@
    "rel1m": -23.62,
    "above50": false,
    "above200": false,
-   "rs": 5,
-   "per": null,
-   "psr": 4.81
+   "rs": 5
   },
   {
    "ticker": "SIG",
@@ -3855,12 +3592,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 156211360,
+   "turnover": 156206714,
    "score": 9.24,
    "chart": true,
-   "rs": 88,
-   "per": 13.1,
-   "psr": 0.64
+   "rs": 88
   },
   {
    "ticker": "RIOT",
@@ -3883,9 +3618,7 @@
    "above50": true,
    "above200": false,
    "score": 51.64,
-   "rs": 55,
-   "per": null,
-   "psr": 10.46
+   "rs": 55
   },
   {
    "ticker": "SLGL",
@@ -3924,12 +3657,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 508877481,
+   "turnover": 509547198,
    "score": 432.25,
    "chart": true,
-   "rs": 99,
-   "per": null,
-   "psr": 441.94
+   "rs": 99
   },
   {
    "ticker": "CBIO",
@@ -3968,12 +3699,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 85466088,
+   "turnover": 85512963,
    "score": 79.33,
    "chart": true,
-   "rs": 86,
-   "per": null,
-   "psr": 49.19
+   "rs": 85
   },
   {
    "ticker": "TLSA",
@@ -4002,12 +3731,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1675995,
+   "turnover": 1676529,
    "score": 95.5,
    "chart": true,
-   "rs": 30,
-   "per": null,
-   "psr": null
+   "rs": 30
   },
   {
    "ticker": "BTQ",
@@ -4036,11 +3763,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 21948861,
+   "turnover": 22150182,
    "chart": true,
-   "rs": 6,
-   "per": null,
-   "psr": null
+   "rs": 6
   },
   {
    "ticker": "NLST",
@@ -4069,11 +3794,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9675021,
+   "turnover": 20216431,
    "chart": true,
-   "rs": 99,
-   "per": 22.2,
-   "psr": 5.44
+   "rs": 99
   },
   {
    "ticker": "PDYN",
@@ -4102,11 +3825,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6628523,
+   "turnover": 6657596,
    "chart": true,
-   "rs": 6,
-   "per": null,
-   "psr": 8.72
+   "rs": 6
   },
   {
    "ticker": "LAES",
@@ -4135,12 +3856,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 205355407,
+   "turnover": 207195721,
    "score": 90.28,
    "chart": true,
-   "rs": 7,
-   "per": null,
-   "psr": 12.45
+   "rs": 7
   },
   {
    "ticker": "TRXB",
@@ -4169,12 +3888,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1696680,
+   "turnover": 1696434,
    "score": 19.68,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "SHAZ",
@@ -4203,11 +3920,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 175660820,
+   "turnover": 176066801,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 66.24
+   "rs": null
   },
   {
    "ticker": "RCAT",
@@ -4229,9 +3944,7 @@
    "rel1m": -49.19,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 4.82
+   "rs": 1
   },
   {
    "ticker": "AREC",
@@ -4260,11 +3973,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3980125,
+   "turnover": 3987492,
    "chart": true,
-   "rs": 4,
-   "per": null,
-   "psr": null
+   "rs": 4
   },
   {
    "ticker": "SILC",
@@ -4293,11 +4004,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 11459441,
+   "turnover": 11527880,
    "chart": true,
-   "rs": 81,
-   "per": null,
-   "psr": 2.1
+   "rs": 81
   },
   {
    "ticker": "ABAT",
@@ -4319,9 +4028,7 @@
    "rel1m": -27.19,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 6.76
+   "rs": 2
   },
   {
    "ticker": "ASPI",
@@ -4350,11 +4057,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 15158099,
+   "turnover": 15164724,
    "chart": true,
-   "rs": 2,
-   "per": null,
-   "psr": 6.42
+   "rs": 2
   },
   {
    "ticker": "QNC",
@@ -4383,12 +4088,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2199530,
+   "turnover": 2235230,
    "score": 39.57,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 10208.93
+   "rs": null
   },
   {
    "ticker": "SOC",
@@ -4410,9 +4113,7 @@
    "rel1m": -70.83,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 0.5
+   "rs": 1
   },
   {
    "ticker": "BRUN",
@@ -4434,9 +4135,7 @@
    "rel1m": -42.68,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 2.61
+   "rs": 1
   },
   {
    "ticker": "ARQQ",
@@ -4458,9 +4157,7 @@
    "rel1m": -2.29,
    "above50": false,
    "above200": false,
-   "rs": 26,
-   "per": null,
-   "psr": 261.84
+   "rs": 26
   },
   {
    "ticker": "TMCR",
@@ -4489,12 +4186,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 321319,
+   "turnover": 321507,
    "score": 105.0,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "SCTX",
@@ -4516,9 +4211,7 @@
    "rel1m": -9.13,
    "above50": false,
    "above200": null,
-   "rs": null,
-   "per": null,
-   "psr": 19.16
+   "rs": null
   },
   {
    "ticker": "SWMR",
@@ -4547,11 +4240,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4549230,
+   "turnover": 4557530,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": 560.07
+   "rs": null
   },
   {
    "ticker": "WYFI",
@@ -4573,9 +4264,7 @@
    "rel1m": -26.75,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": null,
-   "psr": 3.59
+   "rs": 3
   },
   {
    "ticker": "VRXA",
@@ -4598,9 +4287,7 @@
    "above50": true,
    "above200": false,
    "score": 134.64,
-   "rs": 12,
-   "per": null,
-   "psr": 9477.09
+   "rs": 12
   },
   {
    "ticker": "RZLV",
@@ -4622,9 +4309,7 @@
    "rel1m": -24.19,
    "above50": false,
    "above200": false,
-   "rs": 2,
-   "per": null,
-   "psr": 2.45
+   "rs": 2
   },
   {
    "ticker": "KDK",
@@ -4647,9 +4332,7 @@
    "above50": false,
    "above200": false,
    "score": 83.6,
-   "rs": 1,
-   "per": 1.9,
-   "psr": 27.72
+   "rs": 1
   },
   {
    "ticker": "GLSI",
@@ -4678,12 +4361,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 5887436,
+   "turnover": 5895580,
    "score": 38.48,
    "chart": true,
-   "rs": 94,
-   "per": null,
-   "psr": null
+   "rs": 94
   },
   {
    "ticker": "AIRO",
@@ -4705,9 +4386,7 @@
    "rel1m": -27.12,
    "above50": false,
    "above200": false,
-   "rs": 4,
-   "per": null,
-   "psr": 1.0
+   "rs": 4
   },
   {
    "ticker": "IMUX",
@@ -4730,9 +4409,7 @@
    "above50": true,
    "above200": false,
    "score": 69.65,
-   "rs": 29,
-   "per": null,
-   "psr": null
+   "rs": 29
   },
   {
    "ticker": "XRN",
@@ -4766,12 +4443,11 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 23497782,
+   "turnover": 23496620,
    "score": 24.75,
    "chart": true,
    "per": 9.0,
-   "rs": 33,
-   "psr": 2.65
+   "rs": 33
   },
   {
    "ticker": "BTDR",
@@ -4793,9 +4469,7 @@
    "rel1m": -48.3,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 0.85
+   "rs": 1
   },
   {
    "ticker": "ETRA",
@@ -4824,12 +4498,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 4568914,
+   "turnover": 4568752,
    "score": 39.78,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "AMPX",
@@ -4851,9 +4523,7 @@
    "rel1m": -18.33,
    "above50": false,
    "above200": false,
-   "rs": 9,
-   "per": null,
-   "psr": 8.11
+   "rs": 9
   },
   {
    "ticker": "ATER",
@@ -4876,9 +4546,7 @@
    "above50": true,
    "above200": true,
    "score": 114.17,
-   "rs": 99,
-   "per": null,
-   "psr": 5.29
+   "rs": 98
   },
   {
    "ticker": "NERV",
@@ -4907,12 +4575,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 886614,
+   "turnover": 886542,
    "score": 61.68,
    "chart": true,
-   "rs": 9,
-   "per": null,
-   "psr": null
+   "rs": 9
   },
   {
    "ticker": "EOSE",
@@ -4934,9 +4600,7 @@
    "rel1m": -15.84,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 2.16
+   "rs": 1
   },
   {
    "ticker": "MF",
@@ -4965,12 +4629,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 346693,
+   "turnover": 349600,
    "score": 199.72,
    "chart": true,
-   "rs": 96,
-   "per": null,
-   "psr": 7.51
+   "rs": 96
   },
   {
    "ticker": "BBCI",
@@ -4993,9 +4655,7 @@
    "above50": null,
    "above200": null,
    "score": 288.14,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "ALMU",
@@ -5017,9 +4677,7 @@
    "rel1m": -19.64,
    "above50": false,
    "above200": false,
-   "rs": 3,
-   "per": null,
-   "psr": 32.23
+   "rs": 3
   },
   {
    "ticker": "SUPX",
@@ -5041,9 +4699,7 @@
    "rel1m": -42.62,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 7.04
+   "rs": 1
   },
   {
    "ticker": "IAM",
@@ -5066,9 +4722,7 @@
    "above50": null,
    "above200": null,
    "score": 53.0,
-   "rs": null,
-   "per": null,
-   "psr": 34.16
+   "rs": null
   },
   {
    "ticker": "BTBT",
@@ -5077,22 +4731,20 @@
    "sector": "금융",
    "industry": "Finance: Consumer Services",
    "small": true,
-   "close": 0.5426,
-   "d1": 13.04,
-   "w1": 13.04,
+   "close": 0.543,
+   "d1": 13.12,
+   "w1": 13.12,
    "w1_prev": -6.8,
    "cap": "S",
    "mcap": 173135870.0,
    "mcap_usd": 173135870,
-   "r1w": 5.36,
-   "r1m": -41.84,
-   "rel1w": -0.93,
-   "rel1m": -36.98,
+   "r1w": 5.44,
+   "r1m": -41.8,
+   "rel1w": -0.85,
+   "rel1m": -36.93,
    "above50": false,
    "above200": false,
-   "rs": 1,
-   "per": null,
-   "psr": 1.66
+   "rs": 1
   },
   {
    "ticker": "STRO",
@@ -5121,12 +4773,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3793664,
+   "turnover": 3793398,
    "score": 84.53,
    "chart": true,
-   "rs": 18,
-   "per": null,
-   "psr": 4.13
+   "rs": 18
   },
   {
    "ticker": "ANL",
@@ -5155,12 +4805,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1273587,
+   "turnover": 1273650,
    "score": 23.53,
    "chart": true,
-   "rs": 98,
-   "per": null,
-   "psr": 34.16
+   "rs": 98
   },
   {
    "ticker": "TARA",
@@ -5183,9 +4831,7 @@
    "above50": true,
    "above200": false,
    "score": 55.89,
-   "rs": 11,
-   "per": null,
-   "psr": null
+   "rs": 11
   },
   {
    "ticker": "CDXS",
@@ -5214,12 +4860,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1407819,
+   "turnover": 1410100,
    "score": 12.14,
    "chart": true,
-   "rs": 17,
-   "per": null,
-   "psr": 1.46
+   "rs": 17
   },
   {
    "ticker": "BBAI",
@@ -5241,9 +4885,7 @@
    "rel1m": -23.6,
    "above50": false,
    "above200": false,
-   "rs": 4,
-   "per": null,
-   "psr": 6.47
+   "rs": 4
   },
   {
    "ticker": "SES",
@@ -5252,22 +4894,51 @@
    "sector": "기타",
    "industry": "Industrial Machinery/Components",
    "small": true,
-   "close": 0.5155,
-   "d1": 11.34,
-   "w1": 11.34,
+   "close": 0.516,
+   "d1": 11.45,
+   "w1": 11.45,
    "w1_prev": 12.38,
    "cap": "S",
    "mcap": 163321614.0,
    "mcap_usd": 163321614,
-   "r1w": 25.12,
-   "r1m": -43.1,
-   "rel1w": 18.84,
-   "rel1m": -38.24,
+   "r1w": 25.24,
+   "r1m": -43.05,
+   "rel1w": 18.96,
+   "rel1m": -38.18,
    "above50": false,
    "above200": false,
-   "rs": 9,
-   "per": null,
-   "psr": 7.02
+   "rs": 9
+  },
+  {
+   "ticker": "SID",
+   "name": "Companhia Siderurgica Nacional S.A.",
+   "name_local": "",
+   "sector": "산업재",
+   "industry": "Steel/Iron Ore",
+   "small": true,
+   "close": 0.7,
+   "d1": 11.11,
+   "w1": 11.11,
+   "w1_prev": 23.53,
+   "cap": "S",
+   "mcap": 833715264.0,
+   "mcap_usd": 833715264,
+   "r1w": 37.25,
+   "r1m": -10.26,
+   "rel1w": 30.97,
+   "rel1m": -5.39,
+   "above50": false,
+   "above200": false,
+   "sigs": [
+    {
+     "t": "up",
+     "s": "20일선↑",
+     "d": "종가가 20일선 상향돌파"
+    }
+   ],
+   "turnover": 5985070,
+   "chart": true,
+   "rs": 7
   },
   {
    "ticker": "LTRX",
@@ -5289,42 +4960,7 @@
    "rel1m": -31.65,
    "above50": false,
    "above200": false,
-   "rs": 15,
-   "per": null,
-   "psr": 1.54
-  },
-  {
-   "ticker": "SID",
-   "name": "Companhia Siderurgica Nacional S.A.",
-   "name_local": "",
-   "sector": "산업재",
-   "industry": "Steel/Iron Ore",
-   "small": true,
-   "close": 0.6985,
-   "d1": 10.87,
-   "w1": 10.87,
-   "w1_prev": 23.53,
-   "cap": "S",
-   "mcap": 833715264.0,
-   "mcap_usd": 833715264,
-   "r1w": 36.96,
-   "r1m": -10.45,
-   "rel1w": 30.68,
-   "rel1m": -5.58,
-   "above50": false,
-   "above200": false,
-   "sigs": [
-    {
-     "t": "up",
-     "s": "20일선↑",
-     "d": "종가가 20일선 상향돌파"
-    }
-   ],
-   "turnover": 5972023,
-   "chart": true,
-   "rs": 7,
-   "per": null,
-   "psr": 0.02
+   "rs": 15
   },
   {
    "ticker": "XGN",
@@ -5346,9 +4982,7 @@
    "rel1m": -39.96,
    "above50": false,
    "above200": false,
-   "rs": 26,
-   "per": null,
-   "psr": 1.69
+   "rs": 26
   },
   {
    "ticker": "MOG-A",
@@ -5375,12 +5009,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 92307371,
+   "turnover": 92312488,
    "chart": true,
-   "rs": 62,
-   "mcap": 9577343122.560001,
-   "per": 25.7,
-   "psr": 2.11
+   "rs": 62
   },
   {
    "ticker": "IBOC",
@@ -5400,10 +5031,7 @@
    "rel1m": -0.69,
    "above50": false,
    "above200": false,
-   "rs": 37,
-   "mcap": 3964444139.56,
-   "per": 9.5,
-   "psr": 4.67
+   "rs": 37
   },
   {
    "ticker": "PFBC",
@@ -5423,10 +5051,7 @@
    "rel1m": -2.69,
    "above50": false,
    "above200": false,
-   "rs": 58,
-   "mcap": 1185594171.4199998,
-   "per": 9.3,
-   "psr": 4.18
+   "rs": 58
   },
   {
    "ticker": "CFR",
@@ -5446,10 +5071,7 @@
    "rel1m": -4.23,
    "above50": false,
    "above200": false,
-   "rs": 54,
-   "mcap": 9090792755.0,
-   "per": 13.4,
-   "psr": 3.96
+   "rs": 54
   },
   {
    "ticker": "BF-B",
@@ -5469,10 +5091,7 @@
    "rel1m": 5.83,
    "above50": false,
    "above200": true,
-   "rs": 62,
-   "mcap": 8502426420.4800005,
-   "per": 18.9,
-   "psr": 2.17
+   "rs": 62
   }
  ],
  "top_w1": [
@@ -5674,8 +5293,8 @@
    "above200": false,
    "score": 45.57,
    "rs": 32,
-   "per": 16.0,
-   "psr": 0.49
+   "per": 17.9,
+   "psr": 0.51
   },
   {
    "ticker": "ZS",
@@ -6010,7 +5629,7 @@
    "turnover": 1601306918,
    "chart": true,
    "rs": 46,
-   "per": 46.3,
+   "per": 40.2,
    "psr": 5.57
   },
   {
@@ -6058,7 +5677,7 @@
    "above50": false,
    "above200": false,
    "rs": 88,
-   "per": 28.2,
+   "per": 30.1,
    "psr": 0.09
   },
   {
@@ -6346,7 +5965,7 @@
    "above50": true,
    "above200": true,
    "score": 25.19,
-   "rs": 63,
+   "rs": 64,
    "per": 31.7,
    "psr": 21.17
   },
@@ -6395,7 +6014,7 @@
    "above50": false,
    "above200": false,
    "rs": 13,
-   "per": 41.0,
+   "per": 33.4,
    "psr": 13.65
   },
   {
@@ -6691,7 +6310,7 @@
    "above50": true,
    "above200": true,
    "score": 46.15,
-   "per": 27.1,
+   "per": 26.5,
    "rs": 80,
    "psr": 2.51
   },
@@ -6948,8 +6567,8 @@
    "above200": true,
    "score": 52.45,
    "rs": 97,
-   "per": 14.2,
-   "psr": 1.43
+   "per": 15.9,
+   "psr": 1.47
   },
   {
    "ticker": "COGT",
@@ -7145,7 +6764,7 @@
    "score": 33.86,
    "chart": true,
    "per": 8.6,
-   "rs": 41,
+   "rs": 40,
    "psr": 0.36
   },
   {
@@ -7854,8 +7473,8 @@
    "above200": true,
    "score": 35.55,
    "rs": 52,
-   "per": 17.9,
-   "psr": 0.44
+   "per": 29.8,
+   "psr": 0.43
   },
   {
    "ticker": "NN",
@@ -8726,7 +8345,7 @@
    "score": 124.27,
    "per": 34.9,
    "rs": 90,
-   "psr": 2.29
+   "psr": 2.24
   },
   {
    "ticker": "TNYA",
@@ -9137,8 +8756,8 @@
    "above200": true,
    "score": 61.74,
    "rs": 92,
-   "per": 3.7,
-   "psr": 0.42
+   "per": 5.5,
+   "psr": 0.45
   },
   {
    "ticker": "MENS",
@@ -9443,7 +9062,7 @@
    "above50": true,
    "above200": true,
    "score": 59.07,
-   "rs": null,
+   "rs": 77,
    "per": null,
    "psr": 58.45
   },
@@ -9655,7 +9274,7 @@
    "above200": false,
    "rs": 54,
    "mcap": 9090792755.0,
-   "per": 13.4,
+   "per": 13.6,
    "psr": 3.96
   },
   {
@@ -9677,10 +9296,10 @@
    "above50": false,
    "above200": false,
    "score": 3.61,
-   "per": 25.7,
+   "per": 24.8,
    "rs": 62,
    "mcap": 9577343122.560001,
-   "psr": 2.11
+   "psr": 2.12
   },
   {
    "ticker": "IBOC",
@@ -9752,9 +9371,7 @@
    "above50": true,
    "above200": true,
    "score": 89.73,
-   "rs": 98,
-   "per": null,
-   "psr": 169.56
+   "rs": 98
   },
   {
    "ticker": "APP",
@@ -9783,12 +9400,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 3279436833,
+   "turnover": 3304075511,
    "score": 76.4,
    "chart": true,
-   "rs": 50,
-   "per": 26.9,
-   "psr": 15.81
+   "rs": 50
   },
   {
    "ticker": "INSM",
@@ -9811,9 +9426,7 @@
    "above50": true,
    "above200": true,
    "score": 72.09,
-   "rs": 88,
-   "per": null,
-   "psr": 24.65
+   "rs": 88
   },
   {
    "ticker": "CHTR",
@@ -9836,9 +9449,7 @@
    "above50": true,
    "above200": false,
    "score": 53.11,
-   "rs": 33,
-   "per": 14.5,
-   "psr": 0.32
+   "rs": 33
   },
   {
    "ticker": "PRAX",
@@ -9861,9 +9472,7 @@
    "above50": true,
    "above200": true,
    "score": 49.58,
-   "rs": 87,
-   "per": null,
-   "psr": null
+   "rs": 87
   },
   {
    "ticker": "XP",
@@ -9886,9 +9495,7 @@
    "above50": false,
    "above200": false,
    "score": 46.29,
-   "per": 8.6,
-   "rs": 41,
-   "psr": 0.36
+   "rs": 40
   },
   {
    "ticker": "U",
@@ -9911,9 +9518,7 @@
    "above50": true,
    "above200": true,
    "score": 43.95,
-   "rs": 96,
-   "per": null,
-   "psr": 10.45
+   "rs": 96
   },
   {
    "ticker": "BBIO",
@@ -9936,9 +9541,7 @@
    "above50": true,
    "above200": true,
    "score": 41.77,
-   "rs": 87,
-   "per": null,
-   "psr": 18.77
+   "rs": 87
   },
   {
    "ticker": "BIP",
@@ -9961,9 +9564,7 @@
    "above50": true,
    "above200": true,
    "score": 41.76,
-   "rs": 88,
-   "per": 346.4,
-   "psr": 1.49
+   "rs": 88
   },
   {
    "ticker": "SNY",
@@ -9986,9 +9587,7 @@
    "above50": true,
    "above200": true,
    "score": 38.57,
-   "rs": 80,
-   "per": 27.1,
-   "psr": 2.51
+   "rs": 80
   },
   {
    "ticker": "ZS",
@@ -10011,9 +9610,7 @@
    "above50": true,
    "above200": true,
    "score": 37.38,
-   "rs": 93,
-   "per": null,
-   "psr": 11.19
+   "rs": 93
   },
   {
    "ticker": "BBD",
@@ -10036,9 +9633,7 @@
    "above50": false,
    "above200": false,
    "score": 36.4,
-   "rs": 24,
-   "per": 6.2,
-   "psr": 0.16
+   "rs": 24
   },
   {
    "ticker": "SBS",
@@ -10061,9 +9656,7 @@
    "above50": true,
    "above200": false,
    "score": 35.66,
-   "rs": 60,
-   "per": 13.2,
-   "psr": 0.46
+   "rs": 60
   },
   {
    "ticker": "TTWO",
@@ -10086,9 +9679,7 @@
    "above50": true,
    "above200": true,
    "score": 34.59,
-   "rs": 64,
-   "per": null,
-   "psr": 6.94
+   "rs": 64
   },
   {
    "ticker": "SYM",
@@ -10117,12 +9708,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 99623412,
+   "turnover": 99631090,
    "score": 34.09,
    "chart": true,
-   "per": 483.8,
-   "rs": 24,
-   "psr": 1.8
+   "rs": 24
   },
   {
    "ticker": "MRNA",
@@ -10145,9 +9734,7 @@
    "above50": true,
    "above200": true,
    "score": 33.05,
-   "rs": 99,
-   "per": null,
-   "psr": 36.64
+   "rs": 99
   },
   {
    "ticker": "MDLN",
@@ -10170,9 +9757,7 @@
    "above50": true,
    "above200": true,
    "score": 32.97,
-   "rs": null,
-   "per": 91.5,
-   "psr": 1.15
+   "rs": null
   },
   {
    "ticker": "ROIV",
@@ -10195,9 +9780,7 @@
    "above50": true,
    "above200": true,
    "score": 32.68,
-   "rs": 95,
-   "per": null,
-   "psr": 786.08
+   "rs": 95
   },
   {
    "ticker": "FROG",
@@ -10220,9 +9803,7 @@
    "above50": true,
    "above200": true,
    "score": 32.61,
-   "rs": 96,
-   "per": null,
-   "psr": 22.68
+   "rs": 96
   },
   {
    "ticker": "CLX",
@@ -10245,9 +9826,7 @@
    "above50": true,
    "above200": true,
    "score": 31.1,
-   "rs": 69,
-   "per": 20.1,
-   "psr": 1.88
+   "rs": 69
   },
   {
    "ticker": "COHR",
@@ -10270,9 +9849,7 @@
    "above50": false,
    "above200": false,
    "score": 30.47,
-   "rs": 46,
-   "per": 46.3,
-   "psr": 5.57
+   "rs": 46
   },
   {
    "ticker": "CSGP",
@@ -10295,9 +9872,7 @@
    "above50": true,
    "above200": false,
    "score": 29.65,
-   "rs": 29,
-   "per": 81.2,
-   "psr": 3.82
+   "rs": 29
   },
   {
    "ticker": "LI",
@@ -10320,9 +9895,7 @@
    "above50": true,
    "above200": false,
    "score": 29.43,
-   "rs": 29,
-   "per": null,
-   "psr": 0.1
+   "rs": 29
   },
   {
    "ticker": "RBLX",
@@ -10345,9 +9918,7 @@
    "above50": true,
    "above200": true,
    "score": 27.98,
-   "rs": 67,
-   "per": null,
-   "psr": 6.53
+   "rs": 67
   },
   {
    "ticker": "NTSK",
@@ -10370,9 +9941,7 @@
    "above50": true,
    "above200": true,
    "score": 27.62,
-   "rs": 98,
-   "per": null,
-   "psr": 9.49
+   "rs": 98
   },
   {
    "ticker": "BBDO",
@@ -10395,9 +9964,7 @@
    "above50": false,
    "above200": false,
    "score": 26.52,
-   "rs": 24,
-   "per": 5.8,
-   "psr": 0.15
+   "rs": 24
   },
   {
    "ticker": "FNV",
@@ -10420,9 +9987,7 @@
    "above50": true,
    "above200": true,
    "score": 26.17,
-   "rs": 63,
-   "per": 31.7,
-   "psr": 21.17
+   "rs": 64
   },
   {
    "ticker": "NET",
@@ -10451,12 +10016,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2178626468,
+   "turnover": 2179663850,
    "score": 26.15,
    "chart": true,
-   "rs": 92,
-   "per": null,
-   "psr": 39.46
+   "rs": 92
   },
   {
    "ticker": "CHYM",
@@ -10479,9 +10042,7 @@
    "above50": true,
    "above200": true,
    "score": 26.12,
-   "rs": 92,
-   "per": 29.5,
-   "psr": 4.52
+   "rs": 92
   },
   {
    "ticker": "LSCC",
@@ -10515,12 +10076,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 421102837,
+   "turnover": 421108900,
    "score": 26.03,
    "chart": true,
-   "rs": 72,
-   "per": 346.7,
-   "psr": 20.12
+   "rs": 72
   },
   {
    "ticker": "TGTX",
@@ -10543,9 +10102,7 @@
    "above50": true,
    "above200": true,
    "score": 25.96,
-   "per": 102.8,
-   "rs": 97,
-   "psr": 11.6
+   "rs": 97
   },
   {
    "ticker": "JAZZ",
@@ -10568,9 +10125,7 @@
    "above50": true,
    "above200": true,
    "score": 25.63,
-   "rs": 77,
-   "per": 73.4,
-   "psr": 3.37
+   "rs": 77
   },
   {
    "ticker": "CPNG",
@@ -10593,9 +10148,7 @@
    "above50": true,
    "above200": false,
    "score": 25.37,
-   "rs": 33,
-   "per": null,
-   "psr": 0.74
+   "rs": 33
   },
   {
    "ticker": "LTM",
@@ -10618,9 +10171,7 @@
    "above50": true,
    "above200": false,
    "score": 24.62,
-   "rs": 52,
-   "per": 8.8,
-   "psr": 0.86
+   "rs": 52
   },
   {
    "ticker": "ONC",
@@ -10643,9 +10194,7 @@
    "above50": true,
    "above200": true,
    "score": 24.43,
-   "rs": 90,
-   "per": 54.6,
-   "psr": 6.86
+   "rs": 90
   },
   {
    "ticker": "CNH",
@@ -10668,9 +10217,7 @@
    "above50": true,
    "above200": true,
    "score": 24.23,
-   "rs": 76,
-   "per": 59.0,
-   "psr": 0.84
+   "rs": 76
   },
   {
    "ticker": "JAN",
@@ -10693,9 +10240,7 @@
    "above50": true,
    "above200": null,
    "score": 24.08,
-   "rs": null,
-   "per": null,
-   "psr": 10.64
+   "rs": null
   },
   {
    "ticker": "RIVN",
@@ -10718,9 +10263,7 @@
    "above50": false,
    "above200": false,
    "score": 23.97,
-   "rs": 20,
-   "per": null,
-   "psr": 2.74
+   "rs": 20
   },
   {
    "ticker": "MPWR",
@@ -10754,12 +10297,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1097149130,
+   "turnover": 1125051729,
    "score": 23.56,
    "chart": true,
-   "rs": 70,
-   "per": 72.1,
-   "psr": 17.17
+   "rs": 70
   },
   {
    "ticker": "DIS",
@@ -10782,9 +10323,7 @@
    "above50": true,
    "above200": true,
    "score": 23.52,
-   "rs": 84,
-   "per": 22.8,
-   "psr": 2.15
+   "rs": 84
   },
   {
    "ticker": "UI",
@@ -10813,12 +10352,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 62330130,
+   "turnover": 62575048,
    "score": 23.4,
    "chart": true,
-   "per": 38.0,
-   "rs": 69,
-   "psr": 11.41
+   "rs": 69
   },
   {
    "ticker": "NBIX",
@@ -10841,9 +10378,7 @@
    "above50": true,
    "above200": true,
    "score": 23.34,
-   "rs": 72,
-   "per": 24.9,
-   "psr": 4.56
+   "rs": 72
   },
   {
    "ticker": "PANW",
@@ -10866,9 +10401,7 @@
    "above50": true,
    "above200": true,
    "score": 22.39,
-   "rs": 96,
-   "per": 708.7,
-   "psr": 26.64
+   "rs": 96
   },
   {
    "ticker": "PINS",
@@ -10891,9 +10424,7 @@
    "above50": true,
    "above200": false,
    "score": 22.24,
-   "rs": 43,
-   "per": 84.7,
-   "psr": 2.17
+   "rs": 43
   },
   {
    "ticker": "BEPC",
@@ -10916,9 +10447,7 @@
    "above50": true,
    "above200": false,
    "score": 22.16,
-   "rs": 34,
-   "per": null,
-   "psr": 1.24
+   "rs": 34
   },
   {
    "ticker": "SN",
@@ -10941,9 +10470,7 @@
    "above50": true,
    "above200": true,
    "score": 22.14,
-   "rs": 97,
-   "per": 39.0,
-   "psr": 4.58
+   "rs": 97
   },
   {
    "ticker": "NU",
@@ -10966,9 +10493,7 @@
    "above50": false,
    "above200": false,
    "score": 21.3,
-   "rs": 32,
-   "per": 16.1,
-   "psr": 5.41
+   "rs": 32
   },
   {
    "ticker": "BAM",
@@ -10991,9 +10516,7 @@
    "above50": true,
    "above200": true,
    "score": 21.26,
-   "rs": 68,
-   "per": 18.4,
-   "psr": 13.08
+   "rs": 68
   },
   {
    "ticker": "ITT",
@@ -11016,9 +10539,7 @@
    "above50": true,
    "above200": true,
    "score": 21.06,
-   "rs": 78,
-   "per": 45.4,
-   "psr": 3.87
+   "rs": 78
   },
   {
    "ticker": "WPM",
@@ -11041,9 +10562,7 @@
    "above50": false,
    "above200": false,
    "score": 20.95,
-   "per": 28.5,
-   "rs": 42,
-   "psr": 17.16
+   "rs": 42
   },
   {
    "ticker": "SMMT",
@@ -11082,12 +10601,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1285426893,
+   "turnover": 1287689341,
    "score": 129.69,
    "chart": true,
-   "rs": 90,
-   "per": null,
-   "psr": null
+   "rs": 90
   },
   {
    "ticker": "BRBR",
@@ -11110,9 +10627,7 @@
    "above50": true,
    "above200": true,
    "score": 84.82,
-   "rs": 84,
-   "per": 12.8,
-   "psr": 0.78
+   "rs": 84
   },
   {
    "ticker": "STOK",
@@ -11135,9 +10650,7 @@
    "above50": true,
    "above200": true,
    "score": 77.83,
-   "rs": 78,
-   "per": null,
-   "psr": 85.48
+   "rs": 78
   },
   {
    "ticker": "VRDN",
@@ -11160,9 +10673,7 @@
    "above50": true,
    "above200": true,
    "score": 75.11,
-   "rs": 95,
-   "per": null,
-   "psr": 167.56
+   "rs": 95
   },
   {
    "ticker": "REPL",
@@ -11185,9 +10696,7 @@
    "above50": true,
    "above200": true,
    "score": 65.96,
-   "rs": 98,
-   "per": null,
-   "psr": null
+   "rs": 98
   },
   {
    "ticker": "GDYN",
@@ -11210,9 +10719,7 @@
    "above50": true,
    "above200": true,
    "score": 65.35,
-   "rs": 97,
-   "per": 160.8,
-   "psr": 2.69
+   "rs": 97
   },
   {
    "ticker": "KRSA",
@@ -11235,9 +10742,7 @@
    "above50": true,
    "above200": true,
    "score": 65.27,
-   "rs": 99,
-   "per": null,
-   "psr": null
+   "rs": 99
   },
   {
    "ticker": "TGLS",
@@ -11260,9 +10765,7 @@
    "above50": true,
    "above200": true,
    "score": 62.23,
-   "per": 26.6,
-   "rs": 89,
-   "psr": 2.39
+   "rs": 89
   },
   {
    "ticker": "LFTO",
@@ -11285,9 +10788,7 @@
    "above50": true,
    "above200": null,
    "score": 62.06,
-   "rs": null,
-   "per": 32.2,
-   "psr": 4.9
+   "rs": null
   },
   {
    "ticker": "COGT",
@@ -11310,9 +10811,7 @@
    "above50": true,
    "above200": true,
    "score": 60.41,
-   "rs": 61,
-   "per": null,
-   "psr": null
+   "rs": 61
   },
   {
    "ticker": "XNCR",
@@ -11335,9 +10834,7 @@
    "above50": true,
    "above200": true,
    "score": 55.66,
-   "rs": 98,
-   "per": null,
-   "psr": 14.96
+   "rs": 98
   },
   {
    "ticker": "TMDX",
@@ -11360,9 +10857,7 @@
    "above50": true,
    "above200": true,
    "score": 54.14,
-   "per": 26.1,
-   "rs": 53,
-   "psr": 4.58
+   "rs": 53
   },
   {
    "ticker": "CGON",
@@ -11385,9 +10880,7 @@
    "above50": true,
    "above200": true,
    "score": 53.8,
-   "rs": 94,
-   "per": null,
-   "psr": 1304.58
+   "rs": 94
   },
   {
    "ticker": "UPBD",
@@ -11410,9 +10903,7 @@
    "above50": true,
    "above200": true,
    "score": 53.61,
-   "per": 15.0,
-   "rs": 95,
-   "psr": 0.35
+   "rs": 95
   },
   {
    "ticker": "GPK",
@@ -11435,9 +10926,7 @@
    "above50": true,
    "above200": true,
    "score": 53.32,
-   "rs": 52,
-   "per": 48.1,
-   "psr": 0.41
+   "rs": 52
   },
   {
    "ticker": "PBLS",
@@ -11446,23 +10935,21 @@
    "sector": "헬스케어",
    "industry": "Biotechnology: Pharmaceutical Preparations",
    "small": false,
-   "close": 35.72,
-   "d1": 8.03,
-   "w1": 8.03,
+   "close": 35.73,
+   "d1": 8.04,
+   "w1": 8.04,
    "w1_prev": 20.52,
    "cap": "M",
    "mcap": 4089985658.0,
    "mcap_usd": 4089985658,
-   "r1w": 30.19,
-   "r1m": 24.48,
-   "rel1w": 23.91,
-   "rel1m": 29.34,
+   "r1w": 30.21,
+   "r1m": 24.49,
+   "rel1w": 23.93,
+   "rel1m": 29.36,
    "above50": true,
    "above200": null,
-   "score": 53.25,
-   "rs": null,
-   "per": null,
-   "psr": 1953.02
+   "score": 53.29,
+   "rs": null
   },
   {
    "ticker": "RIOT",
@@ -11485,9 +10972,7 @@
    "above50": true,
    "above200": false,
    "score": 51.64,
-   "rs": 55,
-   "per": null,
-   "psr": 10.46
+   "rs": 55
   },
   {
    "ticker": "VKTX",
@@ -11516,12 +11001,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 107892943,
+   "turnover": 108224873,
    "score": 51.49,
    "chart": true,
-   "rs": 49,
-   "per": null,
-   "psr": null
+   "rs": 49
   },
   {
    "ticker": "NAMS",
@@ -11544,9 +11027,7 @@
    "above50": true,
    "above200": false,
    "score": 50.19,
-   "rs": 24,
-   "per": null,
-   "psr": 111.62
+   "rs": 24
   },
   {
    "ticker": "VERA",
@@ -11569,9 +11050,7 @@
    "above50": true,
    "above200": false,
    "score": 50.17,
-   "rs": 53,
-   "per": null,
-   "psr": 241.02
+   "rs": 53
   },
   {
    "ticker": "PAR",
@@ -11594,9 +11073,7 @@
    "above50": true,
    "above200": true,
    "score": 49.81,
-   "rs": 85,
-   "per": null,
-   "psr": 1.93
+   "rs": 84
   },
   {
    "ticker": "CRCT",
@@ -11619,9 +11096,7 @@
    "above50": true,
    "above200": true,
    "score": 49.18,
-   "rs": 97,
-   "per": 20.2,
-   "psr": 0.69
+   "rs": 97
   },
   {
    "ticker": "HLF",
@@ -11644,9 +11119,7 @@
    "above50": true,
    "above200": true,
    "score": 49.16,
-   "rs": 92,
-   "per": 10.4,
-   "psr": 0.35
+   "rs": 92
   },
   {
    "ticker": "SLS",
@@ -11669,9 +11142,7 @@
    "above50": true,
    "above200": true,
    "score": 48.47,
-   "rs": 99,
-   "per": null,
-   "psr": null
+   "rs": 99
   },
   {
    "ticker": "HAWK",
@@ -11694,9 +11165,7 @@
    "above50": true,
    "above200": null,
    "score": 47.23,
-   "rs": null,
-   "per": null,
-   "psr": 9.58
+   "rs": null
   },
   {
    "ticker": "ANRO",
@@ -11719,9 +11188,7 @@
    "above50": true,
    "above200": true,
    "score": 46.62,
-   "rs": 92,
-   "per": null,
-   "psr": null
+   "rs": 92
   },
   {
    "ticker": "AFYA",
@@ -11750,12 +11217,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 4699824,
+   "turnover": 4728276,
    "score": 46.15,
    "chart": true,
-   "rs": 27,
-   "per": 7.2,
-   "psr": 0.16
+   "rs": 27
   },
   {
    "ticker": "GPGI",
@@ -11778,9 +11243,7 @@
    "above50": true,
    "above200": true,
    "score": 45.99,
-   "rs": 53,
-   "per": 168.3,
-   "psr": 183000.57
+   "rs": 53
   },
   {
    "ticker": "ANF",
@@ -11803,9 +11266,7 @@
    "above50": true,
    "above200": true,
    "score": 45.8,
-   "rs": 97,
-   "per": 14.2,
-   "psr": 1.43
+   "rs": 97
   },
   {
    "ticker": "ATEX",
@@ -11828,9 +11289,7 @@
    "above50": true,
    "above200": true,
    "score": 45.59,
-   "rs": 98,
-   "per": 220.2,
-   "psr": 221.02
+   "rs": 98
   },
   {
    "ticker": "INTR",
@@ -11853,9 +11312,7 @@
    "above50": false,
    "above200": false,
    "score": 44.95,
-   "rs": 17,
-   "per": 6.8,
-   "psr": 0.22
+   "rs": 17
   },
   {
    "ticker": "IMVT",
@@ -11878,9 +11335,7 @@
    "above50": true,
    "above200": true,
    "score": 44.17,
-   "rs": 82,
-   "per": null,
-   "psr": null
+   "rs": 82
   },
   {
    "ticker": "CAR",
@@ -11903,9 +11358,7 @@
    "above50": true,
    "above200": false,
    "score": 43.15,
-   "rs": 64,
-   "per": null,
-   "psr": 0.43
+   "rs": 64
   },
   {
    "ticker": "EWTX",
@@ -11928,9 +11381,7 @@
    "above50": true,
    "above200": true,
    "score": 42.28,
-   "rs": 92,
-   "per": 5.8,
-   "psr": null
+   "rs": 92
   },
   {
    "ticker": "CTY",
@@ -11953,9 +11404,7 @@
    "above50": null,
    "above200": null,
    "score": 42.16,
-   "rs": null,
-   "per": null,
-   "psr": 93.55
+   "rs": null
   },
   {
    "ticker": "CODI",
@@ -11978,9 +11427,7 @@
    "above50": true,
    "above200": true,
    "score": 41.69,
-   "rs": 95,
-   "per": null,
-   "psr": 0.61
+   "rs": 95
   },
   {
    "ticker": "COTY",
@@ -12003,9 +11450,7 @@
    "above50": true,
    "above200": true,
    "score": 41.32,
-   "rs": 96,
-   "per": null,
-   "psr": 0.67
+   "rs": 96
   },
   {
    "ticker": "LIND",
@@ -12039,12 +11484,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 551744472,
+   "turnover": 551745811,
    "score": 41.12,
    "chart": true,
-   "rs": 98,
-   "per": null,
-   "psr": 3.1
+   "rs": 98
   },
   {
    "ticker": "JBLU",
@@ -12067,9 +11510,7 @@
    "above50": true,
    "above200": false,
    "score": 40.78,
-   "rs": 23,
-   "per": null,
-   "psr": 0.15
+   "rs": 23
   },
   {
    "ticker": "ERAS",
@@ -12092,9 +11533,7 @@
    "above50": true,
    "above200": true,
    "score": 40.62,
-   "rs": 98,
-   "per": null,
-   "psr": null
+   "rs": 98
   },
   {
    "ticker": "ARDT",
@@ -12117,9 +11556,7 @@
    "above50": true,
    "above200": true,
    "score": 39.49,
-   "rs": 96,
-   "per": 15.8,
-   "psr": 0.35
+   "rs": 96
   },
   {
    "ticker": "AAPG",
@@ -12153,12 +11590,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 677942,
+   "turnover": 688307,
    "score": 39.32,
    "chart": true,
-   "rs": 21,
-   "per": null,
-   "psr": 2.32
+   "rs": 21
   },
   {
    "ticker": "CELC",
@@ -12181,9 +11616,7 @@
    "above50": true,
    "above200": false,
    "score": 38.86,
-   "rs": 17,
-   "per": null,
-   "psr": null
+   "rs": 17
   },
   {
    "ticker": "VYX",
@@ -12206,9 +11639,7 @@
    "above50": true,
    "above200": true,
    "score": 38.83,
-   "per": 20.9,
-   "rs": 87,
-   "psr": 0.59
+   "rs": 87
   },
   {
    "ticker": "AVEX",
@@ -12231,9 +11662,7 @@
    "above50": true,
    "above200": null,
    "score": 38.22,
-   "rs": null,
-   "per": null,
-   "psr": 1.27
+   "rs": null
   },
   {
    "ticker": "KOD",
@@ -12256,9 +11685,7 @@
    "above50": true,
    "above200": true,
    "score": 38.07,
-   "rs": 99,
-   "per": null,
-   "psr": null
+   "rs": 99
   },
   {
    "ticker": "CVCO",
@@ -12281,9 +11708,7 @@
    "above50": true,
    "above200": true,
    "score": 37.69,
-   "rs": 86,
-   "per": 29.9,
-   "psr": 2.25
+   "rs": 86
   },
   {
    "ticker": "AHCO",
@@ -12306,9 +11731,7 @@
    "above50": true,
    "above200": false,
    "score": 37.52,
-   "rs": 60,
-   "per": null,
-   "psr": 0.31
+   "rs": 60
   },
   {
    "ticker": "ATEN",
@@ -12331,9 +11754,7 @@
    "above50": true,
    "above200": true,
    "score": 37.49,
-   "rs": 94,
-   "per": 52.1,
-   "psr": 7.35
+   "rs": 94
   },
   {
    "ticker": "DNTH",
@@ -12356,9 +11777,7 @@
    "above50": true,
    "above200": true,
    "score": 37.49,
-   "rs": 93,
-   "per": null,
-   "psr": 2069.36
+   "rs": 93
   },
   {
    "ticker": "SLGL",
@@ -12397,12 +11816,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 508877481,
+   "turnover": 509547198,
    "score": 432.25,
    "chart": true,
-   "rs": 99,
-   "per": null,
-   "psr": 441.94
+   "rs": 99
   },
   {
    "ticker": "BBCI",
@@ -12425,9 +11842,7 @@
    "above50": null,
    "above200": null,
    "score": 288.14,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "BGIN",
@@ -12450,9 +11865,7 @@
    "above50": true,
    "above200": true,
    "score": 231.41,
-   "rs": 98,
-   "per": null,
-   "psr": 19.11
+   "rs": 98
   },
   {
    "ticker": "SLSN",
@@ -12475,9 +11888,7 @@
    "above50": true,
    "above200": true,
    "score": 210.1,
-   "rs": 97,
-   "per": 92.3,
-   "psr": 3.21
+   "rs": 97
   },
   {
    "ticker": "MF",
@@ -12506,12 +11917,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 346693,
+   "turnover": 349600,
    "score": 199.72,
    "chart": true,
-   "rs": 96,
-   "per": null,
-   "psr": 7.51
+   "rs": 96
   },
   {
    "ticker": "TTEC",
@@ -12534,9 +11943,7 @@
    "above50": true,
    "above200": true,
    "score": 180.64,
-   "rs": 98,
-   "per": null,
-   "psr": 0.09
+   "rs": 98
   },
   {
    "ticker": "OTLY",
@@ -12559,9 +11966,7 @@
    "above50": true,
    "above200": true,
    "score": 179.77,
-   "rs": 77,
-   "per": null,
-   "psr": 0.47
+   "rs": 77
   },
   {
    "ticker": "EGG",
@@ -12584,9 +11989,7 @@
    "above50": true,
    "above200": true,
    "score": 165.69,
-   "rs": 99,
-   "per": null,
-   "psr": 48.51
+   "rs": 99
   },
   {
    "ticker": "AEHL",
@@ -12609,9 +12012,7 @@
    "above50": true,
    "above200": false,
    "score": 158.84,
-   "rs": 54,
-   "per": null,
-   "psr": 3.41
+   "rs": 54
   },
   {
    "ticker": "VRXA",
@@ -12634,9 +12035,7 @@
    "above50": true,
    "above200": false,
    "score": 134.64,
-   "rs": 12,
-   "per": null,
-   "psr": 9477.09
+   "rs": 12
   },
   {
    "ticker": "CPIX",
@@ -12659,9 +12058,7 @@
    "above50": true,
    "above200": true,
    "score": 134.32,
-   "rs": 97,
-   "per": null,
-   "psr": 2.7
+   "rs": 97
   },
   {
    "ticker": "ZJYL",
@@ -12685,8 +12082,7 @@
    "above200": true,
    "score": 120.31,
    "per": 20.3,
-   "rs": 93,
-   "psr": 30.02
+   "rs": 93
   },
   {
    "ticker": "RSSS",
@@ -12709,9 +12105,7 @@
    "above50": true,
    "above200": true,
    "score": 114.36,
-   "rs": 90,
-   "per": 34.9,
-   "psr": 2.29
+   "rs": 90
   },
   {
    "ticker": "ATER",
@@ -12734,9 +12128,7 @@
    "above50": true,
    "above200": true,
    "score": 114.17,
-   "rs": 99,
-   "per": null,
-   "psr": 5.29
+   "rs": 98
   },
   {
    "ticker": "POM",
@@ -12759,9 +12151,7 @@
    "above50": true,
    "above200": true,
    "score": 113.22,
-   "rs": 96,
-   "per": null,
-   "psr": 0.25
+   "rs": 96
   },
   {
    "ticker": "LVWR",
@@ -12784,9 +12174,7 @@
    "above50": true,
    "above200": true,
    "score": 112.52,
-   "rs": 44,
-   "per": null,
-   "psr": 10.26
+   "rs": 44
   },
   {
    "ticker": "TMCR",
@@ -12815,12 +12203,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 321319,
+   "turnover": 321507,
    "score": 105.0,
    "chart": true,
-   "rs": null,
-   "per": null,
-   "psr": null
+   "rs": null
   },
   {
    "ticker": "NUAI",
@@ -12843,9 +12229,7 @@
    "above50": true,
    "above200": true,
    "score": 100.45,
-   "rs": 54,
-   "per": null,
-   "psr": 777.8
+   "rs": 54
   },
   {
    "ticker": "PEPG",
@@ -12868,9 +12252,7 @@
    "above50": true,
    "above200": true,
    "score": 98.23,
-   "rs": 94,
-   "per": null,
-   "psr": null
+   "rs": 94
   },
   {
    "ticker": "TLSA",
@@ -12899,12 +12281,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1675995,
+   "turnover": 1676529,
    "score": 95.5,
    "chart": true,
-   "rs": 30,
-   "per": null,
-   "psr": null
+   "rs": 30
   },
   {
    "ticker": "LAES",
@@ -12933,12 +12313,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 205355407,
+   "turnover": 207195721,
    "score": 90.28,
    "chart": true,
-   "rs": 7,
-   "per": null,
-   "psr": 12.45
+   "rs": 7
   },
   {
    "ticker": "BGS",
@@ -12967,12 +12345,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 16001903,
+   "turnover": 16002294,
    "score": 85.04,
    "chart": true,
-   "rs": 51,
-   "per": null,
-   "psr": 0.18
+   "rs": 51
   },
   {
    "ticker": "STRO",
@@ -13001,12 +12377,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3793664,
+   "turnover": 3793398,
    "score": 84.53,
    "chart": true,
-   "rs": 18,
-   "per": null,
-   "psr": 4.13
+   "rs": 18
   },
   {
    "ticker": "KDK",
@@ -13029,9 +12403,7 @@
    "above50": false,
    "above200": false,
    "score": 83.6,
-   "rs": 1,
-   "per": 1.9,
-   "psr": 27.72
+   "rs": 1
   },
   {
    "ticker": "CBIO",
@@ -13070,12 +12442,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 85466088,
+   "turnover": 85512963,
    "score": 79.33,
    "chart": true,
-   "rs": 86,
-   "per": null,
-   "psr": 49.19
+   "rs": 85
   },
   {
    "ticker": "ARQ",
@@ -13098,9 +12468,7 @@
    "above50": true,
    "above200": true,
    "score": 74.46,
-   "rs": 73,
-   "per": null,
-   "psr": 1.05
+   "rs": 72
   },
   {
    "ticker": "SSP",
@@ -13123,9 +12491,7 @@
    "above50": true,
    "above200": true,
    "score": 74.08,
-   "rs": 69,
-   "per": null,
-   "psr": 0.14
+   "rs": 69
   },
   {
    "ticker": "TLS",
@@ -13148,9 +12514,7 @@
    "above50": true,
    "above200": true,
    "score": 70.8,
-   "rs": 97,
-   "per": null,
-   "psr": 3.26
+   "rs": 97
   },
   {
    "ticker": "IMUX",
@@ -13173,9 +12537,7 @@
    "above50": true,
    "above200": false,
    "score": 69.65,
-   "rs": 29,
-   "per": null,
-   "psr": null
+   "rs": 29
   },
   {
    "ticker": "ZIP",
@@ -13198,9 +12560,8 @@
    "above50": true,
    "above200": true,
    "score": 68.55,
-   "per": 12.7,
-   "rs": 98,
-   "psr": 1.01
+   "per": 12.1,
+   "rs": 98
   },
   {
    "ticker": "GTN",
@@ -13223,9 +12584,7 @@
    "above50": true,
    "above200": true,
    "score": 67.52,
-   "rs": 92,
-   "per": 20.7,
-   "psr": 0.18
+   "rs": 92
   },
   {
    "ticker": "NGEN",
@@ -13248,9 +12607,7 @@
    "above50": true,
    "above200": false,
    "score": 66.89,
-   "rs": 26,
-   "per": null,
-   "psr": null
+   "rs": 26
   },
   {
    "ticker": "GUER",
@@ -13273,9 +12630,7 @@
    "above50": true,
    "above200": true,
    "score": 65.34,
-   "rs": 98,
-   "per": null,
-   "psr": 3.64
+   "rs": 98
   },
   {
    "ticker": "BHR",
@@ -13298,9 +12653,7 @@
    "above50": true,
    "above200": false,
    "score": 63.17,
-   "rs": 20,
-   "per": null,
-   "psr": 0.19
+   "rs": 20
   },
   {
    "ticker": "LYEL",
@@ -13329,12 +12682,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 2673802,
+   "turnover": 2673161,
    "score": 62.97,
    "chart": true,
-   "rs": 39,
-   "per": null,
-   "psr": 35067.88
+   "rs": 39
   },
   {
    "ticker": "LXEO",
@@ -13357,9 +12708,7 @@
    "above50": true,
    "above200": false,
    "score": 62.44,
-   "rs": 14,
-   "per": null,
-   "psr": null
+   "rs": 14
   },
   {
    "ticker": "FOSL",
@@ -13382,9 +12731,7 @@
    "above50": true,
    "above200": true,
    "score": 61.91,
-   "rs": 98,
-   "per": null,
-   "psr": 0.56
+   "rs": 98
   },
   {
    "ticker": "NERV",
@@ -13413,12 +12760,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 886614,
+   "turnover": 886542,
    "score": 61.68,
    "chart": true,
-   "rs": 9,
-   "per": null,
-   "psr": null
+   "rs": 9
   },
   {
    "ticker": "IRWD",
@@ -13441,9 +12786,7 @@
    "above50": true,
    "above200": true,
    "score": 61.66,
-   "rs": 92,
-   "per": 6.0,
-   "psr": 2.23
+   "rs": 92
   },
   {
    "ticker": "FIP",
@@ -13466,9 +12809,7 @@
    "above50": true,
    "above200": false,
    "score": 61.4,
-   "rs": 47,
-   "per": null,
-   "psr": 0.65
+   "rs": 47
   },
   {
    "ticker": "EVC",
@@ -13491,9 +12832,7 @@
    "above50": true,
    "above200": true,
    "score": 60.05,
-   "rs": 98,
-   "per": 30.6,
-   "psr": 1.0
+   "rs": 98
   },
   {
    "ticker": "IPSC",
@@ -13516,9 +12855,7 @@
    "above50": true,
    "above200": false,
    "score": 59.4,
-   "rs": 86,
-   "per": null,
-   "psr": null
+   "rs": 86
   },
   {
    "ticker": "SCZM",
@@ -13541,9 +12878,7 @@
    "above50": true,
    "above200": true,
    "score": 58.17,
-   "rs": 49,
-   "per": 12.7,
-   "psr": 1.57
+   "rs": 49
   },
   {
    "ticker": "SHIM",
@@ -13566,9 +12901,7 @@
    "above50": true,
    "above200": false,
    "score": 56.83,
-   "rs": 63,
-   "per": null,
-   "psr": 0.35
+   "rs": 63
   },
   {
    "ticker": "SIDU",
@@ -13591,9 +12924,7 @@
    "above50": false,
    "above200": false,
    "score": 56.41,
-   "rs": 16,
-   "per": null,
-   "psr": 41.5
+   "rs": 16
   },
   {
    "ticker": "TARA",
@@ -13616,9 +12947,7 @@
    "above50": true,
    "above200": false,
    "score": 55.89,
-   "rs": 11,
-   "per": null,
-   "psr": null
+   "rs": 11
   },
   {
    "ticker": "TCX",
@@ -13641,9 +12970,7 @@
    "above50": true,
    "above200": true,
    "score": 55.88,
-   "rs": 64,
-   "per": null,
-   "psr": 0.42
+   "rs": 64
   },
   {
    "ticker": "FIRY",
@@ -13666,9 +12993,7 @@
    "above50": true,
    "above200": true,
    "score": 53.9,
-   "rs": 99,
-   "per": null,
-   "psr": 1.88
+   "rs": 99
   },
   {
    "ticker": "SJT",
@@ -13691,9 +13016,7 @@
    "above50": true,
    "above200": true,
    "score": 53.79,
-   "rs": 90,
-   "per": null,
-   "psr": null
+   "rs": 90
   },
   {
    "ticker": "PRLD",
@@ -13716,9 +13039,7 @@
    "above50": true,
    "above200": true,
    "score": 53.74,
-   "rs": 94,
-   "per": null,
-   "psr": 13.66
+   "rs": 94
   }
  ],
  "top_n": 50,
@@ -13751,7 +13072,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20380781429,
+   "turnover": 20762292558,
    "score": 13.83,
    "chart": true,
    "rs": 32
@@ -13783,7 +13104,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12692032543,
+   "turnover": 13022374770,
    "score": 12.46,
    "chart": true,
    "rs": 32
@@ -13820,7 +13141,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 11689542348,
+   "turnover": 11804132338,
    "chart": true,
    "rs": 66
   },
@@ -13851,7 +13172,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12831303588,
+   "turnover": 12899974645,
    "chart": true,
    "rs": null
   },
@@ -13882,7 +13203,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3824547658,
+   "turnover": 3841573506,
    "chart": true,
    "rs": 58
   },
@@ -13913,7 +13234,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1449682299,
+   "turnover": 1458319104,
    "score": 11.67,
    "chart": true,
    "rs": 56
@@ -13945,7 +13266,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7392192326,
+   "turnover": 7453676736,
    "chart": true,
    "rs": 45
   },
@@ -13976,9 +13297,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3699653042,
+   "turnover": 3701335545,
    "chart": true,
-   "rs": 21
+   "rs": 20
   },
   {
    "ticker": "CRWD",
@@ -14007,7 +13328,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4106517262,
+   "turnover": 4110795572,
    "chart": true,
    "rs": 95
   },
@@ -14038,10 +13359,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1837590303,
+   "turnover": 1839676966,
    "score": 6.1,
    "chart": true,
-   "rs": 78
+   "rs": 77
   },
   {
    "ticker": "APH",
@@ -14075,7 +13396,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1748991376,
+   "turnover": 1749122901,
    "score": 8.88,
    "chart": true,
    "rs": 67
@@ -14107,7 +13428,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2653856361,
+   "turnover": 2706561166,
    "chart": true,
    "rs": 39
   },
@@ -14138,9 +13459,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1283461138,
+   "turnover": 1296843773,
    "chart": true,
-   "per": 23.4,
    "rs": 71
   },
   {
@@ -14170,7 +13490,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1155471901,
+   "turnover": 1155486399,
    "score": 6.58,
    "chart": true,
    "rs": 75
@@ -14202,9 +13522,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 522611416,
+   "turnover": 531733203,
    "chart": true,
-   "per": 26.6,
    "rs": 45
   },
   {
@@ -14239,7 +13558,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1254753393,
+   "turnover": 1270817073,
    "chart": true,
    "rs": 83
   },
@@ -14270,7 +13589,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1501342718,
+   "turnover": 1502017392,
    "score": 7.34,
    "chart": true,
    "rs": 24
@@ -14302,7 +13621,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 3279436833,
+   "turnover": 3304075511,
    "score": 76.4,
    "chart": true,
    "rs": 50
@@ -14339,7 +13658,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1272863852,
+   "turnover": 1365106139,
    "chart": true,
    "rs": 63
   },
@@ -14370,7 +13689,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 57852710,
+   "turnover": 57853548,
    "score": 7.81,
    "chart": true,
    "rs": 70
@@ -14402,9 +13721,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3480292406,
+   "turnover": 3497245194,
    "chart": true,
-   "per": 29.6,
    "rs": 71
   },
   {
@@ -14434,7 +13752,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 931190919,
+   "turnover": 932648677,
    "score": 5.61,
    "chart": true,
    "rs": 54
@@ -14466,9 +13784,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4785760235,
+   "turnover": 5019261367,
    "chart": true,
-   "per": 10.6,
    "rs": 62
   },
   {
@@ -14498,7 +13815,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2178626468,
+   "turnover": 2179663850,
    "score": 26.15,
    "chart": true,
    "rs": 92
@@ -14535,7 +13852,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 315685885,
+   "turnover": 335653387,
    "chart": true,
    "rs": 39
   },
@@ -14566,7 +13883,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3029408327,
+   "turnover": 3030331171,
    "chart": true,
    "rs": 75
   },
@@ -14597,7 +13914,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 143787228,
+   "turnover": 146955800,
    "chart": true,
    "rs": 81
   },
@@ -14628,7 +13945,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 594107159,
+   "turnover": 594106996,
    "chart": true,
    "rs": 73
   },
@@ -14659,9 +13976,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 773221275,
+   "turnover": 773264214,
    "chart": true,
-   "per": 28.5,
    "rs": 40
   },
   {
@@ -14691,7 +14007,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1192070104,
+   "turnover": 1192201875,
    "chart": true,
    "rs": 60
   },
@@ -14722,7 +14038,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 403995608,
+   "turnover": 404060987,
    "score": 8.13,
    "chart": true,
    "rs": 40
@@ -14754,7 +14070,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 598527055,
+   "turnover": 598887459,
    "score": 10.17,
    "chart": true,
    "rs": 78
@@ -14786,7 +14102,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 769463924,
+   "turnover": 771194976,
    "chart": true,
    "rs": 62
   },
@@ -14817,7 +14133,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 583419193,
+   "turnover": 583435150,
    "chart": true,
    "rs": 66
   },
@@ -14853,7 +14169,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1014427338,
+   "turnover": 1015320397,
    "chart": true,
    "rs": 79
   },
@@ -14884,7 +14200,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 101692342,
+   "turnover": 111687093,
    "chart": true,
    "rs": 72
   },
@@ -14915,9 +14231,8 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 190590575,
+   "turnover": 191402004,
    "chart": true,
-   "per": 9.6,
    "rs": 73
   },
   {
@@ -14947,9 +14262,8 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 855951674,
+   "turnover": 855925760,
    "chart": true,
-   "per": 23.8,
    "rs": 79
   },
   {
@@ -14979,7 +14293,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1403168834,
+   "turnover": 1406026250,
    "score": 5.09,
    "chart": true,
    "rs": 73
@@ -15011,9 +14325,8 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 129117640,
+   "turnover": 136750751,
    "chart": true,
-   "per": 23.9,
    "rs": 61
   },
   {
@@ -15048,7 +14361,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1097149130,
+   "turnover": 1125051729,
    "score": 23.56,
    "chart": true,
    "rs": 70
@@ -15085,9 +14398,8 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1055771228,
+   "turnover": 1055763692,
    "chart": true,
-   "per": 25.6,
    "rs": 82
   },
   {
@@ -15117,7 +14429,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1270896747,
+   "turnover": 1290393974,
    "chart": true,
    "rs": 91
   },
@@ -15148,7 +14460,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 401419617,
+   "turnover": 406326547,
    "chart": true,
    "rs": 58
   },
@@ -15184,7 +14496,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 714470184,
+   "turnover": 714526374,
    "chart": true,
    "rs": 62
   },
@@ -15215,7 +14527,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 835390502,
+   "turnover": 835917618,
    "chart": true,
    "rs": 51
   },
@@ -15246,7 +14558,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 672738761,
+   "turnover": 673237762,
    "chart": true,
    "rs": 94
   },
@@ -15277,7 +14589,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4842145347,
+   "turnover": 5010520542,
    "chart": true,
    "rs": 74
   },
@@ -15308,7 +14620,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 895393683,
+   "turnover": 907551931,
    "chart": true,
    "rs": 54
   },
@@ -15339,7 +14651,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 987297436,
+   "turnover": 987361114,
    "chart": true,
    "rs": 88
   },
@@ -15370,7 +14682,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 491050686,
+   "turnover": 491481513,
    "chart": true,
    "rs": 30
   },
@@ -15401,9 +14713,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 711015400,
+   "turnover": 711537723,
    "chart": true,
-   "per": 17.0,
    "rs": 26
   },
   {
@@ -15433,10 +14744,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 62330130,
+   "turnover": 62575048,
    "score": 23.4,
    "chart": true,
-   "per": 38.0,
    "rs": 69
   },
   {
@@ -15466,7 +14776,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 604111855,
+   "turnover": 604438864,
    "chart": true,
    "rs": 92
   },
@@ -15497,7 +14807,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 617691529,
+   "turnover": 659184406,
    "chart": true,
    "rs": 61
   },
@@ -15528,7 +14838,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 809087461,
+   "turnover": 810406490,
    "chart": true,
    "rs": 25
   },
@@ -15559,7 +14869,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1005764210,
+   "turnover": 1017911975,
    "chart": true,
    "rs": 67
   },
@@ -15590,7 +14900,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 550172698,
+   "turnover": 550897278,
    "chart": true,
    "rs": 88
   },
@@ -15621,7 +14931,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 123639109,
+   "turnover": 124462624,
    "chart": true,
    "rs": 59
   },
@@ -15652,7 +14962,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 926726250,
+   "turnover": 928847339,
    "chart": true,
    "rs": 27
   },
@@ -15683,7 +14993,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 46150389,
+   "turnover": 46139887,
    "chart": true,
    "rs": 59
   },
@@ -15719,9 +15029,8 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 809033986,
+   "turnover": 811328666,
    "chart": true,
-   "per": 23.5,
    "rs": null
   },
   {
@@ -15751,7 +15060,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 369700597,
+   "turnover": 388536368,
    "chart": true,
    "rs": 89
   },
@@ -15782,9 +15091,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 132177386,
+   "turnover": 132179461,
    "chart": true,
-   "per": 5.8,
    "rs": 69
   },
   {
@@ -15814,7 +15122,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 16533127,
+   "turnover": 16599615,
    "chart": true,
    "rs": 46
   },
@@ -15845,7 +15153,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 349456591,
+   "turnover": 350644288,
    "chart": true,
    "rs": 35
   },
@@ -15876,9 +15184,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 599437753,
+   "turnover": 601055730,
    "chart": true,
-   "per": 23.7,
    "rs": 81
   },
   {
@@ -15908,7 +15215,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 342666722,
+   "turnover": 343195721,
    "chart": true,
    "rs": 43
   },
@@ -15939,7 +15246,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 700720831,
+   "turnover": 700928569,
    "chart": true,
    "rs": 46
   },
@@ -15970,7 +15277,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 401756919,
+   "turnover": 403672992,
    "chart": true,
    "rs": 30
   },
@@ -16001,10 +15308,9 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 99623412,
+   "turnover": 99631090,
    "score": 34.09,
    "chart": true,
-   "per": 499.9,
    "rs": 24
   },
   {
@@ -16034,10 +15340,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 485741064,
+   "turnover": 485741325,
    "score": 17.64,
    "chart": true,
-   "per": 16.9,
    "rs": 55
   },
   {
@@ -16067,7 +15372,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 330593348,
+   "turnover": 330649276,
    "chart": true,
    "rs": 72
   },
@@ -16098,7 +15403,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 960882633,
+   "turnover": 1023815513,
    "chart": true,
    "rs": 95
   },
@@ -16129,7 +15434,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1039173305,
+   "turnover": 1060742082,
    "chart": true,
    "rs": null
   },
@@ -16160,7 +15465,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 201618063,
+   "turnover": 201681329,
    "score": 14.71,
    "chart": true,
    "rs": 37
@@ -16192,7 +15497,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 277400453,
+   "turnover": 277400819,
    "chart": true,
    "per": 42.2,
    "rs": 47
@@ -16229,7 +15534,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 568277976,
+   "turnover": 568316461,
    "chart": true,
    "rs": 87
   },
@@ -16260,7 +15565,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 254962105,
+   "turnover": 254964638,
    "chart": true,
    "rs": 78
   },
@@ -16291,7 +15596,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 18597668,
+   "turnover": 18596399,
    "chart": true,
    "rs": 48
   },
@@ -16322,7 +15627,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 267146759,
+   "turnover": 267138743,
    "chart": true,
    "rs": 37
   },
@@ -16353,7 +15658,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 475649858,
+   "turnover": 493219512,
    "chart": true,
    "rs": 9
   },
@@ -16384,7 +15689,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 160545325,
+   "turnover": 160540125,
    "chart": true,
    "rs": 74
   },
@@ -16415,7 +15720,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 163669144,
+   "turnover": 163668227,
    "chart": true,
    "rs": 74
   },
@@ -16446,7 +15751,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 482590290,
+   "turnover": 482660277,
    "chart": true,
    "rs": 26
   },
@@ -16477,9 +15782,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 153843384,
+   "turnover": 153844615,
    "chart": true,
-   "rs": 93
+   "rs": 92
   },
   {
    "ticker": "IEX",
@@ -16508,7 +15813,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 383400318,
+   "turnover": 383397306,
    "chart": true,
    "rs": 72
   },
@@ -16539,7 +15844,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 267036045,
+   "turnover": 267500757,
    "chart": true,
    "rs": 36
   },
@@ -16570,7 +15875,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 22729668,
+   "turnover": 22731911,
    "score": 3.1,
    "chart": true,
    "rs": 21
@@ -16602,7 +15907,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 253692277,
+   "turnover": 253700792,
    "score": 8.81,
    "chart": true,
    "rs": 49
@@ -16639,7 +15944,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 204563984,
+   "turnover": 204576659,
    "chart": true,
    "rs": 91
   },
@@ -16670,7 +15975,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 25128397,
+   "turnover": 25126877,
    "score": 8.87,
    "chart": true,
    "rs": 52
@@ -16707,7 +16012,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 421102837,
+   "turnover": 421108900,
    "score": 26.03,
    "chart": true,
    "rs": 72
@@ -16739,7 +16044,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 170038873,
+   "turnover": 170042211,
    "chart": true,
    "rs": 23
   },
@@ -16770,7 +16075,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 89465515,
+   "turnover": 89520313,
    "score": 4.91,
    "chart": true,
    "rs": null
@@ -16802,10 +16107,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1440886119,
+   "turnover": 1440887500,
    "score": 6.85,
    "chart": true,
-   "per": 24.1,
    "rs": 63
   },
   {
@@ -16835,7 +16139,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 144449648,
+   "turnover": 144479649,
    "score": 9.86,
    "chart": true,
    "rs": 60
@@ -16867,7 +16171,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 423141805,
+   "turnover": 423312012,
    "chart": true,
    "rs": 44
   },
@@ -16898,7 +16202,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 119543542,
+   "turnover": 119558619,
    "chart": true,
    "rs": 54
   },
@@ -16929,7 +16233,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1170892615,
+   "turnover": 1171439108,
    "chart": true,
    "rs": 13
   },
@@ -16960,7 +16264,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 290656374,
+   "turnover": 290662610,
    "chart": true,
    "rs": 77
   },
@@ -16991,7 +16295,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 77776985,
+   "turnover": 77783716,
    "chart": true,
    "rs": 51
   },
@@ -17022,7 +16326,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 172817462,
+   "turnover": 184760706,
    "chart": true,
    "rs": 83
   },
@@ -17053,7 +16357,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 168131661,
+   "turnover": 168131089,
    "score": 8.94,
    "chart": true,
    "rs": 56
@@ -17085,9 +16389,9 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 473220734,
+   "turnover": 473571692,
    "chart": true,
-   "rs": 50
+   "rs": 51
   },
   {
    "ticker": "INIO",
@@ -17116,7 +16420,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 137390451,
+   "turnover": 137408281,
    "chart": true,
    "rs": null
   },
@@ -17147,7 +16451,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 126977284,
+   "turnover": 126974388,
    "score": 9.32,
    "chart": true,
    "rs": 29
@@ -17179,7 +16483,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 91209098,
+   "turnover": 91211800,
    "chart": true,
    "rs": 64
   },
@@ -17210,7 +16514,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9308025,
+   "turnover": 9310728,
    "score": 5.29,
    "chart": true,
    "rs": 49
@@ -17252,7 +16556,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 212879974,
+   "turnover": 212919025,
    "chart": true,
    "rs": 92
   },
@@ -17288,7 +16592,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 187637674,
+   "turnover": 187965827,
    "chart": true,
    "rs": 37
   },
@@ -17319,7 +16623,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 123179904,
+   "turnover": 123190031,
    "score": 11.9,
    "chart": true,
    "rs": 88
@@ -17356,7 +16660,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 116988489,
+   "turnover": 116991213,
    "score": 3.39,
    "chart": true,
    "rs": 80
@@ -17388,7 +16692,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 145633755,
+   "turnover": 145732154,
    "chart": true,
    "rs": 19
   },
@@ -17429,7 +16733,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1285426893,
+   "turnover": 1287689341,
    "score": 129.69,
    "chart": true,
    "rs": 90
@@ -17461,7 +16765,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 165524071,
+   "turnover": 165522532,
    "score": 17.04,
    "chart": true,
    "rs": 34
@@ -17493,7 +16797,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 138199121,
+   "turnover": 138227103,
    "chart": true,
    "rs": 23
   },
@@ -17524,7 +16828,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 74832853,
+   "turnover": 74834697,
    "chart": true,
    "rs": 40
   },
@@ -17555,7 +16859,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 146607813,
+   "turnover": 146611707,
    "chart": true,
    "rs": 22
   },
@@ -17586,7 +16890,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 123338151,
+   "turnover": 123340878,
    "chart": true,
    "rs": 26
   },
@@ -17617,7 +16921,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 229519809,
+   "turnover": 229590239,
    "score": 25.79,
    "chart": true,
    "rs": 36
@@ -17649,10 +16953,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 240668508,
+   "turnover": 240702112,
    "score": 11.55,
    "chart": true,
-   "per": 22.4,
    "rs": 97
   },
   {
@@ -17687,7 +16990,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 158473909,
+   "turnover": 158465910,
    "chart": true,
    "rs": 81
   },
@@ -17718,7 +17021,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 126203666,
+   "turnover": 129417237,
    "chart": true,
    "rs": 85
   },
@@ -17749,7 +17052,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 82643800,
+   "turnover": 82662500,
    "score": 10.14,
    "chart": true,
    "rs": 17
@@ -17781,7 +17084,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 82794677,
+   "turnover": 82798898,
    "chart": true,
    "rs": 71
   },
@@ -17812,7 +17115,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 132423945,
+   "turnover": 132421956,
    "chart": true,
    "rs": 16
   },
@@ -17843,7 +17146,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 20137611,
+   "turnover": 21974855,
    "chart": true,
    "rs": 53
   },
@@ -17874,9 +17177,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 188917310,
+   "turnover": 189029359,
    "chart": true,
-   "per": 112.7,
    "rs": 48
   },
   {
@@ -17906,7 +17208,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 81747274,
+   "turnover": 81746119,
    "chart": true,
    "rs": 46
   },
@@ -17937,7 +17239,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 52965990,
+   "turnover": 52970692,
    "score": 22.87,
    "chart": true,
    "rs": 96
@@ -17969,7 +17271,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 263613588,
+   "turnover": 263742278,
    "chart": true,
    "rs": 10
   },
@@ -18000,7 +17302,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 123405601,
+   "turnover": 123423923,
    "chart": true,
    "rs": 14
   },
@@ -18031,7 +17333,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 313330447,
+   "turnover": 344253411,
    "chart": true,
    "rs": 28
   },
@@ -18062,7 +17364,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 95438794,
+   "turnover": 95436718,
    "chart": true,
    "rs": 29
   },
@@ -18093,7 +17395,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 132430544,
+   "turnover": 132437665,
    "chart": true,
    "rs": 67
   },
@@ -18124,7 +17426,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 77575784,
+   "turnover": 77576975,
    "score": 7.99,
    "chart": true,
    "rs": 47
@@ -18156,7 +17458,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7106599,
+   "turnover": 7409584,
    "chart": true,
    "rs": 41
   },
@@ -18187,7 +17489,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 45374178,
+   "turnover": 46673989,
    "chart": true,
    "rs": 77
   },
@@ -18218,7 +17520,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 103522976,
+   "turnover": 103522278,
    "chart": true,
    "rs": 51
   },
@@ -18249,7 +17551,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 195481050,
+   "turnover": 195483050,
    "chart": true,
    "rs": 67
   },
@@ -18280,7 +17582,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 595041862,
+   "turnover": 597834352,
    "chart": true,
    "rs": 16
   },
@@ -18311,7 +17613,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 87867295,
+   "turnover": 87866198,
    "chart": true,
    "rs": 50
   },
@@ -18342,7 +17644,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 87981222,
+   "turnover": 87981791,
    "chart": true,
    "rs": 56
   },
@@ -18373,7 +17675,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 217904963,
+   "turnover": 220224025,
    "chart": true,
    "rs": 58
   },
@@ -18404,7 +17706,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 21689093,
+   "turnover": 21736708,
    "chart": true,
    "rs": 44
   },
@@ -18435,7 +17737,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 133686458,
+   "turnover": 133697329,
    "chart": true,
    "rs": 85
   },
@@ -18466,7 +17768,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 25702193,
+   "turnover": 27517686,
    "chart": true,
    "rs": 86
   },
@@ -18497,7 +17799,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 121662197,
+   "turnover": 121658470,
    "score": 36.4,
    "chart": true,
    "rs": 80
@@ -18529,7 +17831,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 75785460,
+   "turnover": 77825089,
    "chart": true,
    "rs": 35
   },
@@ -18560,7 +17862,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 37514695,
+   "turnover": 37518472,
    "score": 3.1,
    "chart": true,
    "rs": 94
@@ -18592,7 +17894,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 37450927,
+   "turnover": 37448369,
    "chart": true,
    "rs": 18
   },
@@ -18633,7 +17935,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 70259993,
+   "turnover": 70274468,
    "chart": true,
    "rs": 75
   },
@@ -18664,7 +17966,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 58607351,
+   "turnover": 58607322,
    "chart": true,
    "rs": 11
   },
@@ -18695,7 +17997,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 50096339,
+   "turnover": 52177742,
    "chart": true,
    "rs": 56
   },
@@ -18726,7 +18028,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 61050647,
+   "turnover": 61051276,
    "score": 6.66,
    "chart": true,
    "rs": 49
@@ -18789,10 +18091,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 206209535,
+   "turnover": 206216867,
    "score": 18.18,
    "chart": true,
-   "per": 36.2,
    "rs": 65
   },
   {
@@ -18822,9 +18123,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5447699,
+   "turnover": 5448432,
    "chart": true,
-   "per": 24.9,
    "rs": 20
   },
   {
@@ -18859,7 +18159,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 156211360,
+   "turnover": 156206714,
    "score": 9.24,
    "chart": true,
    "rs": 88
@@ -18891,7 +18191,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 105137623,
+   "turnover": 105222286,
    "score": 21.42,
    "chart": true,
    "rs": 99
@@ -18923,7 +18223,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 107892943,
+   "turnover": 108224873,
    "score": 51.49,
    "chart": true,
    "rs": 49
@@ -18955,7 +18255,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 131511853,
+   "turnover": 131512235,
    "chart": true,
    "rs": 75
   },
@@ -18986,9 +18286,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 113261882,
+   "turnover": 117288441,
    "chart": true,
-   "per": 40.0,
    "rs": 64
   },
   {
@@ -19049,7 +18348,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 61849261,
+   "turnover": 61849344,
    "chart": true,
    "rs": 91
   },
@@ -19080,9 +18379,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 27515992,
+   "turnover": 27526443,
    "chart": true,
-   "per": 4.9,
    "rs": 85
   },
   {
@@ -19112,7 +18410,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 13989905,
+   "turnover": 13990229,
    "chart": true,
    "rs": 21
   },
@@ -19148,9 +18446,9 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 46564058,
+   "turnover": 46581536,
    "chart": true,
-   "rs": 31
+   "rs": 30
   },
   {
    "ticker": "DNLI",
@@ -19179,7 +18477,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 39407820,
+   "turnover": 39641352,
    "score": 25.02,
    "chart": true,
    "rs": 52
@@ -19211,7 +18509,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 120150796,
+   "turnover": 120877025,
    "score": 12.25,
    "chart": true,
    "rs": 29
@@ -19243,7 +18541,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 38462299,
+   "turnover": 38489473,
    "chart": true,
    "rs": 56
   },
@@ -19274,7 +18572,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 62885251,
+   "turnover": 62898810,
    "chart": true,
    "rs": 16
   },
@@ -19305,9 +18603,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 41279382,
+   "turnover": 41288512,
    "chart": true,
-   "per": 4.5,
    "rs": 80
   },
   {
@@ -19337,7 +18634,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 77618596,
+   "turnover": 77654362,
    "chart": true,
    "rs": 23
   },
@@ -19368,10 +18665,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 67122137,
+   "turnover": 67123167,
    "score": 9.75,
    "chart": true,
-   "per": 28.4,
    "rs": 82
   },
   {
@@ -19401,7 +18697,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 32695773,
+   "turnover": 32693497,
    "score": 12.96,
    "chart": true,
    "rs": 86
@@ -19433,7 +18729,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 18448235,
+   "turnover": 18448367,
    "chart": true,
    "rs": 69
   },
@@ -19464,7 +18760,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 101582448,
+   "turnover": 101583440,
    "chart": true,
    "rs": 46
   },
@@ -19495,7 +18791,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23312121,
+   "turnover": 23413041,
    "chart": true,
    "rs": 56
   },
@@ -19531,7 +18827,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3090711,
+   "turnover": 3090882,
    "score": 4.43,
    "chart": true,
    "rs": 49
@@ -19563,7 +18859,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7474048,
+   "turnover": 7744952,
    "chart": true,
    "rs": 10
   },
@@ -19599,7 +18895,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 85829372,
+   "turnover": 85836538,
    "chart": true,
    "rs": 34
   },
@@ -19635,7 +18931,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 35885376,
+   "turnover": 36226785,
    "chart": true,
    "rs": 68
   },
@@ -19666,7 +18962,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 30520932,
+   "turnover": 30528180,
    "chart": true,
    "rs": 42
   },
@@ -19697,7 +18993,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23762589,
+   "turnover": 23768975,
    "chart": true,
    "rs": 70
   },
@@ -19728,7 +19024,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23853330,
+   "turnover": 23853195,
    "chart": true,
    "rs": 51
   },
@@ -19759,7 +19055,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6918531,
+   "turnover": 8561761,
    "chart": true,
    "rs": 60
   },
@@ -19790,7 +19086,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 13799901,
+   "turnover": 14084570,
    "chart": true,
    "rs": null
   },
@@ -19821,7 +19117,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 135271236,
+   "turnover": 135342848,
    "chart": true,
    "rs": 15
   },
@@ -19852,9 +19148,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 28579265,
+   "turnover": 28578875,
    "chart": true,
-   "per": 37.8,
    "rs": 66
   },
   {
@@ -19884,7 +19179,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 25212849,
+   "turnover": 25212869,
    "score": 26.75,
    "chart": true,
    "rs": 28
@@ -19916,7 +19211,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23500115,
+   "turnover": 23503435,
    "chart": true,
    "rs": 65
   },
@@ -19952,7 +19247,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 8111534,
+   "turnover": 8111994,
    "chart": true,
    "rs": 83
   },
@@ -19988,7 +19283,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 35104439,
+   "turnover": 35123000,
    "score": 17.96,
    "chart": true,
    "rs": 24
@@ -20025,7 +19320,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 551744472,
+   "turnover": 551745811,
    "score": 41.12,
    "chart": true,
    "rs": 98
@@ -20057,7 +19352,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 51463090,
+   "turnover": 51473069,
    "chart": true,
    "rs": 10
   },
@@ -20088,7 +19383,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 53058301,
+   "turnover": 53058664,
    "chart": true,
    "rs": 8
   },
@@ -20119,7 +19414,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 15692529,
+   "turnover": 15692437,
    "chart": true,
    "rs": 87
   },
@@ -20150,7 +19445,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 38110697,
+   "turnover": 38343444,
    "chart": true,
    "rs": 89
   },
@@ -20181,7 +19476,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7565945,
+   "turnover": 7564620,
    "chart": true,
    "rs": 66
   },
@@ -20217,7 +19512,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 41426130,
+   "turnover": 42973407,
    "chart": true,
    "rs": 87
   },
@@ -20248,7 +19543,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5647210,
+   "turnover": 5646720,
    "chart": true,
    "rs": 48
   },
@@ -20279,9 +19574,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1584071,
+   "turnover": 1585448,
    "chart": true,
-   "per": 5.2,
    "rs": 47
   },
   {
@@ -20311,7 +19605,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3590051,
+   "turnover": 3589784,
    "score": 3.4,
    "chart": true,
    "rs": 40
@@ -20343,7 +19637,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 42906023,
+   "turnover": 42932063,
    "chart": true,
    "rs": null
   },
@@ -20384,7 +19678,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 107087,
+   "turnover": 112329,
    "score": 14.71,
    "chart": true,
    "rs": 47
@@ -20416,7 +19710,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 36941028,
+   "turnover": 36944911,
    "chart": true,
    "rs": 78
   },
@@ -20447,7 +19741,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 17307185,
+   "turnover": 17307146,
    "chart": true,
    "rs": 42
   },
@@ -20478,7 +19772,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 28216251,
+   "turnover": 28202736,
    "chart": true,
    "rs": 21
   },
@@ -20509,7 +19803,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 12396108,
+   "turnover": 12396304,
    "chart": true,
    "rs": 79
   },
@@ -20540,7 +19834,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20184135,
+   "turnover": 22512672,
    "chart": true,
    "rs": 48
   },
@@ -20571,7 +19865,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 56994544,
+   "turnover": 57166301,
    "chart": true,
    "rs": 87
   },
@@ -20607,7 +19901,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 6093294,
+   "turnover": 6105568,
    "score": 25.57,
    "chart": true,
    "rs": 84
@@ -20639,7 +19933,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 36570264,
+   "turnover": 36569701,
    "chart": true,
    "rs": 40
   },
@@ -20670,7 +19964,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7937572,
+   "turnover": 7937902,
    "chart": true,
    "rs": null
   },
@@ -20701,7 +19995,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 16006803,
+   "turnover": 16012807,
    "score": 17.89,
    "chart": true,
    "rs": 84
@@ -20738,7 +20032,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 5974478,
+   "turnover": 5974779,
    "score": 9.02,
    "chart": true,
    "rs": 31
@@ -20770,7 +20064,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 21650196,
+   "turnover": 21650412,
    "score": 22.0,
    "chart": true,
    "rs": 38
@@ -20802,7 +20096,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7969456,
+   "turnover": 7981512,
    "chart": true,
    "rs": null
   },
@@ -20833,7 +20127,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 44200246,
+   "turnover": 44237298,
    "score": 27.16,
    "chart": true,
    "rs": 19
@@ -20865,7 +20159,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2172299,
+   "turnover": 2172192,
    "chart": true,
    "rs": 40
   },
@@ -20896,7 +20190,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 16580635,
+   "turnover": 54176736,
    "score": 11.19,
    "chart": true,
    "rs": 41
@@ -20928,7 +20222,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 92712446,
+   "turnover": 94350960,
    "chart": true,
    "rs": 97
   },
@@ -20959,7 +20253,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20645592,
+   "turnover": 20646210,
    "chart": true,
    "rs": 7
   },
@@ -20990,7 +20284,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 73061800,
+   "turnover": 73077140,
    "chart": true,
    "rs": 1
   },
@@ -21021,7 +20315,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 14965357,
+   "turnover": 14961588,
    "chart": true,
    "rs": 67
   },
@@ -21052,7 +20346,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 34772672,
+   "turnover": 34796992,
    "chart": true,
    "rs": 4
   },
@@ -21088,7 +20382,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 677942,
+   "turnover": 688307,
    "score": 39.32,
    "chart": true,
    "rs": 21
@@ -21120,10 +20414,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 25116165,
+   "turnover": 25128249,
    "score": 25.16,
    "chart": true,
-   "rs": 98
+   "rs": 97
   },
   {
    "ticker": "NBR",
@@ -21152,7 +20446,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20390846,
+   "turnover": 20389740,
    "chart": true,
    "rs": 60
   },
@@ -21183,7 +20477,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5815780,
+   "turnover": 5818332,
    "chart": true,
    "rs": null
   },
@@ -21214,9 +20508,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 19852404,
+   "turnover": 19852068,
    "chart": true,
-   "per": 292.2,
    "rs": 41
   },
   {
@@ -21246,7 +20539,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 25966043,
+   "turnover": 26274119,
    "chart": true,
    "rs": 10
   },
@@ -21277,7 +20570,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 8413044,
+   "turnover": 8413374,
    "chart": true,
    "rs": 22
   },
@@ -21308,7 +20601,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 30830699,
+   "turnover": 30841903,
    "chart": true,
    "rs": 17
   },
@@ -21339,7 +20632,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 4699824,
+   "turnover": 4728276,
    "score": 46.15,
    "chart": true,
    "rs": 27
@@ -21371,7 +20664,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 8747470,
+   "turnover": 8747439,
    "chart": true,
    "rs": 23
   },
@@ -21402,7 +20695,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 156921,
+   "turnover": 156996,
    "chart": true,
    "rs": 59
   },
@@ -21433,9 +20726,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 13890191,
+   "turnover": 13889681,
    "chart": true,
-   "per": 18.7,
    "rs": 27
   },
   {
@@ -21465,9 +20757,8 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 13576597,
+   "turnover": 13575744,
    "chart": true,
-   "per": 17.2,
    "rs": 21
   },
   {
@@ -21497,7 +20788,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 29842581,
+   "turnover": 29842613,
    "chart": true,
    "rs": 15
   },
@@ -21533,7 +20824,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 43114910,
+   "turnover": 43116059,
    "chart": true,
    "rs": 81
   },
@@ -21564,7 +20855,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 50884748,
+   "turnover": 50885493,
    "chart": true,
    "rs": 65
   },
@@ -21595,7 +20886,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2449041,
+   "turnover": 2450125,
    "score": 10.52,
    "chart": true,
    "rs": 60
@@ -21627,7 +20918,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 22896716,
+   "turnover": 22897209,
    "chart": true,
    "rs": 90
   },
@@ -21658,7 +20949,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 34313402,
+   "turnover": 34313586,
    "chart": true,
    "rs": 89
   },
@@ -21689,7 +20980,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9671220,
+   "turnover": 9670800,
    "chart": true,
    "rs": 32
   },
@@ -21720,7 +21011,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6652445,
+   "turnover": 6652848,
    "chart": true,
    "rs": 48
   },
@@ -21751,7 +21042,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1725940,
+   "turnover": 1726072,
    "score": 34.04,
    "chart": true,
    "rs": null
@@ -21783,7 +21074,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 22545628,
+   "turnover": 22545916,
    "chart": true,
    "rs": 17
   },
@@ -21814,7 +21105,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 6093716,
+   "turnover": 6094854,
    "score": 14.31,
    "chart": true,
    "rs": null
@@ -21846,7 +21137,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 17345854,
+   "turnover": 17345900,
    "score": 12.65,
    "chart": true,
    "rs": 63
@@ -21878,7 +21169,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 14132559,
+   "turnover": 14135121,
    "score": 2.32,
    "chart": true,
    "rs": null
@@ -21910,7 +21201,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3496304,
+   "turnover": 3498304,
    "chart": true,
    "rs": 64
   },
@@ -21941,7 +21232,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3762576,
+   "turnover": 3762871,
    "score": 13.75,
    "chart": true,
    "rs": null
@@ -21973,7 +21264,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 14580785,
+   "turnover": 14585980,
    "chart": true,
    "rs": 34
   },
@@ -22004,7 +21295,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 47018650,
+   "turnover": 47047000,
    "chart": true,
    "rs": 6
   },
@@ -22040,7 +21331,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 10735153,
+   "turnover": 10735866,
    "score": 22.55,
    "chart": true,
    "rs": 50
@@ -22072,7 +21363,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 34667507,
+   "turnover": 34678530,
    "chart": true,
    "rs": 46
   },
@@ -22103,7 +21394,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2170101,
+   "turnover": 2169740,
    "score": 14.2,
    "chart": true,
    "rs": 79
@@ -22135,7 +21426,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 16273506,
+   "turnover": 16896664,
    "chart": true,
    "rs": 71
   },
@@ -22166,7 +21457,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9978463,
+   "turnover": 10062638,
    "score": 6.34,
    "chart": true,
    "rs": 89
@@ -22198,10 +21489,10 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12388769,
+   "turnover": 12388416,
    "score": 21.96,
    "chart": true,
-   "rs": 20
+   "rs": 19
   },
   {
    "ticker": "TRIP",
@@ -22230,7 +21521,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 57477136,
+   "turnover": 57497941,
    "chart": true,
    "rs": 18
   },
@@ -22261,7 +21552,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12305903,
+   "turnover": 12320910,
    "score": 16.2,
    "chart": true,
    "rs": 19
@@ -22273,17 +21564,17 @@
    "sector": "산업재",
    "industry": "Steel/Iron Ore",
    "small": true,
-   "close": 0.6985,
-   "d1": 10.87,
-   "w1": 10.87,
+   "close": 0.7,
+   "d1": 11.11,
+   "w1": 11.11,
    "w1_prev": 23.53,
    "cap": "S",
    "mcap": 833715264.0,
    "mcap_usd": 833715264,
-   "r1w": 36.96,
-   "r1m": -10.45,
-   "rel1w": 30.68,
-   "rel1m": -5.58,
+   "r1w": 37.25,
+   "r1m": -10.26,
+   "rel1w": 30.97,
+   "rel1m": -5.39,
    "above50": false,
    "above200": false,
    "sigs": [
@@ -22293,7 +21584,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5972023,
+   "turnover": 5985070,
    "chart": true,
    "rs": 7
   },
@@ -22324,7 +21615,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 815660,
+   "turnover": 815438,
    "chart": true,
    "rs": 37
   },
@@ -22355,7 +21646,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2992472,
+   "turnover": 2994706,
    "chart": true,
    "rs": null
   },
@@ -22386,7 +21677,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 41335903,
+   "turnover": 41336019,
    "chart": true,
    "rs": 9
   },
@@ -22422,7 +21713,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 4701168,
+   "turnover": 4701246,
    "chart": true,
    "rs": 62
   },
@@ -22453,7 +21744,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 19966307,
+   "turnover": 19965732,
    "score": 16.02,
    "chart": true,
    "rs": 53
@@ -22485,7 +21776,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 16686482,
+   "turnover": 16687827,
    "score": 9.48,
    "chart": true,
    "rs": 13
@@ -22517,7 +21808,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 4373727,
+   "turnover": 4372821,
    "score": 5.14,
    "chart": true,
    "rs": null
@@ -22549,7 +21840,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 19559749,
+   "turnover": 19563570,
    "score": 33.94,
    "chart": true,
    "rs": 66
@@ -22581,7 +21872,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 27723872,
+   "turnover": 27726985,
    "chart": true,
    "rs": 79
   },
@@ -22612,7 +21903,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 10860398,
+   "turnover": 10861134,
    "chart": true,
    "rs": 79
   },
@@ -22648,7 +21939,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 5211872,
+   "turnover": 5212200,
    "chart": true,
    "rs": 96
   },
@@ -22684,7 +21975,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 10767305,
+   "turnover": 10767312,
    "score": 22.29,
    "chart": true,
    "rs": 51
@@ -22716,7 +22007,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9675021,
+   "turnover": 20216431,
    "chart": true,
    "rs": 99
   },
@@ -22747,7 +22038,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 13899219,
+   "turnover": 13989745,
    "score": 10.47,
    "chart": true,
    "rs": 22
@@ -22779,7 +22070,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 175660820,
+   "turnover": 176066801,
    "chart": true,
    "rs": null
   },
@@ -22810,7 +22101,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 29249349,
+   "turnover": 29249792,
    "score": 15.24,
    "chart": true,
    "rs": 69
@@ -22842,7 +22133,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 8455817,
+   "turnover": 8461920,
    "chart": true,
    "rs": 97
   },
@@ -22873,7 +22164,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2756421,
+   "turnover": 2755752,
    "chart": true,
    "rs": 34
   },
@@ -22904,7 +22195,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 24630565,
+   "turnover": 24638047,
    "chart": true,
    "rs": 35
   },
@@ -22935,7 +22226,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3638598,
+   "turnover": 3636360,
    "chart": true,
    "rs": 68
   },
@@ -22966,7 +22257,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6025295,
+   "turnover": 6088936,
    "score": 5.74,
    "chart": true,
    "rs": 93
@@ -22998,7 +22289,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 15822042,
+   "turnover": 15830502,
    "score": 23.19,
    "chart": true,
    "rs": 18
@@ -23030,10 +22321,9 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2275763,
+   "turnover": 2275648,
    "score": 27.64,
    "chart": true,
-   "per": 9.2,
    "rs": 35
   },
   {
@@ -23063,7 +22353,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2285022,
+   "turnover": 2284716,
    "chart": true,
    "rs": 40
   },
@@ -23094,7 +22384,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1273587,
+   "turnover": 1273650,
    "score": 23.53,
    "chart": true,
    "rs": 98
@@ -23126,7 +22416,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9449357,
+   "turnover": 9449610,
    "chart": true,
    "rs": 4
   },
@@ -23157,7 +22447,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23275746,
+   "turnover": 23275855,
    "score": 16.35,
    "chart": true,
    "rs": 6
@@ -23189,7 +22479,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6214672,
+   "turnover": 6214506,
    "score": 12.01,
    "chart": true,
    "rs": 97
@@ -23221,7 +22511,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 12002756,
+   "turnover": 12004626,
    "score": 7.47,
    "chart": true,
    "rs": 10
@@ -23253,7 +22543,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 23709414,
+   "turnover": 23724360,
    "score": 18.63,
    "chart": true,
    "rs": 37
@@ -23285,7 +22575,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4446823,
+   "turnover": 4446966,
    "chart": true,
    "rs": 13
   },
@@ -23316,7 +22606,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 9059861,
+   "turnover": 9075456,
    "chart": true,
    "rs": 8
   },
@@ -23347,7 +22637,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1082377,
+   "turnover": 1081800,
    "score": 3.26,
    "chart": true,
    "rs": 31
@@ -23379,7 +22669,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2409286,
+   "turnover": 2408675,
    "chart": true,
    "rs": 6
   },
@@ -23410,7 +22700,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 4568914,
+   "turnover": 4568752,
    "score": 39.78,
    "chart": true,
    "rs": null
@@ -23442,7 +22732,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 20606385,
+   "turnover": 20623365,
    "chart": true,
    "rs": 92
   },
@@ -23473,7 +22763,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4619924,
+   "turnover": 4620800,
    "chart": true,
    "rs": 30
   },
@@ -23504,7 +22794,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6274783,
+   "turnover": 6277068,
    "chart": true,
    "rs": 39
   },
@@ -23535,7 +22825,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 209307,
+   "turnover": 209350,
    "score": 23.74,
    "chart": true,
    "rs": 1
@@ -23567,7 +22857,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7369473,
+   "turnover": 7369856,
    "score": 4.69,
    "chart": true,
    "rs": 99
@@ -23599,7 +22889,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 104970,
+   "turnover": 105070,
    "chart": true,
    "rs": 19
   },
@@ -23640,10 +22930,10 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 85466088,
+   "turnover": 85512963,
    "score": 79.33,
    "chart": true,
-   "rs": 86
+   "rs": 85
   },
   {
    "ticker": "NTGR",
@@ -23672,7 +22962,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 10714683,
+   "turnover": 10715320,
    "chart": true,
    "rs": 31
   },
@@ -23703,7 +22993,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3425855,
+   "turnover": 3426248,
    "score": 28.59,
    "chart": true,
    "rs": null
@@ -23735,7 +23025,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1186542,
+   "turnover": 1186650,
    "chart": true,
    "rs": 12
   },
@@ -23766,7 +23056,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 14565715,
+   "turnover": 14565870,
    "chart": true,
    "rs": 60
   },
@@ -23797,7 +23087,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 2673802,
+   "turnover": 2673161,
    "score": 62.97,
    "chart": true,
    "rs": 39
@@ -23829,7 +23119,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 6788592,
+   "turnover": 6789027,
    "chart": true,
    "rs": 66
   },
@@ -23860,7 +23150,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 937816,
+   "turnover": 937641,
    "score": 2.8,
    "chart": true,
    "rs": 44
@@ -23892,7 +23182,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4992190,
+   "turnover": 4992366,
    "score": 44.84,
    "chart": true,
    "rs": 82
@@ -23924,7 +23214,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 927832,
+   "turnover": 927870,
    "chart": true,
    "rs": 98
   },
@@ -23955,7 +23245,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7489237,
+   "turnover": 7489398,
    "chart": true,
    "rs": 14
   },
@@ -23986,7 +23276,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 15003071,
+   "turnover": 15328375,
    "chart": true,
    "rs": 80
   },
@@ -24017,7 +23307,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 7741977,
+   "turnover": 10696830,
    "chart": true,
    "rs": 47
   },
@@ -24048,7 +23338,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5692144,
+   "turnover": 5836705,
    "score": 21.03,
    "chart": true,
    "rs": 94
@@ -24080,7 +23370,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 4037555,
+   "turnover": 4037678,
    "chart": true,
    "rs": 80
   },
@@ -24111,7 +23401,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1413215,
+   "turnover": 1413255,
    "chart": true,
    "rs": null
   },
@@ -24142,7 +23432,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 6569225,
+   "turnover": 6570144,
    "chart": true,
    "rs": 39
   },
@@ -24173,7 +23463,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3029791,
+   "turnover": 3030250,
    "chart": true,
    "rs": 65
   },
@@ -24204,7 +23494,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3942087,
+   "turnover": 3942432,
    "chart": true,
    "rs": 85
   },
@@ -24235,7 +23525,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 6534317,
+   "turnover": 6534495,
    "chart": true,
    "rs": 81
   },
@@ -24266,7 +23556,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3587493,
+   "turnover": 3587040,
    "score": 28.43,
    "chart": true,
    "rs": 26
@@ -24298,7 +23588,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 852653,
+   "turnover": 852548,
    "chart": true,
    "rs": 27
   },
@@ -24334,7 +23624,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1127588,
+   "turnover": 1127664,
    "chart": true,
    "rs": 42
   },
@@ -24365,7 +23655,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 20343245,
+   "turnover": 20343866,
    "chart": true,
    "rs": 7
   },
@@ -24396,7 +23686,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3963287,
+   "turnover": 3961980,
    "chart": true,
    "rs": 26
   },
@@ -24432,7 +23722,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 23497782,
+   "turnover": 23496620,
    "score": 24.75,
    "chart": true,
    "per": 9.0,
@@ -24465,7 +23755,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1495132,
+   "turnover": 1495494,
    "chart": true,
    "rs": 8
   },
@@ -24496,7 +23786,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6600564,
+   "turnover": 6600684,
    "score": 7.44,
    "chart": true,
    "rs": 21
@@ -24528,7 +23818,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 264289,
+   "turnover": 264084,
    "chart": true,
    "rs": 77
   },
@@ -24559,7 +23849,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3960724,
+   "turnover": 3960876,
    "chart": true,
    "rs": 25
   },
@@ -24590,7 +23880,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 5000884,
+   "turnover": 5001180,
    "score": 7.85,
    "chart": true,
    "rs": 64
@@ -24622,7 +23912,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4482513,
+   "turnover": 4482872,
    "chart": true,
    "rs": 18
   },
@@ -24653,7 +23943,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3132568,
+   "turnover": 3132666,
    "chart": true,
    "rs": 26
   },
@@ -24684,7 +23974,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 16001903,
+   "turnover": 16002294,
    "score": 85.04,
    "chart": true,
    "rs": 51
@@ -24716,7 +24006,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2073606,
+   "turnover": 2073755,
    "chart": true,
    "rs": 42
   },
@@ -24747,7 +24037,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3182111,
+   "turnover": 3182058,
    "score": 15.4,
    "chart": true,
    "rs": 11
@@ -24779,7 +24069,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 205355407,
+   "turnover": 207195721,
    "score": 90.28,
    "chart": true,
    "rs": 7
@@ -24811,7 +24101,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 638131,
+   "turnover": 638121,
    "chart": true,
    "rs": 32
   },
@@ -24842,7 +24132,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1696680,
+   "turnover": 1696434,
    "score": 19.68,
    "chart": true,
    "rs": null
@@ -24874,7 +24164,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 5887436,
+   "turnover": 5895580,
    "score": 38.48,
    "chart": true,
    "rs": 94
@@ -24906,7 +24196,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1743038,
+   "turnover": 1743676,
    "chart": true,
    "rs": 74
   },
@@ -24937,7 +24227,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 164175,
+   "turnover": 164160,
    "chart": true,
    "rs": null
   },
@@ -24968,7 +24258,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2986362,
+   "turnover": 2986552,
    "score": 13.3,
    "chart": true,
    "rs": 39
@@ -25000,7 +24290,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2900971,
+   "turnover": 2902221,
    "chart": true,
    "rs": 43
   },
@@ -25031,7 +24321,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5331742,
+   "turnover": 5334000,
    "chart": true,
    "rs": 42
   },
@@ -25067,7 +24357,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 2142655,
+   "turnover": 2142712,
    "chart": true,
    "rs": 35
   },
@@ -25098,7 +24388,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 2309578,
+   "turnover": 2311100,
    "score": 36.53,
    "chart": true,
    "rs": 35
@@ -25135,7 +24425,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 4651869,
+   "turnover": 4681768,
    "chart": true,
    "rs": 93
   },
@@ -25166,7 +24456,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 7484215,
+   "turnover": 7484229,
    "chart": true,
    "rs": 92
   },
@@ -25202,7 +24492,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 696250,
+   "turnover": 696898,
    "chart": true,
    "rs": 70
   },
@@ -25213,17 +24503,17 @@
    "sector": "소재",
    "industry": "Other Metals and Minerals",
    "small": true,
-   "close": 0.7952,
-   "d1": 3.68,
-   "w1": 3.68,
+   "close": 0.795,
+   "d1": 3.65,
+   "w1": 3.65,
    "w1_prev": 14.31,
    "cap": "S",
    "mcap": 251741693.0,
    "mcap_usd": 251741693,
-   "r1w": 18.51,
-   "r1m": -20.48,
-   "rel1w": 12.22,
-   "rel1m": -15.61,
+   "r1w": 18.48,
+   "r1m": -20.5,
+   "rel1w": 12.19,
+   "rel1m": -15.63,
    "above50": false,
    "above200": false,
    "sigs": [
@@ -25233,7 +24523,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 146718,
+   "turnover": 171561,
    "chart": true,
    "rs": 3
   },
@@ -25264,7 +24554,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1567307,
+   "turnover": 1567680,
    "score": 9.28,
    "chart": true,
    "rs": 48
@@ -25296,7 +24586,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 981868,
+   "turnover": 981640,
    "chart": true,
    "rs": 37
   },
@@ -25327,7 +24617,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5558442,
+   "turnover": 5558325,
    "chart": true,
    "rs": 4
   },
@@ -25358,7 +24648,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 162797,
+   "turnover": 162870,
    "chart": true,
    "rs": 26
   },
@@ -25394,7 +24684,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 1607975,
+   "turnover": 1608004,
    "chart": true,
    "rs": 74
   },
@@ -25425,7 +24715,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1425981,
+   "turnover": 1426225,
    "chart": true,
    "rs": 81
   },
@@ -25456,7 +24746,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 97626,
+   "turnover": 97603,
    "chart": true,
    "rs": 28
   },
@@ -25487,7 +24777,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1200608,
+   "turnover": 1202460,
    "chart": true,
    "rs": 1
   },
@@ -25518,7 +24808,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1938578,
+   "turnover": 1938244,
    "chart": true,
    "rs": 1
   },
@@ -25549,7 +24839,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3503549,
+   "turnover": 3503567,
    "score": 41.37,
    "chart": true,
    "rs": 41
@@ -25581,7 +24871,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1140695,
+   "turnover": 1140314,
    "chart": true,
    "rs": 79
   },
@@ -25617,10 +24907,10 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 435857,
+   "turnover": 435936,
    "score": 17.92,
    "chart": true,
-   "rs": 96
+   "rs": 95
   },
   {
    "ticker": "BCYC",
@@ -25649,7 +24939,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1337099,
+   "turnover": 1337061,
    "chart": true,
    "rs": 14
   },
@@ -25680,7 +24970,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2505553,
+   "turnover": 2505649,
    "score": 40.16,
    "chart": true,
    "rs": 31
@@ -25712,7 +25002,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 7601155,
+   "turnover": 7600950,
    "chart": true,
    "rs": 69
   },
@@ -25743,7 +25033,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 15158099,
+   "turnover": 15164724,
    "chart": true,
    "rs": 2
   },
@@ -25779,7 +25069,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 845743,
+   "turnover": 845640,
    "chart": true,
    "rs": 37
   },
@@ -25810,7 +25100,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5417790,
+   "turnover": 5417811,
    "chart": true,
    "rs": 3
   },
@@ -25841,7 +25131,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 2857806,
+   "turnover": 2857950,
    "chart": true,
    "rs": 69
   },
@@ -25872,7 +25162,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 21948861,
+   "turnover": 22150182,
    "chart": true,
    "rs": 6
   },
@@ -25903,7 +25193,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1057669,
+   "turnover": 1057809,
    "chart": true,
    "rs": 24
   },
@@ -25934,7 +25224,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1740956,
+   "turnover": 1740795,
    "chart": true,
    "rs": 45
   },
@@ -25965,40 +25255,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 5710060,
+   "turnover": 6033312,
    "chart": true,
    "rs": 7
-  },
-  {
-   "ticker": "LARK",
-   "name": "Landmark Bancorp Inc.",
-   "name_local": "",
-   "sector": "금융",
-   "industry": "Major Banks",
-   "small": true,
-   "close": 32.15,
-   "d1": 0.72,
-   "w1": 0.72,
-   "w1_prev": -1.05,
-   "cap": "S",
-   "mcap": 194833902.0,
-   "mcap_usd": 194833902,
-   "r1w": -0.34,
-   "r1m": -0.37,
-   "rel1w": -6.63,
-   "rel1m": 4.49,
-   "above50": true,
-   "above200": true,
-   "sigs": [
-    {
-     "t": "up",
-     "s": "20일선↑",
-     "d": "종가가 20일선 상향돌파"
-    }
-   ],
-   "turnover": 278741,
-   "chart": true,
-   "rs": 70
   },
   {
    "ticker": "MDWD",
@@ -26027,7 +25286,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2873740,
+   "turnover": 2873160,
    "chart": true,
    "rs": 44
   },
@@ -26058,7 +25317,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2199530,
+   "turnover": 2235230,
    "score": 39.57,
    "chart": true,
    "rs": null
@@ -26095,7 +25354,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 660574,
+   "turnover": 661200,
    "chart": true,
    "rs": 40
   },
@@ -26126,7 +25385,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3793664,
+   "turnover": 3793398,
    "score": 84.53,
    "chart": true,
    "rs": 18
@@ -26163,7 +25422,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 709435,
+   "turnover": 709380,
    "score": 15.66,
    "chart": true,
    "rs": 44
@@ -26205,7 +25464,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 508877481,
+   "turnover": 509547198,
    "score": 432.25,
    "chart": true,
    "rs": 99
@@ -26237,10 +25496,9 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1525041,
+   "turnover": 1526135,
    "score": 8.18,
    "chart": true,
-   "per": 27.2,
    "rs": 47
   },
   {
@@ -26270,7 +25528,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 150699,
+   "turnover": 150844,
    "score": 21.02,
    "chart": true,
    "rs": 38
@@ -26302,7 +25560,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1248657,
+   "turnover": 1248659,
    "chart": true,
    "rs": 11
   },
@@ -26333,7 +25591,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1534780,
+   "turnover": 1534896,
    "score": 22.49,
    "chart": true,
    "rs": 76
@@ -26365,7 +25623,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 871684,
+   "turnover": 871815,
    "chart": true,
    "rs": 62
   },
@@ -26396,7 +25654,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 436543,
+   "turnover": 436581,
    "chart": true,
    "rs": 45
   },
@@ -26427,7 +25685,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1891170,
+   "turnover": 1891910,
    "score": 17.12,
    "chart": true,
    "rs": 30
@@ -26459,7 +25717,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 2215803,
+   "turnover": 2215715,
    "chart": true,
    "rs": 38
   },
@@ -26490,7 +25748,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 4868122,
+   "turnover": 4871878,
    "score": 45.61,
    "chart": true,
    "rs": 50
@@ -26522,7 +25780,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 210881,
+   "turnover": 210796,
    "chart": true,
    "rs": 41
   },
@@ -26553,7 +25811,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 11459441,
+   "turnover": 11527880,
    "chart": true,
    "rs": 81
   },
@@ -26584,7 +25842,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 2076140,
+   "turnover": 2076212,
    "chart": true,
    "rs": 79
   },
@@ -26615,7 +25873,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4160056,
+   "turnover": 4160816,
    "chart": true,
    "rs": 77
   },
@@ -26646,7 +25904,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 527919,
+   "turnover": 527956,
    "chart": true,
    "rs": 22
   },
@@ -26677,7 +25935,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 321319,
+   "turnover": 321507,
    "score": 105.0,
    "chart": true,
    "rs": null
@@ -26709,7 +25967,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 290808,
+   "turnover": 291090,
    "chart": true,
    "rs": 81
   },
@@ -26745,7 +26003,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 3125422,
+   "turnover": 3125348,
    "chart": true,
    "rs": 15
   },
@@ -26776,7 +26034,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4549230,
+   "turnover": 4557530,
    "chart": true,
    "rs": null
   },
@@ -26807,7 +26065,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 6628523,
+   "turnover": 6657596,
    "chart": true,
    "rs": 6
   },
@@ -26838,7 +26096,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 22620,
+   "turnover": 22650,
    "chart": true,
    "rs": 45
   },
@@ -26869,10 +26127,41 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 191698,
+   "turnover": 193137,
    "score": 23.67,
    "chart": true,
    "rs": 33
+  },
+  {
+   "ticker": "USBC",
+   "name": "USBC Inc.",
+   "name_local": "",
+   "sector": "금융",
+   "industry": "Finance: Consumer Services",
+   "small": true,
+   "close": 0.36,
+   "d1": 5.88,
+   "w1": 5.88,
+   "w1_prev": 13.33,
+   "cap": "S",
+   "mcap": 130036885.0,
+   "mcap_usd": 130036885,
+   "r1w": 20.0,
+   "r1m": -18.18,
+   "rel1w": 13.71,
+   "rel1m": -13.32,
+   "above50": false,
+   "above200": false,
+   "sigs": [
+    {
+     "t": "up",
+     "s": "20일선↑",
+     "d": "종가가 20일선 상향돌파"
+    }
+   ],
+   "turnover": 68148,
+   "chart": true,
+   "rs": 26
   },
   {
    "ticker": "KVHI",
@@ -26901,7 +26190,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1020405,
+   "turnover": 1020270,
    "chart": true,
    "rs": 54
   },
@@ -26932,7 +26221,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 886614,
+   "turnover": 886542,
    "score": 61.68,
    "chart": true,
    "rs": 9
@@ -26964,7 +26253,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1274287,
+   "turnover": 1274358,
    "chart": true,
    "rs": 95
   },
@@ -26995,7 +26284,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 1407819,
+   "turnover": 1410100,
    "score": 12.14,
    "chart": true,
    "rs": 17
@@ -27027,7 +26316,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 384930,
+   "turnover": 385320,
    "score": 29.98,
    "chart": true,
    "rs": 29
@@ -27059,7 +26348,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3848701,
+   "turnover": 3848256,
    "chart": true,
    "rs": 24
   },
@@ -27090,7 +26379,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 4584821,
+   "turnover": 4585393,
    "chart": true,
    "rs": 6
   },
@@ -27121,7 +26410,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 456624,
+   "turnover": 456750,
    "chart": true,
    "rs": 90
   },
@@ -27152,7 +26441,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 143764,
+   "turnover": 143861,
    "score": 5.94,
    "chart": true,
    "rs": 20
@@ -27184,7 +26473,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 143664,
+   "turnover": 144144,
    "chart": true,
    "rs": 36
   },
@@ -27215,7 +26504,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 476680,
+   "turnover": 476619,
    "chart": true,
    "rs": 25
   },
@@ -27246,7 +26535,7 @@
      "d": "종가가 200일선 상향돌파"
     }
    ],
-   "turnover": 346693,
+   "turnover": 349600,
    "score": 199.72,
    "chart": true,
    "rs": 96
@@ -27278,7 +26567,7 @@
      "d": "종가가 50일선 상향돌파"
     }
    ],
-   "turnover": 1675995,
+   "turnover": 1676529,
    "score": 95.5,
    "chart": true,
    "rs": 30
@@ -27310,7 +26599,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 3980125,
+   "turnover": 3987492,
    "chart": true,
    "rs": 4
   },
@@ -27339,7 +26628,7 @@
      "d": "종가가 20일선 상향돌파"
     }
    ],
-   "turnover": 92307371,
+   "turnover": 92312488,
    "chart": true,
    "rs": 62
   }
