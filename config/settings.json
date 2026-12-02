@@ -27,28 +27,6 @@
     "kr": 100
   },
   "ma_signals": {
-    "kr": {
-      "price": [
-        20,
-        60,
-        120
-      ],
-      "pairs": [
-        [
-          20,
-          60
-        ],
-        [
-          60,
-          120
-        ]
-      ],
-      "near_pct": 3,
-      "touch_pct": 1,
-      "signals": [
-        "up"
-      ]
-    },
     "us": {
       "price": [
         20,
