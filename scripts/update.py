@@ -506,6 +506,8 @@ def run_stocks(market):
         if market == "kr":  # 거래량: 당일 vs 직전 5거래일 평균
             v = df["Volume"]
             avg5 = v.iloc[-6:-1].mean() if len(v) >= 6 else None
+            c5 = df["Close"].dropna().iloc[-5:]
+            row["low5"] = bool(len(c5) == 5 and c5.iloc[-1] <= c5.min())  # 오늘 종가가 최근 5거래일 종가 중 최저
             if avg5 and avg5 > 0:
                 row["vol"], row["vol5"] = int(v.iloc[-1]), int(avg5)
                 row["vsurge"] = round((v.iloc[-1] / avg5 - 1) * 100, 1)
@@ -523,7 +525,8 @@ def run_stocks(market):
         log(f"이평선 신호 {len(masig)}종목")
     vsurge = []
     if market == "kr":
-        vsurge = sorted([r for r in rows if r.get("vsurge") is not None and r["vsurge"] >= SETTINGS.get("vsurge_min_pct", 30)],
+        vsurge = sorted([r for r in rows if r.get("vsurge") is not None and r["vsurge"] >= SETTINGS.get("vsurge_min_pct", 30)
+                         and not r.get("low5")],
                         key=lambda r: -r["vsurge"])
         log(f"거래량 급증 {len(vsurge)}종목")
     rising = []
