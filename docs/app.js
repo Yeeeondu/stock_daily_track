@@ -387,9 +387,11 @@ async function selectItem(id, i) {
     const vs = ch.addHistogramSeries({ priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false });
     ch.priceScale('vol').applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
     vs.setData(data.bars.map((b) => ({ time: b[0], value: b[5], color: rgba(b[4] >= b[1] ? th.up : th.down, 0.35) })));
+    let maLegend = '';
     if (data.ma) {
       const MC = { 20: '#f0a020', 50: '#2fa84f', 60: '#2fa84f', 100: '#8a5cf6', 120: '#8a5cf6', 200: '#8a8a95' };
-      Object.entries(data.ma).forEach(([n, arr]) => ch.addLineSeries({ color: MC[n] || '#e5489b', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false, title: `${n}` })
+      maLegend = Object.keys(data.ma).map((n) => `<span class="mal"><i style="background:${MC[n] || '#e5489b'}"></i>${n}일선</span>`).join('');
+      Object.entries(data.ma).forEach(([n, arr]) => ch.addLineSeries({ color: MC[n] || '#e5489b', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false })
         .setData(data.bars.map((b, i) => (arr[i] == null ? { time: b[0] } : { time: b[0], value: arr[i] }))));
     }
     if (it.ref != null) cs.createPriceLine({ price: it.ref, color: th.muted, lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '직전 52주 고가' });
@@ -406,7 +408,7 @@ async function selectItem(id, i) {
       setRange(ch, (w ? wk : data.bars).map((b) => [b[0]]), RANGES[k]);
     };
     const rb = $('.ranges', det); const def = p.opts.defRange || '6M';
-    rb.innerHTML = keys.map((k) => `<button data-k="${k}" class="${k === def ? 'on' : ''}">${k}${k === '3Y' || k === '5Y' ? '<span class="small"> 주봉</span>' : ''}</button>`).join('');
+    rb.innerHTML = keys.map((k) => `<button data-k="${k}" class="${k === def ? 'on' : ''}">${k}${k === '3Y' || k === '5Y' ? '<span class="small"> 주봉</span>' : ''}</button>`).join('') + (maLegend ? `<span class="malg">${maLegend}</span>` : '');
     rb.onclick = (e) => { const b = e.target.closest('button'); if (!b) return; rb.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); apply(b.dataset.k); };
     apply(def);
   } catch (e) { console.error(e); box.innerHTML = `<p class="muted small">차트 오류: ${esc(e.message || e)}</p>`; }
