@@ -394,7 +394,7 @@ async function selectItem(id, i) {
       Object.entries(data.ma).forEach(([n, arr]) => ch.addLineSeries({ color: MC[n] || '#e5489b', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false })
         .setData(data.bars.map((b, i) => (arr[i] == null ? { time: b[0] } : { time: b[0], value: arr[i] }))));
     }
-    if (it.ref != null) cs.createPriceLine({ price: it.ref, color: th.muted, lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '직전 52주 고가' });
+    if (it.ref != null) cs.createPriceLine({ price: it.ref, color: th.muted, lineWidth: 1, lineStyle: 2, axisLabelVisible: true });
     const wk = data.weekly || [];
     const keys = ['1M', '3M', '6M', '1Y', ...(wk.length > 60 ? ['3Y'] : []), ...(wk.length > 160 ? ['5Y'] : [])];
     let mode = 'd';
@@ -407,6 +407,7 @@ async function selectItem(id, i) {
       if (!w && mode !== 'd') { cs.setData(data.bars.map(toC)); vs.setData(data.bars.map(toV)); mode = 'd'; }
       setRange(ch, (w ? wk : data.bars).map((b) => [b[0]]), RANGES[k]);
     };
+    if (it.ref != null) maLegend += '<span class="mal"><i class="dash"></i>직전 52주 고가</span>';
     const rb = $('.ranges', det); const def = p.opts.defRange || '6M';
     rb.innerHTML = keys.map((k) => `<button data-k="${k}" class="${k === def ? 'on' : ''}">${k}${k === '3Y' || k === '5Y' ? '<span class="small"> 주봉</span>' : ''}</button>`).join('') + (maLegend ? `<span class="malg">${maLegend}</span>` : '');
     rb.onclick = (e) => { const b = e.target.closest('button'); if (!b) return; rb.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); apply(b.dataset.k); };
