@@ -255,6 +255,14 @@
 "small": false,
 "market": "ETF"
 },
+"AGII": {
+"name": "REX AI Growth & Income ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "AGIX": {
 "name": "KraneShares Public-Private AI & Technology ETF",
 "name_local": "",
@@ -1855,6 +1863,14 @@
 "small": false,
 "market": "ETF"
 },
+"CGII": {
+"name": "REX Crypto Growth & Income ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "CGPT": {
 "name": "VegaShares AI Inference ETF",
 "name_local": "",
@@ -3289,6 +3305,14 @@
 },
 "FIGG": {
 "name": "Leverage Shares 2x Long FIG Daily ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"FII": {
+"name": "REX FANG & Innovation Growth & Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -6017,6 +6041,14 @@
 },
 "NDAA": {
 "name": "Ned Davis Research 360 Dynamic Allocation ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"NDII": {
+"name": "REX Nasdaq-100 Growth & Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -16071,6 +16103,14 @@
 "small": false,
 "market": "ETF"
 },
+"CPQL": {
+"name": "Counterpoint Quantitative Large Equity ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "CPRA": {
 "name": "Calamos Russell 2000 Structured Alt Protection ETF - April",
 "name_local": "",
@@ -17871,6 +17911,14 @@
 "small": false,
 "market": "ETF"
 },
+"DINK": {
+"name": "Roundhill S&P 500 Defensive Income ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "DINT": {
 "name": "Davis Select International ETF",
 "name_local": "",
@@ -18321,6 +18369,14 @@
 },
 "DRES": {
 "name": "GMO Domestic Resilience ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"DRFT": {
+"name": "The Sector Rotation Long/Short ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -23919,6 +23975,14 @@
 "small": false,
 "market": "ETF"
 },
+"GSEF": {
+"name": "GuideStone Funds Equity Index ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "GSEP": {
 "name": "FT Vest U.S. Equity Moderate Buffer ETF - September",
 "name_local": "",
@@ -23945,6 +24009,14 @@
 },
 "GSG": {
 "name": "iShares GSCI Commodity-Indexed Trust Fund",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"GSGF": {
+"name": "GuideStone Funds Growth Equity Index ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -24039,8 +24111,24 @@
 "small": false,
 "market": "ETF"
 },
+"GSVF": {
+"name": "GuideStone Funds Value Equity Index ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "GSWO": {
 "name": "Goldman Sachs ActiveBeta World Equity ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"GSXF": {
+"name": "GuideStone Funds International Equity Index ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -25593,14 +25681,6 @@
 },
 "IBLY": {
 "name": "FT Vest Equity Target Income Plus 0-3 Month Treasury ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"IBMO": {
-"name": "iShares iBonds Dec 2026 Term Muni Bond ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -28248,7 +28328,7 @@
 "market": "ETF"
 },
 "JPMB": {
-"name": "JPMorgan USD Emerging Markets Sovereign Bond ETF",
+"name": "JPMorgan Active USD Emerging Markets Bond ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
