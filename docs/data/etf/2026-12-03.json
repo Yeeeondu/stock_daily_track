@@ -1,7 +1,7 @@
 {
  "market": "etf",
  "date": "2026-12-03",
- "generated_at": "2026-12-03T21:35:39+00:00",
+ "generated_at": "2026-12-03T22:11:07+00:00",
  "universe": 5872,
  "priced": 674,
  "skipped": {
@@ -10,8 +10,8 @@
   "small": 3464
  },
  "w1_week": "2026-11-23~2026-11-27",
- "min_aum_usd": 758374349,
- "krw": 1318.61,
+ "min_aum_usd": 757788168,
+ "krw": 1319.63,
  "strength": [
   {
    "ticker": "WCBR",
@@ -3035,6 +3035,67 @@
    ]
   },
   {
+   "ticker": "ATFV",
+   "name": "Alger 35 ETF",
+   "aum": 1059045060,
+   "close": 34.72,
+   "d1": 1.82,
+   "w1": 8.03,
+   "w1_prev": 5.54,
+   "holdings": [
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "pct": 12.85
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "pct": 7.25
+    },
+    {
+     "symbol": "AMZN",
+     "name": "Amazon.com Inc",
+     "pct": 7.19
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet Inc Class A",
+     "pct": 6.67
+    },
+    {
+     "symbol": "WDC",
+     "name": "Western Digital Corp",
+     "pct": 5.24
+    },
+    {
+     "symbol": "NBIS",
+     "name": "Nebius Group NV Shs Class-A-",
+     "pct": 5.1
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings Inc Class A",
+     "pct": 4.07
+    },
+    {
+     "symbol": "TMO",
+     "name": "Thermo Fisher Scientific Inc",
+     "pct": 3.37
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple Inc",
+     "pct": 3.19
+    },
+    {
+     "symbol": "TSM",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+     "pct": 3.04
+    }
+   ]
+  },
+  {
    "ticker": "RPG",
    "name": "Invesco S&P 500 Pure Growth ETF",
    "aum": 1737787520,
@@ -3275,67 +3336,6 @@
      "symbol": "LITE",
      "name": "Lumentum Holdings Inc",
      "pct": 3.24
-    }
-   ]
-  },
-  {
-   "ticker": "PPA",
-   "name": "Invesco Aerospace & Defense ETF",
-   "aum": 7515293200,
-   "close": 164.34,
-   "d1": 1.73,
-   "w1": 5.09,
-   "w1_prev": 6.87,
-   "holdings": [
-    {
-     "symbol": "LMT",
-     "name": "Lockheed Martin Corp",
-     "pct": 9.76
-    },
-    {
-     "symbol": "RTX",
-     "name": "RTX Corp",
-     "pct": 9.46
-    },
-    {
-     "symbol": "GE",
-     "name": "GE Aerospace",
-     "pct": 8.55
-    },
-    {
-     "symbol": "BA",
-     "name": "Boeing Co",
-     "pct": 7.85
-    },
-    {
-     "symbol": "GD",
-     "name": "General Dynamics Corp",
-     "pct": 5.69
-    },
-    {
-     "symbol": "NOC",
-     "name": "Northrop Grumman Corp",
-     "pct": 5.3
-    },
-    {
-     "symbol": "LHX",
-     "name": "L3Harris Technologies Inc",
-     "pct": 4.31
-    },
-    {
-     "symbol": "HONA",
-     "name": "Honeywell Aerospace Inc",
-     "pct": 3.7
-    },
-    {
-     "symbol": "HWM",
-     "name": "Howmet Aerospace Inc",
-     "pct": 3.55
-    },
-    {
-     "symbol": "TDG",
-     "name": "TransDigm Group Inc",
-     "pct": 3.48
     }
    ]
   }
@@ -6750,7 +6750,7 @@
       ],
       [
        "2026-12-03",
-       81242896
+       88071000
       ]
      ]
     },
@@ -6994,7 +6994,7 @@
       ],
       [
        "2026-12-03",
-       272056000
+       723587000
       ]
      ]
     },
@@ -7113,7 +7113,7 @@
       ],
       [
        "2026-12-03",
-       120253000
+       184661000
       ]
      ]
     },
@@ -7589,7 +7589,7 @@
       ],
       [
        "2026-12-03",
-       197415008
+       267272000
       ]
      ]
     },
