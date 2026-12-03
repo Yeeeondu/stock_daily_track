@@ -26,7 +26,8 @@ async function getJSON(path) {
 const fmtDate = (d) => { const [y, m, dd] = d.split('-'); return `${y}.${m}.${dd}(${WD[new Date(d + 'T00:00:00').getDay()]})`; };
 const fp = (v, d = 2) => (v == null ? '–' : `${v > 0 ? '+' : ''}${v.toFixed(d)}%`);
 const fpp = (v, d = 1) => (v == null ? '–' : `${v > 0 ? '+' : ''}${v.toFixed(d)}%p`);
-const fmetric = (it, m) => (m === 'sig' ? `<span class="sigs">${(it.sigs || []).map((g) => esc(g.s)).join('<br>')}</span>` : m === 'score' ? fpp(it.score) : m === 'vsurge' ? `<span class="small muted" style="font-weight:500">거래량</span> ${fp(it.vsurge, 0)}` : fp(it[m]));
+const fwon = (v) => (!v ? '–' : v >= 1e12 ? `${(v / 1e12).toFixed(2)}조` : v >= 1e8 ? `${Math.round(v / 1e8).toLocaleString()}억` : `${Math.round(v / 1e4).toLocaleString()}만`);
+const fmetric = (it, m) => (m === 'sig' ? `<span class="sigs">${(it.sigs || []).map((g) => esc(g.s)).join('<br>')}</span>` : m === 'score' ? fp(it.r1m) : m === 'vsurge' ? fwon(it.close * it.vol) : fp(it[m]));
 const cls = (v) => (v == null ? '' : v > 0 ? 'up' : v < 0 ? 'down' : '');
 const fnum = (v, d) => (v == null ? '–' : v.toLocaleString('ko-KR', { minimumFractionDigits: d ?? (Math.abs(v) >= 1000 ? 0 : 2), maximumFractionDigits: d ?? (Math.abs(v) >= 1000 ? 0 : 2) }));
 function fcap(v, mk = 'us') {
@@ -296,7 +297,7 @@ function rowHTML(it, i, metric, extra = '') {
   return `<button class="lrow" data-i="${i}" title="${esc(it.name)} ${esc(it.industry || '')}">
     <span class="rk">${hold ? '<span class="caret" title="구성종목 보기">▶</span>' : ''}${extra || `${i + 1}위`}</span>
     <span class="nm"><b>${esc(it.name)}</b>${hold ? `<span class="ind">${esc(it.ticker)}</span>` : ''}${tags}${ind}</span>
-    <span class="pc ${cls(it[metric])}">${fmetric(it, metric)}</span></button>${hold ? `<div class="hwrap" data-h="${i}" hidden>${holdsHTML(it)}</div>` : ''}`;
+    <span class="pc ${metric === 'score' ? cls(it.r1m) : metric === 'vsurge' ? '' : cls(it[metric])}">${fmetric(it, metric)}</span></button>${hold ? `<div class="hwrap" data-h="${i}" hidden>${holdsHTML(it)}</div>` : ''}`;
 }
 const detailHTML = () => `<div class="detail"><div class="dhead"><div><div class="dname"></div><div class="dsub"></div></div><div class="dprice"><div class="v"></div><div class="c"></div></div></div>
   <div class="ranges" style="justify-content:flex-start;margin-top:8px"></div><div class="dbox"></div><div class="dextra"></div><div class="dlinks"></div></div>`;
@@ -369,7 +370,7 @@ async function selectItem(id, i) {
   const m = p.opts.metric;
   $('.v', det).textContent = fnum(it.close);
   $('.dextra', det).innerHTML = it.sigs ? `<div class="sigdesc">${it.sigs.map((g) => `<div><b>${esc({ up: '상향돌파', touch: '근접', gc: '골든크로스', dc: '데드크로스', conv: '수렴' }[g.t])}</b> ${esc(g.d)}</div>`).join('')}</div>` : (p.opts.extra ? p.opts.extra(it) : '');
-  $('.c', det).innerHTML = m === 'sig' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span>` : m === 'vsurge' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span> · <span class="muted">거래량 ${fnum(it.vol, 0)}주 (5일 평균 ${fnum(it.vol5, 0)}주)</span>` : m === 'score' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span>` : `<span class="${cls(it[m])}">${m === 'w1' ? '주간 ' : '일간 '}${fp(it[m])}</span>`;
+  $('.c', det).innerHTML = m === 'sig' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span>` : m === 'vsurge' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span> · <span class="muted">거래대금 ${fwon(it.close * it.vol)}원 · 거래량 5일 평균 대비 ${fp(it.vsurge, 0)}</span>` : m === 'score' ? `<span class="${cls(it.d1)}">일간 ${fp(it.d1)}</span>` : `<span class="${cls(it[m])}">${m === 'w1' ? '주간 ' : '일간 '}${fp(it[m])}</span>`;
   $('.dlinks', det).innerHTML = links(it.ticker, mk);
   dropChart(p.chart); p.chart = null;
   box.innerHTML = '<p class="muted small">차트 불러오는 중…</p>';
@@ -440,9 +441,9 @@ function stockSections(day, mk) {
   if (!day) return '<div class="empty">아직 종목 데이터가 없습니다.</div>';
   return `<p class="muted small" style="margin:18px 0 -14px">${fmtDate(day.date)} 기준 · 집계 ${day.priced?.toLocaleString()}종목 · 신고가: ${esc(day.criteria)} · 오른쪽 차트는 왼쪽에서 종목을 누르면 바뀝니다</p>`
     + panelHTML(`${mk}-high`, '신고가', day.newhigh, { metric: 'd1', copy: true, fx: mk !== 'us' })
-    + (day.rising?.length ? panelHTML(`${mk}-rise`, `최근 시장 대비 강세 <span class="small muted">(1주·1달 모두 ${BENCH[mk] || '지수'}보다 강한 종목 · 숫자는 1주+1달 초과수익 합계)</span>`, day.rising, { metric: 'score', fx: mk !== 'us' }) : '')
+    + (day.rising?.length ? panelHTML(`${mk}-rise`, `최근 시장 대비 강세 <span class="small muted">(1주·1달 모두 ${BENCH[mk] || '지수'}보다 강한 종목 · 시장 대비 강한 순 · 숫자는 최근 1달 수익률)</span>`, day.rising, { metric: 'score', fx: mk !== 'us' }) : '')
     + (day.masig?.length && mk !== 'kr' ? panelHTML(`${mk}-ma`, `${upOnly(day) ? '이평선 상향돌파' : '이평선 신호'} <span class="small muted">(${maNote(day)})</span>`, day.masig, { metric: 'sig', groups: upOnly(day) ? null : SIG_G }) : '')
-    + (day.vsurge?.length ? panelHTML(`${mk}-vol`, '거래량 급증 <span class="small muted">(당일 거래량이 직전 5거래일 평균보다 30% 이상 많은 종목 · 숫자는 거래량 증가율)</span>', day.vsurge, { metric: 'vsurge' }) : '')
+    + (day.vsurge?.length ? panelHTML(`${mk}-vol`, '거래량 급증 <span class="small muted">(당일 거래량이 직전 5거래일 평균보다 30% 이상 많은 종목 · 거래량 증가율 큰 순 · 숫자는 거래대금)</span>', day.vsurge, { metric: 'vsurge' }) : '')
     + panelHTML(`${mk}-d1`, '일간 상승률 상위', day.top_d1, { metric: 'd1', fx: mk !== 'us' })
     + panelHTML(`${mk}-w1`, wkTitle(day), day.top_w1, { metric: 'w1', fx: mk !== 'us' });
 }
