@@ -6495,14 +6495,6 @@
 "small": true,
 "market": "プライム"
 },
-"3544.T": {
-"name": "サツドラホールディングス",
-"name_local": "サツドラホールディングス",
-"sector": "경기소비재",
-"industry": "소매",
-"small": true,
-"market": "スタンダード"
-},
 "3547.T": {
 "name": "ユニシアホールディングス",
 "name_local": "ユニシアホールディングス",
@@ -8373,7 +8365,7 @@
 "sector": "커뮤니케이션",
 "industry": "정보·통신",
 "small": true,
-"market": "グロース"
+"market": "スタンダード"
 },
 "3988.T": {
 "name": "ＳＹＳホールディングス",
@@ -9186,14 +9178,6 @@
 "4177.T": {
 "name": "ｉ‐ｐｌｕｇ",
 "name_local": "ｉ‐ｐｌｕｇ",
-"sector": "커뮤니케이션",
-"industry": "정보·통신",
-"small": true,
-"market": "グロース"
-},
-"4178.T": {
-"name": "Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ",
-"name_local": "Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ",
 "sector": "커뮤니케이션",
 "industry": "정보·통신",
 "small": true,
@@ -10645,7 +10629,7 @@
 "sector": "산업재",
 "industry": "서비스",
 "small": true,
-"market": "グロース"
+"market": "プライム"
 },
 "4471.T": {
 "name": "三洋化成工業",
@@ -11133,7 +11117,7 @@
 "sector": "헬스케어",
 "industry": "제약",
 "small": true,
-"market": "プライム"
+"market": "スタンダード"
 },
 "4575.T": {
 "name": "キャンバス",
@@ -15527,14 +15511,6 @@
 "small": true,
 "market": "スタンダード"
 },
-"6044.T": {
-"name": "三機サービス",
-"name_local": "三機サービス",
-"sector": "산업재",
-"industry": "서비스",
-"small": true,
-"market": "スタンダード"
-},
 "6045.T": {
 "name": "レントラックス",
 "name_local": "レントラックス",
@@ -17895,6 +17871,14 @@
 "small": true,
 "market": "プライム"
 },
+"653A.T": {
+"name": "ＭａｂＧｅｎｅｓｉｓ",
+"name_local": "ＭａｂＧｅｎｅｓｉｓ",
+"sector": "헬스케어",
+"industry": "제약",
+"small": true,
+"market": "グロース"
+},
 "6540.T": {
 "name": "船場",
 "name_local": "船場",
@@ -18063,6 +18047,14 @@
 "small": true,
 "market": "グロース"
 },
+"656A.T": {
+"name": "Ａｌｌｇａｎｉｚｅ　Ｈｏｌｄｉｎｇｓ",
+"name_local": "Ａｌｌｇａｎｉｚｅ　Ｈｏｌｄｉｎｇｓ",
+"sector": "커뮤니케이션",
+"industry": "정보·통신",
+"small": true,
+"market": "グロース"
+},
 "6570.T": {
 "name": "共和コーポレーション",
 "name_local": "共和コーポレーション",
@@ -18127,6 +18119,14 @@
 "small": true,
 "market": "グロース"
 },
+"657A.T": {
+"name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
+"name_local": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ",
+"sector": "금융",
+"industry": "증권",
+"small": true,
+"market": "グロース"
+},
 "6580.T": {
 "name": "ライトアップ",
 "name_local": "ライトアップ",
@@ -18158,6 +18158,14 @@
 "industry": "전기기기",
 "small": true,
 "market": "プライム"
+},
+"658A.T": {
+"name": "ｅｓｔｉｅ",
+"name_local": "ｅｓｔｉｅ",
+"sector": "커뮤니케이션",
+"industry": "정보·통신",
+"small": true,
+"market": "グロース"
 },
 "6590.T": {
 "name": "芝浦メカトロニクス",
@@ -18198,6 +18206,14 @@
 "industry": "전기기기",
 "small": true,
 "market": "スタンダード"
+},
+"660A.T": {
+"name": "ＲＥＣＥＰＴＩＯＮＩＳＴ",
+"name_local": "ＲＥＣＥＰＴＩＯＮＩＳＴ",
+"sector": "커뮤니케이션",
+"industry": "정보·통신",
+"small": true,
+"market": "グロース"
 },
 "6612.T": {
 "name": "バルミューダ",
@@ -18399,6 +18415,14 @@
 "small": true,
 "market": "スタンダード"
 },
+"664A.T": {
+"name": "ＴＯＫＩＵＭ",
+"name_local": "ＴＯＫＩＵＭ",
+"sector": "커뮤니케이션",
+"industry": "정보·통신",
+"small": true,
+"market": "グロース"
+},
 "6651.T": {
 "name": "日東工業",
 "name_local": "日東工業",
@@ -18532,6 +18556,14 @@
 "name_local": "テクノメディカ",
 "sector": "IT",
 "industry": "전기기기",
+"small": true,
+"market": "スタンダード"
+},
+"667A.T": {
+"name": "ジャパンホームシールド",
+"name_local": "ジャパンホームシールド",
+"sector": "산업재",
+"industry": "서비스",
 "small": true,
 "market": "スタンダード"
 },
@@ -19893,7 +19925,7 @@
 "sector": "산업재",
 "industry": "서비스",
 "small": true,
-"market": "プライム"
+"market": "スタンダード"
 },
 "7039.T": {
 "name": "ブリッジインターナショナルグループ",
@@ -21903,14 +21935,6 @@
 "small": true,
 "market": "プライム"
 },
-"7523.T": {
-"name": "アールビバン",
-"name_local": "アールビバン",
-"sector": "경기소비재",
-"industry": "소매",
-"small": true,
-"market": "スタンダード"
-},
 "7524.T": {
 "name": "マルシェ",
 "name_local": "マルシェ",
@@ -22173,7 +22197,7 @@
 "sector": "IT",
 "industry": "정밀기기",
 "small": true,
-"market": "プライム"
+"market": "スタンダード"
 },
 "7601.T": {
 "name": "ポプラ",
@@ -23308,14 +23332,6 @@
 "name_local": "永大化工",
 "sector": "소재",
 "industry": "화학",
-"small": true,
-"market": "スタンダード"
-},
-"7878.T": {
-"name": "光・彩",
-"name_local": "光・彩",
-"sector": "경기소비재",
-"industry": "기타제품",
 "small": true,
 "market": "スタンダード"
 },
@@ -29542,5 +29558,13 @@
 "industry": "소매",
 "small": true,
 "market": "プライム"
+},
+"7878.T": {
+"name": "光・彩",
+"name_local": "光・彩",
+"sector": "경기소비재",
+"industry": "기타제품",
+"small": true,
+"market": "スタンダード"
 }
 }
