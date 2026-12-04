@@ -1,17 +1,17 @@
 {
  "market": "etf",
  "date": "2026-12-03",
- "generated_at": "2026-12-03T22:11:07+00:00",
- "universe": 5872,
- "priced": 674,
+ "generated_at": "2026-12-04T11:05:57+00:00",
+ "universe": 5873,
+ "priced": 668,
  "skipped": {
-  "lev": 812,
-  "young": 390,
-  "small": 3464
+  "lev": 877,
+  "young": 513,
+  "small": 3782
  },
  "w1_week": "2026-11-23~2026-11-27",
- "min_aum_usd": 757788168,
- "krw": 1319.63,
+ "min_aum_usd": 756189410,
+ "krw": 1322.42,
  "strength": [
   {
    "ticker": "WCBR",
@@ -225,7 +225,7 @@
    "ticker": "XLRE",
    "label": "부동산",
    "trend": "약세",
-   "rs": 67,
+   "rs": 68,
    "score": -0.56,
    "r1w": 0.07,
    "r1m": 0.5,
@@ -251,7 +251,7 @@
    "ticker": "XLV",
    "label": "헬스케어",
    "trend": "약세",
-   "rs": 96,
+   "rs": 97,
    "score": -2.57,
    "r1w": -0.63,
    "r1m": -0.82,
@@ -264,7 +264,7 @@
    "ticker": "XLE",
    "label": "에너지",
    "trend": "횡보",
-   "rs": 95,
+   "rs": 96,
    "score": -3.73,
    "r1w": 3.17,
    "r1m": -5.77,
@@ -292,7 +292,7 @@
   {
    "ticker": "BUG",
    "name": "Global X Cybersecurity ETF",
-   "aum": 2269997060,
+   "aum": 2744839420,
    "close": 56.73,
    "d1": 11.45,
    "w1": 15.19,
@@ -353,7 +353,7 @@
   {
    "ticker": "HACK",
    "name": "Amplify Cybersecurity ETF",
-   "aum": 3552232190,
+   "aum": 3789342210,
    "close": 141.38,
    "d1": 9.84,
    "w1": 14.02,
@@ -414,7 +414,7 @@
   {
    "ticker": "IHAK",
    "name": "iShares Cybersecurity and Tech ETF",
-   "aum": 1259750270,
+   "aum": 1285110660,
    "close": 84.3,
    "d1": 9.47,
    "w1": 12.99,
@@ -475,68 +475,68 @@
   {
    "ticker": "CIBR",
    "name": "First Trust NASDAQ Cybersecurity ETF",
-   "aum": 17530366000,
+   "aum": 18459965400,
    "close": 110.74,
    "d1": 8.33,
    "w1": 13.36,
    "w1_prev": 6.85,
    "holdings": [
     {
-     "symbol": "CRWD",
-     "name": "CrowdStrike Holdings Inc Class A",
-     "pct": 8.61
-    },
-    {
      "symbol": "PANW",
      "name": "Palo Alto Networks Inc",
-     "pct": 7.58
+     "pct": 8.35
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings Inc Class A",
+     "pct": 8.05
     },
     {
      "symbol": "CSCO",
      "name": "Cisco Systems Inc",
-     "pct": 7.48
+     "pct": 7.02
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "pct": 7.09
+     "pct": 6.92
     },
     {
      "symbol": "FTNT",
      "name": "Fortinet Inc",
-     "pct": 6.2
-    },
-    {
-     "symbol": "OKTA",
-     "name": "Okta Inc Class A",
-     "pct": 4.6
+     "pct": 6.68
     },
     {
      "symbol": "ZS",
      "name": "Zscaler Inc",
-     "pct": 4.38
+     "pct": 4.78
+    },
+    {
+     "symbol": "OKTA",
+     "name": "Okta Inc Class A",
+     "pct": 4.65
     },
     {
      "symbol": "NET",
      "name": "Cloudflare Inc",
-     "pct": 3.87
+     "pct": 4.3
     },
     {
      "symbol": "RBRK",
      "name": "Rubrik Inc Class A Shares",
-     "pct": 3.07
+     "pct": 2.79
     },
     {
      "symbol": "FFIV",
      "name": "F5 Inc",
-     "pct": 2.89
+     "pct": 2.71
     }
    ]
   },
   {
    "ticker": "PSI",
    "name": "Invesco Semiconductors ETF",
-   "aum": 2268476930,
+   "aum": 1659474430,
    "close": 113.41,
    "d1": 5.02,
    "w1": 12.42,
@@ -597,7 +597,7 @@
   {
    "ticker": "XSD",
    "name": "State Street SPDR S&P Semiconductor ETF",
-   "aum": 2440908800,
+   "aum": 2294216190,
    "close": 442.56,
    "d1": 4.87,
    "w1": 10.37,
@@ -658,7 +658,7 @@
   {
    "ticker": "QTUM",
    "name": "Defiance Quantum ETF",
-   "aum": 5055830500,
+   "aum": 4499788300,
    "close": 133.29,
    "d1": 4.66,
    "w1": 10.84,
@@ -719,7 +719,7 @@
   {
    "ticker": "EWY",
    "name": "iShares MSCI South Korea ETF",
-   "aum": 22300024800,
+   "aum": 21188814800,
    "close": 155.19,
    "d1": 4.65,
    "w1": 14.23,
@@ -780,7 +780,7 @@
   {
    "ticker": "FTXL",
    "name": "First Trust Nasdaq Semiconductor ETF",
-   "aum": 1076983040,
+   "aum": 926872580,
    "close": 200.64,
    "d1": 4.4,
    "w1": 8.61,
@@ -841,7 +841,7 @@
   {
    "ticker": "SOXX",
    "name": "iShares PHLX SOX Semiconductor Sector Index Fund",
-   "aum": 43666825000,
+   "aum": 38023152000,
    "close": 147.3,
    "d1": 4.35,
    "w1": 9.87,
@@ -850,59 +850,59 @@
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices Inc",
-     "pct": 9.24
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 7.98
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "pct": 7.95
+     "pct": 8.89
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "pct": 7.58
+     "pct": 8.57
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron Technology Inc",
+     "pct": 7.05
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "pct": 6.76
     },
     {
      "symbol": "INTC",
      "name": "Intel Corp",
-     "pct": 6.33
+     "pct": 6.47
     },
     {
      "symbol": "TXN",
      "name": "Texas Instruments Inc",
-     "pct": 4.96
-    },
-    {
-     "symbol": "ADI",
-     "name": "Analog Devices Inc",
-     "pct": 4.96
+     "pct": 5.33
     },
     {
      "symbol": "QCOM",
      "name": "Qualcomm Inc",
-     "pct": 4.16
+     "pct": 4.9
     },
     {
-     "symbol": "MRVL",
-     "name": "Marvell Technology Inc",
-     "pct": 4.0
+     "symbol": "ADI",
+     "name": "Analog Devices Inc",
+     "pct": 4.74
     },
     {
-     "symbol": "KLAC",
-     "name": "KLA Corp",
-     "pct": 3.88
+     "symbol": "NXPI",
+     "name": "NXP Semiconductors NV",
+     "pct": 4.23
+    },
+    {
+     "symbol": "MPWR",
+     "name": "Monolithic Power Systems Inc",
+     "pct": 4.22
     }
    ]
   },
   {
    "ticker": "BAI",
    "name": "iShares A.I. Innovation and Tech Active ETF",
-   "aum": 12196923400,
+   "aum": 11448133600,
    "close": 37.84,
    "d1": 4.1,
    "w1": 13.43,
@@ -963,7 +963,7 @@
   {
    "ticker": "SOXQ",
    "name": "Invesco PHLX Semiconductor ETF",
-   "aum": 2756123650,
+   "aum": 2799740160,
    "close": 78.78,
    "d1": 3.92,
    "w1": 8.8,
@@ -1024,7 +1024,7 @@
   {
    "ticker": "CHPY",
    "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-   "aum": 1250563580,
+   "aum": 1059655040,
    "close": 50.76,
    "d1": 3.91,
    "w1": 7.41,
@@ -1083,70 +1083,9 @@
    ]
   },
   {
-   "ticker": "AIS",
-   "name": "VistaShares Artificial Intelligence Supercycle ETF",
-   "aum": 1072177860,
-   "close": 55.12,
-   "d1": 3.88,
-   "w1": 13.51,
-   "w1_prev": 11.22,
-   "holdings": [
-    {
-     "symbol": "000660.KQ",
-     "name": "SK hynix Inc",
-     "pct": 7.82
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "pct": 7.51
-    },
-    {
-     "symbol": "AMD",
-     "name": "Advanced Micro Devices Inc",
-     "pct": 5.97
-    },
-    {
-     "symbol": "TSM",
-     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-     "pct": 4.06
-    },
-    {
-     "symbol": "MRVL",
-     "name": "Marvell Technology Inc",
-     "pct": 3.87
-    },
-    {
-     "symbol": "SMTC",
-     "name": "Semtech Corp",
-     "pct": 3.86
-    },
-    {
-     "symbol": "VRT",
-     "name": "Vertiv Holdings Co Class A",
-     "pct": 3.6
-    },
-    {
-     "symbol": "GEV",
-     "name": "GE Vernova Inc",
-     "pct": 2.84
-    },
-    {
-     "symbol": "SIMO",
-     "name": "Silicon Motion Technology Corp ADR",
-     "pct": 2.63
-    },
-    {
-     "symbol": "INTC",
-     "name": "Intel Corp",
-     "pct": 2.43
-    }
-   ]
-  },
-  {
    "ticker": "CHAT",
    "name": "Roundhill Generative AI & Technology ETF",
-   "aum": 1598413060,
+   "aum": 1443120770,
    "close": 73.08,
    "d1": 3.38,
    "w1": 11.39,
@@ -1207,7 +1146,7 @@
   {
    "ticker": "IDEF",
    "name": "iShares Defense Industrials and Tech Active ETF",
-   "aum": 3670735360,
+   "aum": 1968267140,
    "close": 31.08,
    "d1": 3.19,
    "w1": 7.66,
@@ -1268,7 +1207,7 @@
   {
    "ticker": "FLTW",
    "name": "Franklin FTSE Taiwan ETF",
-   "aum": 4637298700,
+   "aum": 4069579010,
    "close": 89.93,
    "d1": 3.07,
    "w1": 8.73,
@@ -1329,7 +1268,7 @@
   {
    "ticker": "SMH",
    "name": "VanEck Semiconductor ETF",
-   "aum": 66438197000,
+   "aum": 60126282000,
    "close": 469.17,
    "d1": 3.02,
    "w1": 6.62,
@@ -1390,7 +1329,7 @@
   {
    "ticker": "EIS",
    "name": "iShares MSCI Israel ETF",
-   "aum": 838229500,
+   "aum": 773352320,
    "close": 115.0,
    "d1": 2.95,
    "w1": 6.23,
@@ -1451,7 +1390,7 @@
   {
    "ticker": "EWT",
    "name": "iShares MSCI Taiwan ETF",
-   "aum": 11052632100,
+   "aum": 8695307300,
    "close": 93.79,
    "d1": 2.82,
    "w1": 8.19,
@@ -1512,7 +1451,7 @@
   {
    "ticker": "RSPT",
    "name": "Invesco S&P 500 Equal Weight Technology ETF",
-   "aum": 5940315100,
+   "aum": 5477497300,
    "close": 61.0,
    "d1": 2.78,
    "w1": 6.07,
@@ -1573,7 +1512,7 @@
   {
    "ticker": "SKYY",
    "name": "First Trust Cloud Computing ETF",
-   "aum": 3310213890,
+   "aum": 3177317630,
    "close": 154.82,
    "d1": 2.77,
    "w1": 5.75,
@@ -1634,7 +1573,7 @@
   {
    "ticker": "ARTY",
    "name": "iShares Future AI & Tech ETF",
-   "aum": 3649125630,
+   "aum": 3283830270,
    "close": 64.57,
    "d1": 2.7,
    "w1": 9.61,
@@ -1695,7 +1634,7 @@
   {
    "ticker": "FXL",
    "name": "First Trust Technology AlphaDEX",
-   "aum": 2680644100,
+   "aum": 2562351100,
    "close": 208.45,
    "d1": 2.63,
    "w1": 5.54,
@@ -1756,7 +1695,7 @@
   {
    "ticker": "SHLD",
    "name": "Global X Defense Tech ETF",
-   "aum": 6600240100,
+   "aum": 5002949100,
    "close": 63.37,
    "d1": 2.46,
    "w1": 5.27,
@@ -1817,7 +1756,7 @@
   {
    "ticker": "XNTK",
    "name": "State Street SPDR NYSE Technology ETF",
-   "aum": 1783147260,
+   "aum": 1710366980,
    "close": 318.55,
    "d1": 2.46,
    "w1": 6.62,
@@ -1876,70 +1815,9 @@
    ]
   },
   {
-   "ticker": "UFOX",
-   "name": "Defiance Space and Connective Tech ETF",
-   "aum": 796927040,
-   "close": 76.45,
-   "d1": 2.4,
-   "w1": 7.22,
-   "w1_prev": 7.69,
-   "holdings": [
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 5.87
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 4.91
-    },
-    {
-     "symbol": "SPCX",
-     "name": "Space Exploration Technologies Corp Class A",
-     "pct": 4.9
-    },
-    {
-     "symbol": "AVGO",
-     "name": "Broadcom Inc",
-     "pct": 4.8
-    },
-    {
-     "symbol": "CSCO",
-     "name": "Cisco Systems Inc",
-     "pct": 3.6
-    },
-    {
-     "symbol": "SWKS",
-     "name": "Skyworks Solutions Inc",
-     "pct": 2.48
-    },
-    {
-     "symbol": "ORCL",
-     "name": "Oracle Corp",
-     "pct": 2.45
-    },
-    {
-     "symbol": "ANET",
-     "name": "Arista Networks Inc",
-     "pct": 2.16
-    },
-    {
-     "symbol": "QCOM",
-     "name": "Qualcomm Inc",
-     "pct": 2.08
-    },
-    {
-     "symbol": "RKLB",
-     "name": "Rocket Lab Corp",
-     "pct": 2.07
-    }
-   ]
-  },
-  {
    "ticker": "MTUM",
    "name": "iShares MSCI USA Momentum Factor ETF",
-   "aum": 17750482900,
+   "aum": 16062319600,
    "close": 67.9,
    "d1": 2.34,
    "w1": 7.13,
@@ -2000,7 +1878,7 @@
   {
    "ticker": "XAR",
    "name": "State Street SPDR S&P Aerospace & Defense ETF",
-   "aum": 5140196900,
+   "aum": 4914610200,
    "close": 235.29,
    "d1": 2.34,
    "w1": 6.94,
@@ -2061,7 +1939,7 @@
   {
    "ticker": "SILJ",
    "name": "Amplify Junior Silver Miners ETF",
-   "aum": 2912534780,
+   "aum": 2615583230,
    "close": 22.41,
    "d1": 2.28,
    "w1": 3.46,
@@ -2122,7 +2000,7 @@
   {
    "ticker": "QTEC",
    "name": "First Trust NASDAQ-100- Technology Index Fund",
-   "aum": 4332210200,
+   "aum": 3810360830,
    "close": 278.34,
    "d1": 2.27,
    "w1": 6.12,
@@ -2183,7 +2061,7 @@
   {
    "ticker": "IGPT",
    "name": "Invesco AI and Next Gen Software ETF",
-   "aum": 1244838400,
+   "aum": 1062894270,
    "close": 78.29,
    "d1": 2.18,
    "w1": 7.48,
@@ -2244,7 +2122,7 @@
   {
    "ticker": "RING",
    "name": "iShares MSCI Global Gold Miners ETF",
-   "aum": 2058935940,
+   "aum": 2044852100,
    "close": 70.56,
    "d1": 2.16,
    "w1": 2.83,
@@ -2305,7 +2183,7 @@
   {
    "ticker": "IVES",
    "name": "Dan IVES Wedbush AI Revolution ETF",
-   "aum": 854325820,
+   "aum": 774228670,
    "close": 35.9,
    "d1": 2.13,
    "w1": 7.45,
@@ -2366,7 +2244,7 @@
   {
    "ticker": "FWD",
    "name": "AB Disruptors ETF",
-   "aum": 3137396740,
+   "aum": 3121394690,
    "close": 115.02,
    "d1": 2.0,
    "w1": 6.03,
@@ -2427,7 +2305,7 @@
   {
    "ticker": "SPMO",
    "name": "Invesco S&P 500 Momentum ETF",
-   "aum": 21359669200,
+   "aum": 19845556200,
    "close": 130.73,
    "d1": 2.0,
    "w1": 5.43,
@@ -2488,7 +2366,7 @@
   {
    "ticker": "IXN",
    "name": "iShares Global Tech ETF",
-   "aum": 8910478300,
+   "aum": 8100651500,
    "close": 125.78,
    "d1": 1.93,
    "w1": 4.97,
@@ -2549,7 +2427,7 @@
   {
    "ticker": "SPHB",
    "name": "Invesco S&P 500 High Beta ETF",
-   "aum": 817328260,
+   "aum": 768975740,
    "close": 136.57,
    "d1": 1.91,
    "w1": 8.25,
@@ -2610,7 +2488,7 @@
   {
    "ticker": "GDXJ",
    "name": "VanEck Junior Gold Miners ETF",
-   "aum": 7075869200,
+   "aum": 6955841500,
    "close": 97.63,
    "d1": 1.9,
    "w1": 2.96,
@@ -2671,7 +2549,7 @@
   {
    "ticker": "COWG",
    "name": "Pacer US Large Cap Cash Cows Growth Leaders ETF",
-   "aum": 2295235840,
+   "aum": 2225876220,
    "close": 38.99,
    "d1": 1.88,
    "w1": 4.64,
@@ -2732,7 +2610,7 @@
   {
    "ticker": "JTEK",
    "name": "JPMorgan U.S. Tech Leaders ETF",
-   "aum": 4312809000,
+   "aum": 4096091900,
    "close": 90.43,
    "d1": 1.88,
    "w1": 6.04,
@@ -2793,7 +2671,7 @@
   {
    "ticker": "XT",
    "name": "iShares Future Exponential Technologies ETF",
-   "aum": 3984330500,
+   "aum": 3864868610,
    "close": 83.47,
    "d1": 1.87,
    "w1": 4.73,
@@ -2854,7 +2732,7 @@
   {
    "ticker": "GDX",
    "name": "VanEck Gold Miners ETF",
-   "aum": 23820073000,
+   "aum": 24550414300,
    "close": 81.07,
    "d1": 1.87,
    "w1": 2.39,
@@ -2915,7 +2793,7 @@
   {
    "ticker": "IGV",
    "name": "iShares Expanded Tech-Software Sector ETF",
-   "aum": 13456337900,
+   "aum": 11991692300,
    "close": 102.25,
    "d1": 1.84,
    "w1": 4.84,
@@ -2924,59 +2802,59 @@
     {
      "symbol": "PANW",
      "name": "Palo Alto Networks Inc",
-     "pct": 9.07
+     "pct": 10.48
     },
     {
      "symbol": "PLTR",
      "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-     "pct": 9.02
+     "pct": 8.63
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "pct": 8.82
+     "pct": 8.61
     },
     {
      "symbol": "CRWD",
      "name": "CrowdStrike Holdings Inc Class A",
-     "pct": 8.55
+     "pct": 8.4
     },
     {
      "symbol": "ORCL",
      "name": "Oracle Corp",
-     "pct": 6.72
+     "pct": 6.75
+    },
+    {
+     "symbol": "APP",
+     "name": "AppLovin Corp Ordinary Shares - Class A",
+     "pct": 4.09
     },
     {
      "symbol": "CRM",
      "name": "Salesforce Inc",
-     "pct": 4.13
-    },
-    {
-     "symbol": "NOW",
-     "name": "ServiceNow Inc",
-     "pct": 3.53
+     "pct": 3.65
     },
     {
      "symbol": "ADBE",
      "name": "Adobe Inc",
-     "pct": 3.51
+     "pct": 3.32
     },
     {
-     "symbol": "INTU",
-     "name": "Intuit Inc",
+     "symbol": "FTNT",
+     "name": "Fortinet Inc",
      "pct": 3.29
     },
     {
-     "symbol": "CDNS",
-     "name": "Cadence Design Systems Inc",
-     "pct": 3.19
+     "symbol": "NOW",
+     "name": "ServiceNow Inc",
+     "pct": 3.18
     }
    ]
   },
   {
    "ticker": "XLK",
    "name": "State Street Technology Select Sector SPDR ETF",
-   "aum": 118670877000,
+   "aum": 110050763000,
    "close": 167.09,
    "d1": 1.84,
    "w1": 4.33,
@@ -2985,120 +2863,59 @@
     {
      "symbol": "AAPL",
      "name": "Apple Inc",
-     "pct": 15.31
+     "pct": 17.38
     },
     {
      "symbol": "NVDA",
      "name": "NVIDIA Corp",
-     "pct": 15.08
+     "pct": 12.42
     },
     {
      "symbol": "MSFT",
      "name": "Microsoft Corp",
-     "pct": 11.8
+     "pct": 12.17
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "pct": 4.72
+     "pct": 5.19
     },
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices Inc",
-     "pct": 4.54
+     "pct": 4.25
     },
     {
      "symbol": "MU",
      "name": "Micron Technology Inc",
-     "pct": 4.04
+     "pct": 3.48
     },
     {
      "symbol": "PLTR",
      "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-     "pct": 2.61
+     "pct": 2.64
     },
     {
      "symbol": "CSCO",
      "name": "Cisco Systems Inc",
-     "pct": 2.54
+     "pct": 2.63
+    },
+    {
+     "symbol": "PANW",
+     "name": "Palo Alto Networks Inc",
+     "pct": 2.24
     },
     {
      "symbol": "INTC",
      "name": "Intel Corp",
-     "pct": 2.01
-    },
-    {
-     "symbol": "AMAT",
-     "name": "Applied Materials Inc",
-     "pct": 1.91
-    }
-   ]
-  },
-  {
-   "ticker": "ATFV",
-   "name": "Alger 35 ETF",
-   "aum": 1059045060,
-   "close": 34.72,
-   "d1": 1.82,
-   "w1": 8.03,
-   "w1_prev": 5.54,
-   "holdings": [
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 12.85
-    },
-    {
-     "symbol": "MSFT",
-     "name": "Microsoft Corp",
-     "pct": 7.25
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "pct": 7.19
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "Alphabet Inc Class A",
-     "pct": 6.67
-    },
-    {
-     "symbol": "WDC",
-     "name": "Western Digital Corp",
-     "pct": 5.24
-    },
-    {
-     "symbol": "NBIS",
-     "name": "Nebius Group NV Shs Class-A-",
-     "pct": 5.1
-    },
-    {
-     "symbol": "CRWD",
-     "name": "CrowdStrike Holdings Inc Class A",
-     "pct": 4.07
-    },
-    {
-     "symbol": "TMO",
-     "name": "Thermo Fisher Scientific Inc",
-     "pct": 3.37
-    },
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 3.19
-    },
-    {
-     "symbol": "TSM",
-     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-     "pct": 3.04
+     "pct": 2.0
     }
    ]
   },
   {
    "ticker": "RPG",
    "name": "Invesco S&P 500 Pure Growth ETF",
-   "aum": 1737787520,
+   "aum": 1642595070,
    "close": 52.45,
    "d1": 1.81,
    "w1": 7.0,
@@ -3159,7 +2976,7 @@
   {
    "ticker": "GRID",
    "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
-   "aum": 11146576900,
+   "aum": 10213790700,
    "close": 164.68,
    "d1": 1.8,
    "w1": 7.18,
@@ -3220,7 +3037,7 @@
   {
    "ticker": "TAN",
    "name": "Invesco Solar ETF",
-   "aum": 871984960,
+   "aum": 949356220,
    "close": 39.35,
    "d1": 1.78,
    "w1": 6.21,
@@ -3279,63 +3096,246 @@
    ]
   },
   {
-   "ticker": "IYZ",
-   "name": "iShares U.S. Telecommunications ETF",
-   "aum": 762024960,
-   "close": 40.79,
-   "d1": 1.77,
-   "w1": 6.72,
-   "w1_prev": 5.96,
+   "ticker": "PPA",
+   "name": "Invesco Aerospace & Defense ETF",
+   "aum": 7305850400,
+   "close": 164.34,
+   "d1": 1.73,
+   "w1": 5.09,
+   "w1_prev": 6.87,
    "holdings": [
     {
-     "symbol": "CSCO",
-     "name": "Cisco Systems Inc",
-     "pct": 23.7
+     "symbol": "LMT",
+     "name": "Lockheed Martin Corp",
+     "pct": 9.76
     },
     {
-     "symbol": "VZ",
-     "name": "Verizon Communications Inc",
-     "pct": 11.33
+     "symbol": "RTX",
+     "name": "RTX Corp",
+     "pct": 9.46
     },
     {
-     "symbol": "ANET",
-     "name": "Arista Networks Inc",
-     "pct": 10.69
+     "symbol": "GE",
+     "name": "GE Aerospace",
+     "pct": 8.55
     },
     {
-     "symbol": "T",
-     "name": "AT&T Inc",
-     "pct": 4.22
+     "symbol": "BA",
+     "name": "Boeing Co",
+     "pct": 7.85
     },
     {
-     "symbol": "MSI",
-     "name": "Motorola Solutions Inc",
+     "symbol": "GD",
+     "name": "General Dynamics Corp",
+     "pct": 5.69
+    },
+    {
+     "symbol": "NOC",
+     "name": "Northrop Grumman Corp",
+     "pct": 5.3
+    },
+    {
+     "symbol": "LHX",
+     "name": "L3Harris Technologies Inc",
+     "pct": 4.31
+    },
+    {
+     "symbol": "HONA",
+     "name": "Honeywell Aerospace Inc",
+     "pct": 3.7
+    },
+    {
+     "symbol": "HWM",
+     "name": "Howmet Aerospace Inc",
+     "pct": 3.55
+    },
+    {
+     "symbol": "TDG",
+     "name": "TransDigm Group Inc",
+     "pct": 3.48
+    }
+   ]
+  },
+  {
+   "ticker": "XCEM",
+   "name": "Columbia EM Core ex-China ETF",
+   "aum": 1914892290,
+   "close": 46.32,
+   "d1": 1.69,
+   "w1": 5.95,
+   "w1_prev": 9.25,
+   "holdings": [
+    {
+     "symbol": "2330.TW",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+     "pct": 15.96
+    },
+    {
+     "symbol": "005930.KQ",
+     "name": "Samsung Electronics Co Ltd",
+     "pct": 8.42
+    },
+    {
+     "symbol": "000660.KQ",
+     "name": "SK hynix Inc",
+     "pct": 3.15
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "pct": 1.76
+    },
+    {
+     "symbol": "2317.TW",
+     "name": "Hon Hai Precision Industry Co Ltd",
+     "pct": 1.12
+    },
+    {
+     "symbol": "3711.TW",
+     "name": "ASE Technology Holding Co Ltd",
+     "pct": 1.05
+    },
+    {
+     "symbol": "IBN",
+     "name": "ICICI Bank Ltd ADR",
+     "pct": 0.96
+    },
+    {
+     "symbol": "IHC.AB",
+     "name": "International Holdings Co PJSC",
+     "pct": 0.94
+    },
+    {
+     "symbol": "2308.TW",
+     "name": "Delta Electronics Inc",
+     "pct": 0.92
+    },
+    {
+     "symbol": "HDB",
+     "name": "HDFC Bank Ltd ADR",
+     "pct": 0.86
+    }
+   ]
+  },
+  {
+   "ticker": "TDIV",
+   "name": "First Trust NASDAQ Technology Dividend Index Fund",
+   "aum": 4175527940,
+   "close": 111.45,
+   "d1": 1.66,
+   "w1": 2.83,
+   "w1_prev": 6.47,
+   "holdings": [
+    {
+     "symbol": "TXN",
+     "name": "Texas Instruments Inc",
+     "pct": 9.41
+    },
+    {
+     "symbol": "IBM",
+     "name": "International Business Machines Corp",
+     "pct": 8.66
+    },
+    {
+     "symbol": "MSFT",
+     "name": "Microsoft Corp",
+     "pct": 8.2
+    },
+    {
+     "symbol": "ORCL",
+     "name": "Oracle Corp",
+     "pct": 7.34
+    },
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom Inc",
+     "pct": 7.31
+    },
+    {
+     "symbol": "QCOM",
+     "name": "Qualcomm Inc",
+     "pct": 4.26
+    },
+    {
+     "symbol": "TSM",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
      "pct": 4.08
     },
     {
-     "symbol": "CMCSA",
-     "name": "Comcast Corp Class A",
-     "pct": 3.73
+     "symbol": "ADI",
+     "name": "Analog Devices Inc",
+     "pct": 3.59
     },
     {
-     "symbol": "SPCX",
-     "name": "Space Exploration Technologies Corp Class A",
-     "pct": 3.64
+     "symbol": "TRI.TO",
+     "name": "Thomson Reuters Corp",
+     "pct": 2.76
     },
     {
-     "symbol": "TMUS",
-     "name": "T-Mobile US Inc",
-     "pct": 3.48
+     "symbol": "VISN",
+     "name": "Vistance Networks Inc",
+     "pct": 2.08
+    }
+   ]
+  },
+  {
+   "ticker": "SAMT",
+   "name": "Strategas Macro Thematic Opportunities ETF",
+   "aum": 762286020,
+   "close": 41.22,
+   "d1": 1.65,
+   "w1": 2.28,
+   "w1_prev": 3.71,
+   "holdings": [
+    {
+     "symbol": "ABBV",
+     "name": "AbbVie Inc",
+     "pct": 3.53
     },
     {
-     "symbol": "CIEN",
-     "name": "Ciena Corp",
-     "pct": 3.28
+     "symbol": "V",
+     "name": "Visa Inc Class A",
+     "pct": 3.43
     },
     {
-     "symbol": "LITE",
-     "name": "Lumentum Holdings Inc",
-     "pct": 3.24
+     "symbol": "PSX",
+     "name": "Phillips 66",
+     "pct": 3.4
+    },
+    {
+     "symbol": "LLY",
+     "name": "Eli Lilly and Co",
+     "pct": 3.31
+    },
+    {
+     "symbol": "CVX",
+     "name": "Chevron Corp",
+     "pct": 3.11
+    },
+    {
+     "symbol": "KO",
+     "name": "Coca-Cola Co",
+     "pct": 3.06
+    },
+    {
+     "symbol": "TGT",
+     "name": "Target Corp",
+     "pct": 2.94
+    },
+    {
+     "symbol": "ZS",
+     "name": "Zscaler Inc",
+     "pct": 2.86
+    },
+    {
+     "symbol": "PM",
+     "name": "Philip Morris International Inc",
+     "pct": 2.77
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings Inc Class A",
+     "pct": 2.76
     }
    ]
   }
@@ -4266,54 +4266,54 @@
    "w1_prev": -12.04,
    "holdings": [
     {
-     "symbol": "TEM",
-     "name": "Tempus AI Inc Class A common stock",
-     "pct": 8.5
-    },
-    {
      "symbol": "TWST",
      "name": "Twist Bioscience Corp",
-     "pct": 8.25
+     "pct": 8.47
+    },
+    {
+     "symbol": "TEM",
+     "name": "Tempus AI Inc Class A common stock",
+     "pct": 8.33
     },
     {
      "symbol": "TXG",
      "name": "10x Genomics Inc Ordinary Shares - Class A",
-     "pct": 8.03
-    },
-    {
-     "symbol": "ABSI",
-     "name": "Absci Corp",
-     "pct": 5.47
+     "pct": 7.38
     },
     {
      "symbol": "CRSP",
      "name": "CRISPR Therapeutics AG",
-     "pct": 5.29
+     "pct": 5.48
+    },
+    {
+     "symbol": "ABSI",
+     "name": "Absci Corp",
+     "pct": 5.15
     },
     {
      "symbol": "GH",
      "name": "Guardant Health Inc",
-     "pct": 5.04
+     "pct": 5.12
     },
     {
      "symbol": "NTRA",
      "name": "Natera Inc",
-     "pct": 4.79
-    },
-    {
-     "symbol": "CDNA",
-     "name": "CareDx Inc",
-     "pct": 4.38
-    },
-    {
-     "symbol": "LLY",
-     "name": "Eli Lilly and Co",
-     "pct": 4.33
+     "pct": 4.64
     },
     {
      "symbol": "ILMN",
      "name": "Illumina Inc",
-     "pct": 4.09
+     "pct": 4.57
+    },
+    {
+     "symbol": "LLY",
+     "name": "Eli Lilly and Co",
+     "pct": 4.46
+    },
+    {
+     "symbol": "BEAM",
+     "name": "Beam Therapeutics Inc",
+     "pct": 3.92
     }
    ]
   },
@@ -5366,52 +5366,52 @@
     {
      "symbol": "AMD",
      "name": "Advanced Micro Devices Inc",
-     "pct": 9.24
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 7.98
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "pct": 7.95
+     "pct": 8.89
     },
     {
      "symbol": "AVGO",
      "name": "Broadcom Inc",
-     "pct": 7.58
+     "pct": 8.57
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron Technology Inc",
+     "pct": 7.05
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA Corp",
+     "pct": 6.76
     },
     {
      "symbol": "INTC",
      "name": "Intel Corp",
-     "pct": 6.33
+     "pct": 6.47
     },
     {
      "symbol": "TXN",
      "name": "Texas Instruments Inc",
-     "pct": 4.96
-    },
-    {
-     "symbol": "ADI",
-     "name": "Analog Devices Inc",
-     "pct": 4.96
+     "pct": 5.33
     },
     {
      "symbol": "QCOM",
      "name": "Qualcomm Inc",
-     "pct": 4.16
+     "pct": 4.9
     },
     {
-     "symbol": "MRVL",
-     "name": "Marvell Technology Inc",
-     "pct": 4.0
+     "symbol": "ADI",
+     "name": "Analog Devices Inc",
+     "pct": 4.74
     },
     {
-     "symbol": "KLAC",
-     "name": "KLA Corp",
-     "pct": 3.88
+     "symbol": "NXPI",
+     "name": "NXP Semiconductors NV",
+     "pct": 4.23
+    },
+    {
+     "symbol": "MPWR",
+     "name": "Monolithic Power Systems Inc",
+     "pct": 4.22
     }
    ]
   },
@@ -6281,52 +6281,52 @@
     {
      "symbol": "LIN",
      "name": "Linde PLC",
-     "pct": 12.84
+     "pct": 13.5
     },
     {
      "symbol": "NEM",
      "name": "Newmont Corp",
-     "pct": 6.09
+     "pct": 6.14
     },
     {
      "symbol": "VMC",
      "name": "Vulcan Materials Co",
-     "pct": 5.14
+     "pct": 5.42
     },
     {
      "symbol": "ECL",
      "name": "Ecolab Inc",
-     "pct": 5.08
-    },
-    {
-     "symbol": "APD",
-     "name": "Air Products and Chemicals Inc",
-     "pct": 4.89
-    },
-    {
-     "symbol": "MLM",
-     "name": "Martin Marietta Materials Inc",
-     "pct": 4.86
-    },
-    {
-     "symbol": "FCX",
-     "name": "Freeport-McMoRan Inc",
-     "pct": 4.86
-    },
-    {
-     "symbol": "NUE",
-     "name": "Nucor Corp",
-     "pct": 4.85
-    },
-    {
-     "symbol": "STLD",
-     "name": "Steel Dynamics Inc",
-     "pct": 4.75
+     "pct": 5.29
     },
     {
      "symbol": "SHW",
      "name": "Sherwin-Williams Co",
-     "pct": 4.73
+     "pct": 5.22
+    },
+    {
+     "symbol": "CRH",
+     "name": "CRH PLC",
+     "pct": 5.02
+    },
+    {
+     "symbol": "APD",
+     "name": "Air Products and Chemicals Inc",
+     "pct": 5.01
+    },
+    {
+     "symbol": "MLM",
+     "name": "Martin Marietta Materials Inc",
+     "pct": 4.99
+    },
+    {
+     "symbol": "NUE",
+     "name": "Nucor Corp",
+     "pct": 4.67
+    },
+    {
+     "symbol": "STLD",
+     "name": "Steel Dynamics Inc",
+     "pct": 4.24
     }
    ]
   },
@@ -6409,52 +6409,52 @@
       {
        "symbol": "AAPL",
        "name": "Apple Inc",
-       "pct": 7.7
+       "pct": 8.15
       },
       {
        "symbol": "NVDA",
        "name": "NVIDIA Corp",
-       "pct": 7.58
+       "pct": 5.82
       },
       {
        "symbol": "MSFT",
        "name": "Microsoft Corp",
-       "pct": 5.93
+       "pct": 5.71
       },
       {
        "symbol": "AMZN",
        "name": "Amazon.com Inc",
-       "pct": 3.61
+       "pct": 4.01
       },
       {
        "symbol": "GOOGL",
        "name": "Alphabet Inc Class A",
-       "pct": 2.51
+       "pct": 2.73
       },
       {
        "symbol": "AVGO",
        "name": "Broadcom Inc",
-       "pct": 2.38
+       "pct": 2.43
       },
       {
        "symbol": "META",
        "name": "Meta Platforms Inc Class A",
-       "pct": 2.08
+       "pct": 2.2
       },
       {
        "symbol": "GOOG",
        "name": "Alphabet Inc Class C",
-       "pct": 2.02
-      },
-      {
-       "symbol": "LLY",
-       "name": "Eli Lilly and Co",
-       "pct": 1.74
+       "pct": 2.19
       },
       {
        "symbol": "TSLA",
        "name": "Tesla Inc",
-       "pct": 1.73
+       "pct": 1.84
+      },
+      {
+       "symbol": "LLY",
+       "name": "Eli Lilly and Co",
+       "pct": 1.76
       }
      ],
      "shares": [
@@ -6528,52 +6528,52 @@
       {
        "symbol": "AAPL",
        "name": "Apple Inc",
-       "pct": 8.16
+       "pct": 8.8
       },
       {
        "symbol": "NVDA",
        "name": "NVIDIA Corp",
-       "pct": 8.0
+       "pct": 6.26
       },
       {
        "symbol": "MSFT",
        "name": "Microsoft Corp",
-       "pct": 6.29
-      },
-      {
-       "symbol": "MU",
-       "name": "Micron Technology Inc",
-       "pct": 4.47
+       "pct": 6.16
       },
       {
        "symbol": "AMZN",
        "name": "Amazon.com Inc",
-       "pct": 4.21
-      },
-      {
-       "symbol": "AMD",
-       "name": "Advanced Micro Devices Inc",
-       "pct": 3.69
+       "pct": 4.76
       },
       {
        "symbol": "TSLA",
        "name": "Tesla Inc",
-       "pct": 3.41
+       "pct": 3.7
+      },
+      {
+       "symbol": "MU",
+       "name": "Micron Technology Inc",
+       "pct": 3.67
+      },
+      {
+       "symbol": "AMD",
+       "name": "Advanced Micro Devices Inc",
+       "pct": 3.29
       },
       {
        "symbol": "META",
        "name": "Meta Platforms Inc Class A",
-       "pct": 2.97
+       "pct": 3.21
       },
       {
        "symbol": "WMT",
        "name": "Walmart Inc",
-       "pct": 2.69
+       "pct": 2.97
       },
       {
        "symbol": "GOOGL",
        "name": "Alphabet Inc Class A",
-       "pct": 2.66
+       "pct": 2.95
       }
      ],
      "shares": [
@@ -6647,52 +6647,52 @@
       {
        "symbol": "GS",
        "name": "The Goldman Sachs Group Inc",
-       "pct": 10.26
+       "pct": 9.7
       },
       {
        "symbol": "CAT",
        "name": "Caterpillar Inc",
-       "pct": 7.14
+       "pct": 6.69
       },
       {
        "symbol": "MSFT",
        "name": "Microsoft Corp",
-       "pct": 5.99
+       "pct": 5.69
       },
       {
        "symbol": "AMGN",
        "name": "Amgen Inc",
-       "pct": 5.35
+       "pct": 5.45
       },
       {
        "symbol": "V",
        "name": "Visa Inc Class A",
-       "pct": 4.74
-      },
-      {
-       "symbol": "UNH",
-       "name": "UnitedHealth Group Inc",
-       "pct": 4.67
+       "pct": 5.01
       },
       {
        "symbol": "TRV",
        "name": "The Travelers Companies Inc",
-       "pct": 4.55
-      },
-      {
-       "symbol": "AAPL",
-       "name": "Apple Inc",
-       "pct": 3.95
-      },
-      {
-       "symbol": "JPM",
-       "name": "JPMorgan Chase & Co",
-       "pct": 3.87
+       "pct": 4.72
       },
       {
        "symbol": "SHW",
        "name": "Sherwin-Williams Co",
-       "pct": 3.82
+       "pct": 4.2
+      },
+      {
+       "symbol": "HD",
+       "name": "The Home Depot Inc",
+       "pct": 4.15
+      },
+      {
+       "symbol": "UNH",
+       "name": "UnitedHealth Group Inc",
+       "pct": 4.15
+      },
+      {
+       "symbol": "AAPL",
+       "name": "Apple Inc",
+       "pct": 4.14
       }
      ],
      "shares": [
@@ -6750,7 +6750,7 @@
       ],
       [
        "2026-12-03",
-       88071000
+       86869000
       ]
      ]
     },
@@ -6766,7 +6766,12 @@
       {
        "symbol": "GKOS",
        "name": "Glaukos Corp",
-       "pct": 0.46
+       "pct": 0.52
+      },
+      {
+       "symbol": "FROG",
+       "name": "JFrog Ltd Ordinary Shares",
+       "pct": 0.44
       },
       {
        "symbol": "BTSG",
@@ -6774,14 +6779,19 @@
        "pct": 0.38
       },
       {
-       "symbol": "FROG",
-       "name": "JFrog Ltd Ordinary Shares",
-       "pct": 0.35
+       "symbol": "HZN",
+       "name": "Bright Horizon Energy Corp",
+       "pct": 0.38
       },
       {
-       "symbol": "TWST",
-       "name": "Twist Bioscience Corp",
-       "pct": 0.34
+       "symbol": "KYMR",
+       "name": "Kymera Therapeutics Inc Ordinary Shares",
+       "pct": 0.37
+      },
+      {
+       "symbol": "TGTX",
+       "name": "TG Therapeutics Inc",
+       "pct": 0.35
       },
       {
        "symbol": "MOG-A",
@@ -6789,29 +6799,19 @@
        "pct": 0.34
       },
       {
-       "symbol": "UMBF",
-       "name": "UMB Financial Corp",
-       "pct": 0.33
-      },
-      {
        "symbol": "VSAT",
        "name": "Viasat Inc",
        "pct": 0.33
       },
       {
-       "symbol": "SM",
-       "name": "SM Energy Co",
+       "symbol": "UMBF",
+       "name": "UMB Financial Corp",
        "pct": 0.33
       },
       {
-       "symbol": "EAT",
-       "name": "Brinker International Inc",
-       "pct": 0.31
-      },
-      {
-       "symbol": "RHP",
-       "name": "Ryman Hospitality Properties Inc",
-       "pct": 0.3
+       "symbol": "PRAX",
+       "name": "Praxis Precision Medicines Inc Ordinary Shares",
+       "pct": 0.32
       }
      ],
      "shares": [
@@ -6891,52 +6891,52 @@
       {
        "symbol": "AAPL",
        "name": "Apple Inc",
-       "pct": 15.31
+       "pct": 17.38
       },
       {
        "symbol": "NVDA",
        "name": "NVIDIA Corp",
-       "pct": 15.08
+       "pct": 12.42
       },
       {
        "symbol": "MSFT",
        "name": "Microsoft Corp",
-       "pct": 11.8
+       "pct": 12.17
       },
       {
        "symbol": "AVGO",
        "name": "Broadcom Inc",
-       "pct": 4.72
+       "pct": 5.19
       },
       {
        "symbol": "AMD",
        "name": "Advanced Micro Devices Inc",
-       "pct": 4.54
+       "pct": 4.25
       },
       {
        "symbol": "MU",
        "name": "Micron Technology Inc",
-       "pct": 4.04
+       "pct": 3.48
       },
       {
        "symbol": "PLTR",
        "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-       "pct": 2.61
+       "pct": 2.64
       },
       {
        "symbol": "CSCO",
        "name": "Cisco Systems Inc",
-       "pct": 2.54
+       "pct": 2.63
+      },
+      {
+       "symbol": "PANW",
+       "name": "Palo Alto Networks Inc",
+       "pct": 2.24
       },
       {
        "symbol": "INTC",
        "name": "Intel Corp",
-       "pct": 2.01
-      },
-      {
-       "symbol": "AMAT",
-       "name": "Applied Materials Inc",
-       "pct": 1.91
+       "pct": 2.0
       }
      ],
      "shares": [
@@ -6994,7 +6994,7 @@
       ],
       [
        "2026-12-03",
-       723587000
+       658666000
       ]
      ]
     },
@@ -7010,52 +7010,52 @@
       {
        "symbol": "AMZN",
        "name": "Amazon.com Inc",
-       "pct": 21.29
+       "pct": 21.99
       },
       {
        "symbol": "TSLA",
        "name": "Tesla Inc",
-       "pct": 18.78
+       "pct": 18.65
       },
       {
        "symbol": "HD",
        "name": "The Home Depot Inc",
-       "pct": 5.47
+       "pct": 5.67
       },
       {
        "symbol": "MCD",
        "name": "McDonald's Corp",
-       "pct": 4.46
+       "pct": 4.61
       },
       {
        "symbol": "TJX",
        "name": "TJX Companies Inc",
-       "pct": 4.07
-      },
-      {
-       "symbol": "SBUX",
-       "name": "Starbucks Corp",
-       "pct": 3.11
+       "pct": 3.87
       },
       {
        "symbol": "LOW",
        "name": "Lowe's Companies Inc",
-       "pct": 3.08
+       "pct": 3.35
+      },
+      {
+       "symbol": "SBUX",
+       "name": "Starbucks Corp",
+       "pct": 3.14
       },
       {
        "symbol": "BKNG",
        "name": "Booking Holdings Inc",
-       "pct": 2.93
+       "pct": 2.84
       },
       {
        "symbol": "MAR",
        "name": "Marriott International Inc Class A",
-       "pct": 2.24
+       "pct": 2.27
       },
       {
        "symbol": "HLT",
        "name": "Hilton Worldwide Holdings Inc",
-       "pct": 2.11
+       "pct": 2.09
       }
      ],
      "shares": [
@@ -7113,7 +7113,7 @@
       ],
       [
        "2026-12-03",
-       184661000
+       191097000
       ]
      ]
     },
@@ -7129,52 +7129,52 @@
       {
        "symbol": "WMT",
        "name": "Walmart Inc",
-       "pct": 11.14
+       "pct": 11.55
       },
       {
        "symbol": "COST",
        "name": "Costco Wholesale Corp",
-       "pct": 9.09
+       "pct": 9.54
       },
       {
        "symbol": "PG",
        "name": "Procter & Gamble Co",
-       "pct": 7.6
+       "pct": 8.01
       },
       {
        "symbol": "KO",
        "name": "Coca-Cola Co",
-       "pct": 7.37
+       "pct": 7.4
       },
       {
        "symbol": "PM",
        "name": "Philip Morris International Inc",
-       "pct": 6.59
+       "pct": 5.68
       },
       {
        "symbol": "MO",
        "name": "Altria Group Inc",
-       "pct": 4.7
+       "pct": 4.53
       },
       {
        "symbol": "CL",
        "name": "Colgate-Palmolive Co",
-       "pct": 4.42
-      },
-      {
-       "symbol": "MDLZ",
-       "name": "Mondelez International Inc Class A",
-       "pct": 4.25
-      },
-      {
-       "symbol": "PEP",
-       "name": "PepsiCo Inc",
-       "pct": 4.11
+       "pct": 4.51
       },
       {
        "symbol": "TGT",
        "name": "Target Corp",
-       "pct": 4.0
+       "pct": 4.37
+      },
+      {
+       "symbol": "MDLZ",
+       "name": "Mondelez International Inc Class A",
+       "pct": 4.32
+      },
+      {
+       "symbol": "PEP",
+       "name": "PepsiCo Inc",
+       "pct": 4.18
       }
      ],
      "shares": [
@@ -7248,52 +7248,52 @@
       {
        "symbol": "XOM",
        "name": "ExxonMobil Holdings Corp",
-       "pct": 24.29
+       "pct": 23.6
       },
       {
        "symbol": "CVX",
        "name": "Chevron Corp",
-       "pct": 18.29
+       "pct": 18.55
       },
       {
        "symbol": "COP",
        "name": "ConocoPhillips",
-       "pct": 7.27
-      },
-      {
-       "symbol": "MPC",
-       "name": "Marathon Petroleum Corp",
-       "pct": 4.64
+       "pct": 7.37
       },
       {
        "symbol": "PSX",
        "name": "Phillips 66",
-       "pct": 4.52
+       "pct": 4.43
       },
       {
-       "symbol": "VLO",
-       "name": "Valero Energy Corp",
-       "pct": 4.28
+       "symbol": "MPC",
+       "name": "Marathon Petroleum Corp",
+       "pct": 4.37
       },
       {
        "symbol": "WMB",
        "name": "Williams Companies Inc",
-       "pct": 4.12
+       "pct": 4.23
       },
       {
        "symbol": "EOG",
        "name": "EOG Resources Inc",
-       "pct": 4.07
+       "pct": 4.19
+      },
+      {
+       "symbol": "VLO",
+       "name": "Valero Energy Corp",
+       "pct": 4.1
       },
       {
        "symbol": "SLB",
        "name": "SLB Ltd",
-       "pct": 3.74
+       "pct": 3.87
       },
       {
-       "symbol": "TRGP",
-       "name": "Targa Resources Corp",
-       "pct": 3.16
+       "symbol": "KMI",
+       "name": "Kinder Morgan Inc Class P",
+       "pct": 3.31
       }
      ],
      "shares": [
@@ -7367,52 +7367,52 @@
       {
        "symbol": "BRK-B",
        "name": "Berkshire Hathaway Inc Class B",
-       "pct": 12.68
+       "pct": 13.35
       },
       {
        "symbol": "JPM",
        "name": "JPMorgan Chase & Co",
-       "pct": 11.24
+       "pct": 10.7
       },
       {
        "symbol": "V",
        "name": "Visa Inc Class A",
-       "pct": 8.84
+       "pct": 9.12
       },
       {
        "symbol": "MA",
        "name": "Mastercard Inc Class A",
-       "pct": 6.47
+       "pct": 6.7
       },
       {
        "symbol": "BAC",
        "name": "Bank of America Corp",
-       "pct": 4.08
-      },
-      {
-       "symbol": "GS",
-       "name": "The Goldman Sachs Group Inc",
-       "pct": 3.27
+       "pct": 3.95
       },
       {
        "symbol": "WFC",
        "name": "Wells Fargo & Co",
-       "pct": 3.16
+       "pct": 3.07
+      },
+      {
+       "symbol": "GS",
+       "name": "The Goldman Sachs Group Inc",
+       "pct": 3.02
       },
       {
        "symbol": "MS",
        "name": "Morgan Stanley",
-       "pct": 2.76
+       "pct": 2.57
       },
       {
        "symbol": "C",
        "name": "Citigroup Inc",
-       "pct": 2.58
+       "pct": 2.45
       },
       {
-       "symbol": "AXP",
-       "name": "American Express Co",
-       "pct": 2.11
+       "symbol": "BLK",
+       "name": "BlackRock Inc",
+       "pct": 2.09
       }
      ],
      "shares": [
@@ -7486,52 +7486,52 @@
       {
        "symbol": "LLY",
        "name": "Eli Lilly and Co",
-       "pct": 16.88
+       "pct": 16.77
       },
       {
        "symbol": "JNJ",
        "name": "Johnson & Johnson",
-       "pct": 9.8
+       "pct": 9.82
       },
       {
        "symbol": "ABBV",
        "name": "AbbVie Inc",
-       "pct": 7.76
+       "pct": 7.73
       },
       {
        "symbol": "MRK",
        "name": "Merck & Co Inc",
-       "pct": 5.49
+       "pct": 5.27
       },
       {
        "symbol": "UNH",
        "name": "UnitedHealth Group Inc",
-       "pct": 5.44
+       "pct": 4.79
       },
       {
        "symbol": "TMO",
        "name": "Thermo Fisher Scientific Inc",
-       "pct": 3.84
+       "pct": 3.82
       },
       {
        "symbol": "AMGN",
        "name": "Amgen Inc",
-       "pct": 3.75
+       "pct": 3.79
       },
       {
        "symbol": "GILD",
        "name": "Gilead Sciences Inc",
-       "pct": 3.15
+       "pct": 3.26
       },
       {
        "symbol": "ABT",
        "name": "Abbott Laboratories",
-       "pct": 2.74
+       "pct": 2.76
       },
       {
        "symbol": "PFE",
        "name": "Pfizer Inc",
-       "pct": 2.59
+       "pct": 2.45
       }
      ],
      "shares": [
@@ -7589,7 +7589,7 @@
       ],
       [
        "2026-12-03",
-       267272000
+       259433000
       ]
      ]
     },
@@ -7605,12 +7605,7 @@
       {
        "symbol": "GE",
        "name": "GE Aerospace",
-       "pct": 5.88
-      },
-      {
-       "symbol": "CAT",
-       "name": "Caterpillar Inc",
-       "pct": 5.38
+       "pct": 6.49
       },
       {
        "symbol": "RTX",
@@ -7618,24 +7613,24 @@
        "pct": 5.06
       },
       {
+       "symbol": "CAT",
+       "name": "Caterpillar Inc",
+       "pct": 4.96
+      },
+      {
        "symbol": "GEV",
        "name": "GE Vernova Inc",
-       "pct": 4.29
+       "pct": 3.9
       },
       {
        "symbol": "UNP",
        "name": "Union Pacific Corp",
-       "pct": 3.39
+       "pct": 3.35
       },
       {
        "symbol": "DE",
        "name": "Deere & Co",
-       "pct": 3.19
-      },
-      {
-       "symbol": "ETN",
-       "name": "Eaton Corp PLC",
-       "pct": 2.7
+       "pct": 3.12
       },
       {
        "symbol": "BA",
@@ -7645,12 +7640,17 @@
       {
        "symbol": "UBER",
        "name": "Uber Technologies Inc",
-       "pct": 2.5
+       "pct": 2.54
       },
       {
-       "symbol": "LMT",
-       "name": "Lockheed Martin Corp",
-       "pct": 2.43
+       "symbol": "ETN",
+       "name": "Eaton Corp PLC",
+       "pct": 2.42
+      },
+      {
+       "symbol": "ADP",
+       "name": "Automatic Data Processing Inc",
+       "pct": 2.36
       }
      ],
      "shares": [
@@ -7724,52 +7724,52 @@
       {
        "symbol": "LIN",
        "name": "Linde PLC",
-       "pct": 12.84
+       "pct": 13.5
       },
       {
        "symbol": "NEM",
        "name": "Newmont Corp",
-       "pct": 6.09
+       "pct": 6.14
       },
       {
        "symbol": "VMC",
        "name": "Vulcan Materials Co",
-       "pct": 5.14
+       "pct": 5.42
       },
       {
        "symbol": "ECL",
        "name": "Ecolab Inc",
-       "pct": 5.08
-      },
-      {
-       "symbol": "APD",
-       "name": "Air Products and Chemicals Inc",
-       "pct": 4.89
-      },
-      {
-       "symbol": "MLM",
-       "name": "Martin Marietta Materials Inc",
-       "pct": 4.86
-      },
-      {
-       "symbol": "FCX",
-       "name": "Freeport-McMoRan Inc",
-       "pct": 4.86
-      },
-      {
-       "symbol": "NUE",
-       "name": "Nucor Corp",
-       "pct": 4.85
-      },
-      {
-       "symbol": "STLD",
-       "name": "Steel Dynamics Inc",
-       "pct": 4.75
+       "pct": 5.29
       },
       {
        "symbol": "SHW",
        "name": "Sherwin-Williams Co",
-       "pct": 4.73
+       "pct": 5.22
+      },
+      {
+       "symbol": "CRH",
+       "name": "CRH PLC",
+       "pct": 5.02
+      },
+      {
+       "symbol": "APD",
+       "name": "Air Products and Chemicals Inc",
+       "pct": 5.01
+      },
+      {
+       "symbol": "MLM",
+       "name": "Martin Marietta Materials Inc",
+       "pct": 4.99
+      },
+      {
+       "symbol": "NUE",
+       "name": "Nucor Corp",
+       "pct": 4.67
+      },
+      {
+       "symbol": "STLD",
+       "name": "Steel Dynamics Inc",
+       "pct": 4.24
       }
      ],
      "shares": [
@@ -7843,52 +7843,52 @@
       {
        "symbol": "NEE",
        "name": "NextEra Energy Inc",
-       "pct": 12.77
+       "pct": 12.99
       },
       {
        "symbol": "SO",
        "name": "Southern Co",
-       "pct": 7.88
+       "pct": 7.96
       },
       {
        "symbol": "DUK",
        "name": "Duke Energy Corp",
-       "pct": 7.26
+       "pct": 7.48
       },
       {
        "symbol": "CEG",
        "name": "Constellation Energy Corp",
-       "pct": 6.32
+       "pct": 5.79
       },
       {
        "symbol": "AEP",
        "name": "American Electric Power Co Inc",
-       "pct": 5.18
+       "pct": 5.07
       },
       {
        "symbol": "D",
        "name": "Dominion Energy Inc",
-       "pct": 4.28
+       "pct": 4.39
       },
       {
        "symbol": "SRE",
        "name": "Sempra",
-       "pct": 4.11
-      },
-      {
-       "symbol": "ETR",
-       "name": "Entergy Corp",
-       "pct": 3.76
+       "pct": 3.78
       },
       {
        "symbol": "XEL",
        "name": "Xcel Energy Inc",
-       "pct": 3.65
+       "pct": 3.7
+      },
+      {
+       "symbol": "ETR",
+       "name": "Entergy Corp",
+       "pct": 3.69
       },
       {
        "symbol": "EXC",
        "name": "Exelon Corp",
-       "pct": 3.48
+       "pct": 3.47
       }
      ],
      "shares": [
@@ -7962,52 +7962,52 @@
       {
        "symbol": "WELL",
        "name": "Welltower Inc",
-       "pct": 11.33
+       "pct": 11.72
       },
       {
        "symbol": "PLD",
        "name": "Prologis Inc",
-       "pct": 8.15
+       "pct": 7.98
       },
       {
        "symbol": "EQIX",
        "name": "Equinix Inc",
-       "pct": 6.7
+       "pct": 6.43
       },
       {
        "symbol": "AMT",
        "name": "American Tower Corp",
-       "pct": 5.86
-      },
-      {
-       "symbol": "PSA",
-       "name": "Public Storage",
-       "pct": 4.97
+       "pct": 5.7
       },
       {
        "symbol": "SPG",
        "name": "Simon Property Group Inc",
-       "pct": 4.8
+       "pct": 5.09
       },
       {
-       "symbol": "DLR",
-       "name": "Digital Realty Trust Inc",
-       "pct": 4.31
+       "symbol": "PSA",
+       "name": "Public Storage",
+       "pct": 5.04
       },
       {
        "symbol": "VMRK",
        "name": "Vivmark Residential",
-       "pct": 4.3
-      },
-      {
-       "symbol": "VTR",
-       "name": "Ventas Inc",
-       "pct": 4.28
+       "pct": 4.47
       },
       {
        "symbol": "O",
        "name": "Realty Income Corp",
-       "pct": 4.27
+       "pct": 4.42
+      },
+      {
+       "symbol": "VTR",
+       "name": "Ventas Inc",
+       "pct": 4.37
+      },
+      {
+       "symbol": "CBRE",
+       "name": "CBRE Group Inc Class A",
+       "pct": 4.35
       }
      ],
      "shares": [
@@ -8065,7 +8065,7 @@
       ],
       [
        "2026-12-03",
-       187349000
+       187875000
       ]
      ]
     },
@@ -8081,52 +8081,52 @@
       {
        "symbol": "META",
        "name": "Meta Platforms Inc Class A",
-       "pct": 22.0
+       "pct": 20.5
       },
       {
        "symbol": "GOOGL",
        "name": "Alphabet Inc Class A",
-       "pct": 11.08
+       "pct": 10.57
       },
       {
        "symbol": "GOOG",
        "name": "Alphabet Inc Class C",
-       "pct": 8.92
+       "pct": 8.46
+      },
+      {
+       "symbol": "APP",
+       "name": "AppLovin Corp Ordinary Shares - Class A",
+       "pct": 6.32
       },
       {
        "symbol": "DIS",
        "name": "The Walt Disney Co",
-       "pct": 5.55
-      },
-      {
-       "symbol": "CMCSA",
-       "name": "Comcast Corp Class A",
-       "pct": 4.92
+       "pct": 5.82
       },
       {
        "symbol": "TTWO",
        "name": "Take-Two Interactive Software Inc",
-       "pct": 4.7
+       "pct": 5.31
       },
       {
-       "symbol": "VZ",
-       "name": "Verizon Communications Inc",
-       "pct": 4.69
+       "symbol": "CMCSA",
+       "name": "Comcast Corp Class A",
+       "pct": 4.91
       },
       {
        "symbol": "TMUS",
        "name": "T-Mobile US Inc",
-       "pct": 4.6
+       "pct": 4.5
+      },
+      {
+       "symbol": "VZ",
+       "name": "Verizon Communications Inc",
+       "pct": 4.48
       },
       {
        "symbol": "T",
        "name": "AT&T Inc",
-       "pct": 4.44
-      },
-      {
-       "symbol": "NFLX",
-       "name": "Netflix Inc",
-       "pct": 4.26
+       "pct": 4.33
       }
      ],
      "shares": [
@@ -8184,7 +8184,7 @@
       ],
       [
        "2026-12-03",
-       194065000
+       207162000
       ]
      ]
     }
@@ -8206,52 +8206,52 @@
       {
        "symbol": "AMD",
        "name": "Advanced Micro Devices Inc",
-       "pct": 9.24
-      },
-      {
-       "symbol": "NVDA",
-       "name": "NVIDIA Corp",
-       "pct": 7.98
-      },
-      {
-       "symbol": "MU",
-       "name": "Micron Technology Inc",
-       "pct": 7.95
+       "pct": 8.89
       },
       {
        "symbol": "AVGO",
        "name": "Broadcom Inc",
-       "pct": 7.58
+       "pct": 8.57
+      },
+      {
+       "symbol": "MU",
+       "name": "Micron Technology Inc",
+       "pct": 7.05
+      },
+      {
+       "symbol": "NVDA",
+       "name": "NVIDIA Corp",
+       "pct": 6.76
       },
       {
        "symbol": "INTC",
        "name": "Intel Corp",
-       "pct": 6.33
+       "pct": 6.47
       },
       {
        "symbol": "TXN",
        "name": "Texas Instruments Inc",
-       "pct": 4.96
-      },
-      {
-       "symbol": "ADI",
-       "name": "Analog Devices Inc",
-       "pct": 4.96
+       "pct": 5.33
       },
       {
        "symbol": "QCOM",
        "name": "Qualcomm Inc",
-       "pct": 4.16
+       "pct": 4.9
       },
       {
-       "symbol": "MRVL",
-       "name": "Marvell Technology Inc",
-       "pct": 4.0
+       "symbol": "ADI",
+       "name": "Analog Devices Inc",
+       "pct": 4.74
       },
       {
-       "symbol": "KLAC",
-       "name": "KLA Corp",
-       "pct": 3.88
+       "symbol": "NXPI",
+       "name": "NXP Semiconductors NV",
+       "pct": 4.23
+      },
+      {
+       "symbol": "MPWR",
+       "name": "Monolithic Power Systems Inc",
+       "pct": 4.22
       }
      ],
      "shares": [
@@ -8325,52 +8325,52 @@
       {
        "symbol": "PANW",
        "name": "Palo Alto Networks Inc",
-       "pct": 9.07
+       "pct": 10.48
       },
       {
        "symbol": "PLTR",
        "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-       "pct": 9.02
+       "pct": 8.63
       },
       {
        "symbol": "MSFT",
        "name": "Microsoft Corp",
-       "pct": 8.82
+       "pct": 8.61
       },
       {
        "symbol": "CRWD",
        "name": "CrowdStrike Holdings Inc Class A",
-       "pct": 8.55
+       "pct": 8.4
       },
       {
        "symbol": "ORCL",
        "name": "Oracle Corp",
-       "pct": 6.72
+       "pct": 6.75
+      },
+      {
+       "symbol": "APP",
+       "name": "AppLovin Corp Ordinary Shares - Class A",
+       "pct": 4.09
       },
       {
        "symbol": "CRM",
        "name": "Salesforce Inc",
-       "pct": 4.13
-      },
-      {
-       "symbol": "NOW",
-       "name": "ServiceNow Inc",
-       "pct": 3.53
+       "pct": 3.65
       },
       {
        "symbol": "ADBE",
        "name": "Adobe Inc",
-       "pct": 3.51
+       "pct": 3.32
       },
       {
-       "symbol": "INTU",
-       "name": "Intuit Inc",
+       "symbol": "FTNT",
+       "name": "Fortinet Inc",
        "pct": 3.29
       },
       {
-       "symbol": "CDNS",
-       "name": "Cadence Design Systems Inc",
-       "pct": 3.19
+       "symbol": "NOW",
+       "name": "ServiceNow Inc",
+       "pct": 3.18
       }
      ],
      "shares": [
@@ -8442,54 +8442,54 @@
      "name": "사이버보안 (대형)",
      "holdings": [
       {
-       "symbol": "CRWD",
-       "name": "CrowdStrike Holdings Inc Class A",
-       "pct": 8.61
-      },
-      {
        "symbol": "PANW",
        "name": "Palo Alto Networks Inc",
-       "pct": 7.58
+       "pct": 8.35
+      },
+      {
+       "symbol": "CRWD",
+       "name": "CrowdStrike Holdings Inc Class A",
+       "pct": 8.05
       },
       {
        "symbol": "CSCO",
        "name": "Cisco Systems Inc",
-       "pct": 7.48
+       "pct": 7.02
       },
       {
        "symbol": "AVGO",
        "name": "Broadcom Inc",
-       "pct": 7.09
+       "pct": 6.92
       },
       {
        "symbol": "FTNT",
        "name": "Fortinet Inc",
-       "pct": 6.2
-      },
-      {
-       "symbol": "OKTA",
-       "name": "Okta Inc Class A",
-       "pct": 4.6
+       "pct": 6.68
       },
       {
        "symbol": "ZS",
        "name": "Zscaler Inc",
-       "pct": 4.38
+       "pct": 4.78
+      },
+      {
+       "symbol": "OKTA",
+       "name": "Okta Inc Class A",
+       "pct": 4.65
       },
       {
        "symbol": "NET",
        "name": "Cloudflare Inc",
-       "pct": 3.87
+       "pct": 4.3
       },
       {
        "symbol": "RBRK",
        "name": "Rubrik Inc Class A Shares",
-       "pct": 3.07
+       "pct": 2.79
       },
       {
        "symbol": "FFIV",
        "name": "F5 Inc",
-       "pct": 2.89
+       "pct": 2.71
       }
      ],
      "shares": [
@@ -8547,7 +8547,7 @@
       ],
       [
        "2026-12-03",
-       171530000
+       166727000
       ]
      ]
     },
@@ -8563,52 +8563,52 @@
       {
        "symbol": "ZS",
        "name": "Zscaler Inc",
-       "pct": 7.0
-      },
-      {
-       "symbol": "S",
-       "name": "SentinelOne Inc Class A",
-       "pct": 6.11
+       "pct": 7.59
       },
       {
        "symbol": "NTSK",
        "name": "Netskope Inc Ordinary Shares - Class A",
-       "pct": 5.82
+       "pct": 6.79
       },
       {
-       "symbol": "CRWD",
-       "name": "CrowdStrike Holdings Inc Class A",
-       "pct": 5.77
+       "symbol": "S",
+       "name": "SentinelOne Inc Class A",
+       "pct": 6.22
       },
       {
        "symbol": "TENB",
        "name": "Tenable Holdings Inc",
-       "pct": 5.73
+       "pct": 5.46
       },
       {
-       "symbol": "RBRK",
-       "name": "Rubrik Inc Class A Shares",
-       "pct": 5.05
-      },
-      {
-       "symbol": "4704.T",
-       "name": "Trend Micro Inc",
-       "pct": 4.57
-      },
-      {
-       "symbol": "OKTA",
-       "name": "Okta Inc Class A",
-       "pct": 4.4
+       "symbol": "CRWD",
+       "name": "CrowdStrike Holdings Inc Class A",
+       "pct": 5.37
       },
       {
        "symbol": "SAIL",
        "name": "SailPoint Inc",
-       "pct": 4.33
+       "pct": 4.86
       },
       {
-       "symbol": "RPD",
-       "name": "Rapid7 Inc",
-       "pct": 4.27
+       "symbol": "RBRK",
+       "name": "Rubrik Inc Class A Shares",
+       "pct": 4.7
+      },
+      {
+       "symbol": "CHKP",
+       "name": "Check Point Software Technologies Ltd",
+       "pct": 4.63
+      },
+      {
+       "symbol": "4704.T",
+       "name": "Trend Micro Inc",
+       "pct": 4.56
+      },
+      {
+       "symbol": "OKTA",
+       "name": "Okta Inc Class A",
+       "pct": 4.53
       }
      ],
      "shares": [
@@ -8666,7 +8666,7 @@
       ],
       [
        "2026-12-03",
-       4683000
+       5063000
       ]
      ]
     },
@@ -8680,54 +8680,54 @@
      "name": "AI 신약·유전체",
      "holdings": [
       {
-       "symbol": "TEM",
-       "name": "Tempus AI Inc Class A common stock",
-       "pct": 8.5
-      },
-      {
        "symbol": "TWST",
        "name": "Twist Bioscience Corp",
-       "pct": 8.25
+       "pct": 8.47
+      },
+      {
+       "symbol": "TEM",
+       "name": "Tempus AI Inc Class A common stock",
+       "pct": 8.33
       },
       {
        "symbol": "TXG",
        "name": "10x Genomics Inc Ordinary Shares - Class A",
-       "pct": 8.03
-      },
-      {
-       "symbol": "ABSI",
-       "name": "Absci Corp",
-       "pct": 5.47
+       "pct": 7.38
       },
       {
        "symbol": "CRSP",
        "name": "CRISPR Therapeutics AG",
-       "pct": 5.29
+       "pct": 5.48
+      },
+      {
+       "symbol": "ABSI",
+       "name": "Absci Corp",
+       "pct": 5.15
       },
       {
        "symbol": "GH",
        "name": "Guardant Health Inc",
-       "pct": 5.04
+       "pct": 5.12
       },
       {
        "symbol": "NTRA",
        "name": "Natera Inc",
-       "pct": 4.79
-      },
-      {
-       "symbol": "CDNA",
-       "name": "CareDx Inc",
-       "pct": 4.38
-      },
-      {
-       "symbol": "LLY",
-       "name": "Eli Lilly and Co",
-       "pct": 4.33
+       "pct": 4.64
       },
       {
        "symbol": "ILMN",
        "name": "Illumina Inc",
-       "pct": 4.09
+       "pct": 4.57
+      },
+      {
+       "symbol": "LLY",
+       "name": "Eli Lilly and Co",
+       "pct": 4.46
+      },
+      {
+       "symbol": "BEAM",
+       "name": "Beam Therapeutics Inc",
+       "pct": 3.92
       }
      ],
      "shares": [
@@ -8785,7 +8785,7 @@
       ],
       [
        "2026-12-03",
-       47832000
+       36698000
       ]
      ]
     },
@@ -8801,52 +8801,52 @@
       {
        "symbol": "LLY",
        "name": "Eli Lilly and Co",
-       "pct": 23.26
+       "pct": 22.74
       },
       {
        "symbol": "MRK",
        "name": "Merck & Co Inc",
-       "pct": 12.58
+       "pct": 11.83
       },
       {
        "symbol": "NVO",
        "name": "Novo Nordisk AS ADR",
-       "pct": 5.42
-      },
-      {
-       "symbol": "PFE",
-       "name": "Pfizer Inc",
-       "pct": 5.07
-      },
-      {
-       "symbol": "TEVA.TA",
-       "name": "Teva Pharmaceutical Industries Ltd",
-       "pct": 4.64
+       "pct": 5.54
       },
       {
        "symbol": "MCK",
        "name": "McKesson Corp",
-       "pct": 4.63
+       "pct": 4.98
       },
       {
-       "symbol": "BMY",
-       "name": "Bristol-Myers Squibb Co",
-       "pct": 4.47
+       "symbol": "PFE",
+       "name": "Pfizer Inc",
+       "pct": 4.71
       },
       {
        "symbol": "COR",
        "name": "Cencora Inc",
-       "pct": 4.25
+       "pct": 4.53
+      },
+      {
+       "symbol": "TEVA.TA",
+       "name": "Teva Pharmaceutical Industries Ltd",
+       "pct": 4.38
+      },
+      {
+       "symbol": "BMY",
+       "name": "Bristol-Myers Squibb Co",
+       "pct": 4.35
       },
       {
        "symbol": "GSK",
        "name": "GSK PLC ADR",
-       "pct": 4.23
+       "pct": 4.33
       },
       {
-       "symbol": "AZN.L",
-       "name": "AstraZeneca PLC",
-       "pct": 3.8
+       "symbol": "SNY",
+       "name": "Sanofi SA ADR",
+       "pct": 3.95
       }
      ],
      "shares": [
@@ -8918,54 +8918,54 @@
      "name": "LNG·천연가스",
      "holdings": [
       {
-       "symbol": "OVV",
-       "name": "Ovintiv Inc",
-       "pct": 7.57
-      },
-      {
        "symbol": "EQT",
        "name": "EQT Corp",
-       "pct": 7.04
+       "pct": 7.41
       },
       {
        "symbol": "EXE",
        "name": "Expand Energy Corp Ordinary Shares - New",
-       "pct": 6.81
+       "pct": 7.31
+      },
+      {
+       "symbol": "OVV",
+       "name": "Ovintiv Inc",
+       "pct": 7.3
       },
       {
        "symbol": "LNG",
        "name": "Cheniere Energy Inc",
-       "pct": 5.05
+       "pct": 5.33
       },
       {
        "symbol": "APA",
        "name": "APA Corp",
-       "pct": 5.01
+       "pct": 4.97
       },
       {
        "symbol": "RRC",
        "name": "Range Resources Corp",
-       "pct": 4.72
-      },
-      {
-       "symbol": "PR",
-       "name": "Permian Resources Corp Class A",
-       "pct": 4.69
+       "pct": 4.95
       },
       {
        "symbol": "AR",
        "name": "Antero Resources Corp",
-       "pct": 4.64
+       "pct": 4.62
       },
       {
        "symbol": "EOG",
        "name": "EOG Resources Inc",
-       "pct": 4.32
+       "pct": 4.43
       },
       {
-       "symbol": "DVN",
-       "name": "Devon Energy Corp",
-       "pct": 4.07
+       "symbol": "PR",
+       "name": "Permian Resources Corp Class A",
+       "pct": 4.4
+      },
+      {
+       "symbol": "KMI",
+       "name": "Kinder Morgan Inc Class P",
+       "pct": 3.9
       }
      ],
      "shares": [
@@ -9023,7 +9023,7 @@
       ],
       [
        "2026-12-03",
-       1296000
+       1255000
       ]
      ]
     },
@@ -9039,52 +9039,52 @@
       {
        "symbol": "LUV",
        "name": "Southwest Airlines Co",
-       "pct": 12.16
+       "pct": 12.49
       },
       {
        "symbol": "DAL",
        "name": "Delta Air Lines Inc",
-       "pct": 11.22
-      },
-      {
-       "symbol": "AAL",
-       "name": "American Airlines Group Inc",
-       "pct": 10.8
+       "pct": 11.11
       },
       {
        "symbol": "UAL",
        "name": "United Airlines Holdings Inc",
-       "pct": 10.68
+       "pct": 10.41
+      },
+      {
+       "symbol": "AAL",
+       "name": "American Airlines Group Inc",
+       "pct": 10.36
       },
       {
        "symbol": "ULCC",
        "name": "Frontier Group Holdings Inc",
-       "pct": 4.27
+       "pct": 4.86
       },
       {
        "symbol": "ALGT",
        "name": "Allegiant Travel Co",
-       "pct": 3.53
+       "pct": 4.36
       },
       {
        "symbol": "ALK",
        "name": "Alaska Air Group Inc",
-       "pct": 3.3
-      },
-      {
-       "symbol": "SKYW",
-       "name": "SkyWest Inc",
-       "pct": 3.18
-      },
-      {
-       "symbol": "AC.TO",
-       "name": "Air Canada Ordinary Shares (Voting and Variable Voting)",
-       "pct": 2.6
+       "pct": 3.22
       },
       {
        "symbol": "JBLU",
        "name": "JetBlue Airways Corp",
-       "pct": 2.35
+       "pct": 2.98
+      },
+      {
+       "symbol": "SKYW",
+       "name": "SkyWest Inc",
+       "pct": 2.97
+      },
+      {
+       "symbol": "AC.TO",
+       "name": "Air Canada Ordinary Shares (Voting and Variable Voting)",
+       "pct": 2.59
       }
      ],
      "shares": [
@@ -9142,7 +9142,7 @@
       ],
       [
        "2026-12-03",
-       29512000
+       27995000
       ]
      ]
     },
@@ -9158,51 +9158,51 @@
       {
        "symbol": "GE",
        "name": "GE Aerospace",
-       "pct": 20.02
+       "pct": 21.61
       },
       {
        "symbol": "RTX",
        "name": "RTX Corp",
-       "pct": 17.22
+       "pct": 16.84
       },
       {
        "symbol": "BA",
        "name": "Boeing Co",
-       "pct": 6.83
+       "pct": 6.68
       },
       {
        "symbol": "LMT",
        "name": "Lockheed Martin Corp",
-       "pct": 5.69
+       "pct": 5.32
       },
       {
        "symbol": "NOC",
        "name": "Northrop Grumman Corp",
-       "pct": 5.06
-      },
-      {
-       "symbol": "GD",
-       "name": "General Dynamics Corp",
-       "pct": 4.95
+       "pct": 4.98
       },
       {
        "symbol": "TDG",
        "name": "TransDigm Group Inc",
-       "pct": 4.77
+       "pct": 4.84
+      },
+      {
+       "symbol": "GD",
+       "name": "General Dynamics Corp",
+       "pct": 4.73
       },
       {
        "symbol": "HWM",
        "name": "Howmet Aerospace Inc",
-       "pct": 4.01
-      },
-      {
-       "symbol": "LHX",
-       "name": "L3Harris Technologies Inc",
-       "pct": 3.97
+       "pct": 4.37
       },
       {
        "symbol": "HONA",
        "name": "Honeywell Aerospace Inc",
+       "pct": 3.94
+      },
+      {
+       "symbol": "LHX",
+       "name": "L3Harris Technologies Inc",
        "pct": 3.75
       }
      ],
@@ -9261,7 +9261,7 @@
       ],
       [
        "2026-12-03",
-       168139000
+       158514000
       ]
      ]
     },
@@ -9277,52 +9277,52 @@
       {
        "symbol": "SPCX",
        "name": "Space Exploration Technologies Corp Class A",
-       "pct": 14.4
-      },
-      {
-       "symbol": "TRMB",
-       "name": "Trimble Inc",
-       "pct": 5.79
-      },
-      {
-       "symbol": "ECHO",
-       "name": "EchoStar Corp Class A",
-       "pct": 5.35
-      },
-      {
-       "symbol": "VSAT",
-       "name": "Viasat Inc",
-       "pct": 5.26
+       "pct": 15.05
       },
       {
        "symbol": "SIRI",
        "name": "Sirius XM Holdings Inc",
-       "pct": 5.09
+       "pct": 5.82
       },
       {
        "symbol": "GRMN",
        "name": "Garmin Ltd",
-       "pct": 5.08
+       "pct": 5.46
+      },
+      {
+       "symbol": "ECHO",
+       "name": "EchoStar Corp Class A",
+       "pct": 5.18
+      },
+      {
+       "symbol": "VSAT",
+       "name": "Viasat Inc",
+       "pct": 5.15
+      },
+      {
+       "symbol": "TRMB",
+       "name": "Trimble Inc",
+       "pct": 4.99
       },
       {
        "symbol": "RKLB",
        "name": "Rocket Lab Corp",
-       "pct": 4.48
-      },
-      {
-       "symbol": "ASTS",
-       "name": "AST SpaceMobile Inc Ordinary Shares - Class A",
-       "pct": 3.47
+       "pct": 4.53
       },
       {
        "symbol": "GSAT",
        "name": "Globalstar Inc",
-       "pct": 3.32
+       "pct": 3.57
+      },
+      {
+       "symbol": "MDA.TO",
+       "name": "MDA Space Ltd",
+       "pct": 3.46
       },
       {
        "symbol": "IRDM",
        "name": "Iridium Communications Inc",
-       "pct": 3.17
+       "pct": 3.24
       }
      ],
      "shares": [
@@ -9380,7 +9380,7 @@
       ],
       [
        "2026-12-03",
-       11239000
+       10160000
       ]
      ]
     }
@@ -9393,9 +9393,9 @@
     {
      "ticker": "1617.T",
      "label": "식품",
-     "close": 47940.0,
-     "d1": 0.29,
-     "w1": 2.99,
+     "close": 48050.0,
+     "d1": 0.23,
+     "w1": 3.22,
      "w1_prev": 3.54,
      "name": "식품",
      "holdings": [
@@ -9505,16 +9505,16 @@
       ],
       [
        "2026-12-03",
-       147000
+       146000
       ]
      ]
     },
     {
      "ticker": "1618.T",
      "label": "에너지자원",
-     "close": 32390.0,
-     "d1": 0.78,
-     "w1": 4.25,
+     "close": 31610.0,
+     "d1": -2.41,
+     "w1": 1.74,
      "w1_prev": 3.7,
      "name": "에너지자원",
      "holdings": [
@@ -9624,16 +9624,16 @@
       ],
       [
        "2026-12-03",
-       120000
+       119000
       ]
      ]
     },
     {
      "ticker": "1619.T",
      "label": "건설·자재",
-     "close": 44240.0,
-     "d1": 2.41,
-     "w1": 5.23,
+     "close": 42780.0,
+     "d1": -3.3,
+     "w1": 1.76,
      "w1_prev": 4.79,
      "name": "건설·자재",
      "holdings": [
@@ -9743,16 +9743,16 @@
       ],
       [
        "2026-12-03",
-       235000
+       230000
       ]
      ]
     },
     {
      "ticker": "1620.T",
      "label": "소재·화학",
-     "close": 38890.0,
-     "d1": 1.97,
-     "w1": 5.97,
+     "close": 38350.0,
+     "d1": -1.39,
+     "w1": 4.5,
      "w1_prev": 4.56,
      "name": "소재·화학",
      "holdings": [
@@ -9862,16 +9862,16 @@
       ],
       [
        "2026-12-03",
-       39000
+       38000
       ]
      ]
     },
     {
      "ticker": "1621.T",
      "label": "의약품",
-     "close": 35800.0,
-     "d1": 2.05,
-     "w1": 1.24,
+     "close": 35460.0,
+     "d1": -0.95,
+     "w1": 0.28,
      "w1_prev": 4.21,
      "name": "의약품",
      "holdings": [
@@ -9981,16 +9981,16 @@
       ],
       [
        "2026-12-03",
-       160000
+       157000
       ]
      ]
     },
     {
      "ticker": "1622.T",
      "label": "자동차·수송기",
-     "close": 37500.0,
-     "d1": 1.35,
-     "w1": 1.76,
+     "close": 37290.0,
+     "d1": -0.56,
+     "w1": 1.19,
      "w1_prev": 2.02,
      "name": "자동차·수송기",
      "holdings": [
@@ -10100,16 +10100,16 @@
       ],
       [
        "2026-12-03",
-       151000
+       150000
       ]
      ]
     },
     {
      "ticker": "1623.T",
      "label": "철강·비철",
-     "close": 46580.0,
-     "d1": 5.12,
-     "w1": 10.85,
+     "close": 44670.0,
+     "d1": -4.1,
+     "w1": 6.31,
      "w1_prev": 6.0,
      "name": "철강·비철",
      "holdings": [
@@ -10219,16 +10219,16 @@
       ],
       [
        "2026-12-03",
-       136000
+       130000
       ]
      ]
     },
     {
      "ticker": "1624.T",
      "label": "기계",
-     "close": 75470.0,
-     "d1": 3.4,
-     "w1": 8.0,
+     "close": 72440.0,
+     "d1": -4.01,
+     "w1": 3.66,
      "w1_prev": 4.3,
      "name": "기계",
      "holdings": [
@@ -10338,16 +10338,16 @@
       ],
       [
        "2026-12-03",
-       41000
+       40000
       ]
      ]
     },
     {
      "ticker": "1625.T",
      "label": "전기·정밀",
-     "close": 60100.0,
-     "d1": 4.54,
-     "w1": 9.27,
+     "close": 58000.0,
+     "d1": -3.49,
+     "w1": 5.45,
      "w1_prev": 5.65,
      "name": "전기·정밀",
      "holdings": [
@@ -10457,16 +10457,16 @@
       ],
       [
        "2026-12-03",
-       228000
+       220000
       ]
      ]
     },
     {
      "ticker": "1626.T",
      "label": "정보통신·서비스",
-     "close": 47560.0,
-     "d1": -0.44,
-     "w1": 1.67,
+     "close": 47400.0,
+     "d1": -0.34,
+     "w1": 1.33,
      "w1_prev": 0.17,
      "name": "정보통신·서비스",
      "holdings": [
@@ -10583,9 +10583,9 @@
     {
      "ticker": "1627.T",
      "label": "전력·가스",
-     "close": 12535.0,
-     "d1": 0.93,
-     "w1": 4.59,
+     "close": 12475.0,
+     "d1": -0.48,
+     "w1": 4.09,
      "w1_prev": 3.32,
      "name": "전력·가스",
      "holdings": [
@@ -10695,16 +10695,16 @@
       ],
       [
        "2026-12-03",
-       230000
+       226000
       ]
      ]
     },
     {
      "ticker": "1628.T",
      "label": "운수·물류",
-     "close": 23125.0,
-     "d1": 0.54,
-     "w1": 0.94,
+     "close": 23135.0,
+     "d1": 0.04,
+     "w1": 0.98,
      "w1_prev": -1.06,
      "name": "운수·물류",
      "holdings": [
@@ -10814,16 +10814,16 @@
       ],
       [
        "2026-12-03",
-       71000
+       70000
       ]
      ]
     },
     {
      "ticker": "1629.T",
      "label": "상사·도매",
-     "close": 278.7,
-     "d1": 1.12,
-     "w1": 3.22,
+     "close": 275.6,
+     "d1": -1.11,
+     "w1": 2.07,
      "w1_prev": 4.25,
      "name": "상사·도매",
      "holdings": [
@@ -10933,16 +10933,16 @@
       ],
       [
        "2026-12-03",
-       107605000
+       105917000
       ]
      ]
     },
     {
      "ticker": "1630.T",
      "label": "소매",
-     "close": 39990.0,
-     "d1": -3.66,
-     "w1": -3.17,
+     "close": 40150.0,
+     "d1": 0.4,
+     "w1": -2.78,
      "w1_prev": 1.45,
      "name": "소매",
      "holdings": [
@@ -11052,16 +11052,16 @@
       ],
       [
        "2026-12-03",
-       73000
+       75000
       ]
      ]
     },
     {
      "ticker": "1631.T",
      "label": "은행",
-     "close": 38190.0,
-     "d1": 1.11,
-     "w1": 4.15,
+     "close": 37280.0,
+     "d1": -2.38,
+     "w1": 1.66,
      "w1_prev": 4.21,
      "name": "은행",
      "holdings": [
@@ -11171,16 +11171,16 @@
       ],
       [
        "2026-12-03",
-       647000
+       637000
       ]
      ]
     },
     {
      "ticker": "1632.T",
      "label": "금융(은행 제외)",
-     "close": 44580.0,
-     "d1": 0.16,
-     "w1": 1.62,
+     "close": 44220.0,
+     "d1": -0.81,
+     "w1": 0.8,
      "w1_prev": 3.35,
      "name": "금융(은행 제외)",
      "holdings": [
@@ -11290,16 +11290,16 @@
       ],
       [
        "2026-12-03",
-       373000
+       370000
       ]
      ]
     },
     {
      "ticker": "1633.T",
      "label": "부동산",
-     "close": 50810.0,
-     "d1": 1.01,
-     "w1": -0.61,
+     "close": 50240.0,
+     "d1": -1.12,
+     "w1": -1.72,
      "w1_prev": 2.1,
      "name": "부동산",
      "holdings": [
@@ -11409,7 +11409,7 @@
       ],
       [
        "2026-12-03",
-       89000
+       88000
       ]
      ]
     }
