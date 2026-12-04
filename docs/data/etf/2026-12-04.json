@@ -728,42 +728,42 @@
     {
      "symbol": "ABT",
      "name": "Abbott Laboratories",
-     "pct": 17.99
+     "pct": 17.29
     },
     {
      "symbol": "ISRG",
      "name": "Intuitive Surgical Inc",
-     "pct": 14.94
+     "pct": 14.25
     },
     {
      "symbol": "MDT",
      "name": "Medtronic PLC",
-     "pct": 11.57
-    },
-    {
-     "symbol": "BDX",
-     "name": "Becton Dickinson & Co",
-     "pct": 4.68
-    },
-    {
-     "symbol": "GEHC",
-     "name": "GE HealthCare Technologies Inc Common Stock",
-     "pct": 4.56
+     "pct": 10.91
     },
     {
      "symbol": "IDXX",
      "name": "IDEXX Laboratories Inc",
-     "pct": 4.55
+     "pct": 5.63
     },
     {
      "symbol": "EW",
      "name": "Edwards Lifesciences Corp",
-     "pct": 4.54
+     "pct": 4.98
+    },
+    {
+     "symbol": "BDX",
+     "name": "Becton Dickinson & Co",
+     "pct": 4.93
     },
     {
      "symbol": "SYK",
      "name": "Stryker Corp",
-     "pct": 4.51
+     "pct": 4.85
+    },
+    {
+     "symbol": "GEHC",
+     "name": "GE HealthCare Technologies Inc Common Stock",
+     "pct": 4.76
     },
     {
      "symbol": "RMD",
@@ -771,9 +771,9 @@
      "pct": 4.37
     },
     {
-     "symbol": "DXCM",
-     "name": "DexCom Inc",
-     "pct": 4.09
+     "symbol": "BSX",
+     "name": "Boston Scientific Corp",
+     "pct": 4.07
     }
    ]
   },
@@ -2190,54 +2190,54 @@
    "w1_prev": 4.86,
    "holdings": [
     {
-     "symbol": "ALL",
-     "name": "Allstate Corp",
-     "pct": 1.18
-    },
-    {
-     "symbol": "EXPE",
-     "name": "Expedia Group Inc",
-     "pct": 1.18
-    },
-    {
-     "symbol": "ULTA",
-     "name": "Ulta Beauty Inc",
-     "pct": 1.17
-    },
-    {
-     "symbol": "WSM",
-     "name": "Williams-Sonoma Inc",
-     "pct": 1.16
+     "symbol": "KMB",
+     "name": "Kimberly-Clark Corp",
+     "pct": 1.52
     },
     {
      "symbol": "COR",
      "name": "Cencora Inc",
-     "pct": 1.15
+     "pct": 1.21
+    },
+    {
+     "symbol": "ALL",
+     "name": "Allstate Corp",
+     "pct": 1.2
+    },
+    {
+     "symbol": "ULTA",
+     "name": "Ulta Beauty Inc",
+     "pct": 1.19
+    },
+    {
+     "symbol": "IDXX",
+     "name": "IDEXX Laboratories Inc",
+     "pct": 1.18
     },
     {
      "symbol": "MTD",
      "name": "Mettler-Toledo International Inc",
-     "pct": 1.15
+     "pct": 1.17
     },
     {
      "symbol": "WAT",
      "name": "Waters Corp",
-     "pct": 1.13
+     "pct": 1.15
+    },
+    {
+     "symbol": "GRMN",
+     "name": "Garmin Ltd",
+     "pct": 1.15
     },
     {
      "symbol": "ACGL",
      "name": "Arch Capital Group Ltd",
-     "pct": 1.11
+     "pct": 1.14
     },
     {
-     "symbol": "FAST",
-     "name": "Fastenal Co",
-     "pct": 1.1
-    },
-    {
-     "symbol": "DVN",
-     "name": "Devon Energy Corp",
-     "pct": 1.09
+     "symbol": "CINF",
+     "name": "Cincinnati Financial Corp",
+     "pct": 1.13
     }
    ]
   },
@@ -2802,12 +2802,12 @@
     {
      "symbol": "TEN",
      "name": "Tsakos Energy Navigation Ltd",
-     "pct": 3.76
+     "pct": 3.51
     },
     {
      "symbol": "CBL",
      "name": "CBL & Associates Properties Inc New",
-     "pct": 2.73
+     "pct": 2.96
     },
     {
      "symbol": "SXC",
@@ -2815,39 +2815,39 @@
      "pct": 2.68
     },
     {
-     "symbol": "PAA",
-     "name": "Plains All American Pipeline LP",
-     "pct": 2.59
-    },
-    {
-     "symbol": "SFL",
-     "name": "SFL Corp Ltd",
-     "pct": 2.48
-    },
-    {
      "symbol": "TIGO",
      "name": "Millicom International Cellular SA",
-     "pct": 2.4
+     "pct": 2.62
     },
     {
-     "symbol": "UAN",
-     "name": "CVR Partners LP",
-     "pct": 2.36
+     "symbol": "ENR",
+     "name": "Energizer Holdings Inc",
+     "pct": 2.62
+    },
+    {
+     "symbol": "PAA",
+     "name": "Plains All American Pipeline LP",
+     "pct": 2.49
     },
     {
      "symbol": "MO",
      "name": "Altria Group Inc",
-     "pct": 2.34
+     "pct": 2.45
     },
     {
-     "symbol": "NWE",
-     "name": "NorthWestern Energy Group Inc",
-     "pct": 2.31
+     "symbol": "PRGO",
+     "name": "Perrigo Co PLC",
+     "pct": 2.38
+    },
+    {
+     "symbol": "KHC",
+     "name": "The Kraft Heinz Co",
+     "pct": 2.28
     },
     {
      "symbol": "LTC",
      "name": "LTC Properties Inc",
-     "pct": 2.25
+     "pct": 2.28
     }
    ]
   },
@@ -3229,52 +3229,52 @@
     {
      "symbol": "PRGO",
      "name": "Perrigo Co PLC",
-     "pct": 3.83
-    },
-    {
-     "symbol": "FLO",
-     "name": "Flowers Foods Inc",
-     "pct": 3.67
-    },
-    {
-     "symbol": "MO",
-     "name": "Altria Group Inc",
-     "pct": 3.16
+     "pct": 3.92
     },
     {
      "symbol": "EIX",
      "name": "Edison International",
-     "pct": 3.13
+     "pct": 3.36
     },
     {
-     "symbol": "UVV",
-     "name": "Universal Corp",
-     "pct": 2.95
+     "symbol": "MO",
+     "name": "Altria Group Inc",
+     "pct": 3.11
     },
     {
      "symbol": "UPS",
      "name": "United Parcel Service Inc Class B",
-     "pct": 2.93
+     "pct": 3.09
     },
     {
-     "symbol": "PFE",
-     "name": "Pfizer Inc",
-     "pct": 2.91
+     "symbol": "FLO",
+     "name": "Flowers Foods Inc",
+     "pct": 2.89
     },
     {
      "symbol": "BBY",
      "name": "Best Buy Co Inc",
-     "pct": 2.55
+     "pct": 2.75
     },
     {
-     "symbol": "LYB",
-     "name": "LyondellBasell Industries NV Class A",
-     "pct": 2.5
+     "symbol": "PFE",
+     "name": "Pfizer Inc",
+     "pct": 2.73
+    },
+    {
+     "symbol": "CLX",
+     "name": "Clorox Co",
+     "pct": 2.62
     },
     {
      "symbol": "AVA",
      "name": "Avista Corp",
-     "pct": 2.4
+     "pct": 2.56
+    },
+    {
+     "symbol": "HRL",
+     "name": "Hormel Foods Corp",
+     "pct": 2.45
     }
    ]
   },
@@ -5183,52 +5183,52 @@
     {
      "symbol": "SN",
      "name": "SharkNinja Inc",
-     "pct": 1.06
+     "pct": 1.27
     },
     {
-     "symbol": "MEDP",
-     "name": "Medpace Holdings Inc",
-     "pct": 0.99
+     "symbol": "CPAY",
+     "name": "Corpay Inc",
+     "pct": 1.13
     },
     {
      "symbol": "EXPD",
      "name": "Expeditors International of Washington Inc",
-     "pct": 0.98
-    },
-    {
-     "symbol": "EXPE",
-     "name": "Expedia Group Inc",
-     "pct": 0.98
-    },
-    {
-     "symbol": "OKTA",
-     "name": "Okta Inc Class A",
-     "pct": 0.97
-    },
-    {
-     "symbol": "ILMN",
-     "name": "Illumina Inc",
-     "pct": 0.96
-    },
-    {
-     "symbol": "NTRA",
-     "name": "Natera Inc",
-     "pct": 0.96
+     "pct": 1.05
     },
     {
      "symbol": "A",
      "name": "Agilent Technologies Inc",
-     "pct": 0.96
+     "pct": 1.02
     },
     {
-     "symbol": "P",
-     "name": "Everpure Inc Class A",
-     "pct": 0.95
+     "symbol": "OKTA",
+     "name": "Okta Inc Class A",
+     "pct": 1.01
     },
     {
-     "symbol": "NTAP",
-     "name": "NetApp Inc",
-     "pct": 0.95
+     "symbol": "WAB",
+     "name": "Westinghouse Air Brake Technologies Corp",
+     "pct": 0.99
+    },
+    {
+     "symbol": "MRNA",
+     "name": "Moderna Inc",
+     "pct": 0.98
+    },
+    {
+     "symbol": "INCY",
+     "name": "Incyte Corp",
+     "pct": 0.97
+    },
+    {
+     "symbol": "LLY",
+     "name": "Eli Lilly and Co",
+     "pct": 0.94
+    },
+    {
+     "symbol": "MEDP",
+     "name": "Medpace Holdings Inc",
+     "pct": 0.94
     }
    ]
   },
@@ -5303,54 +5303,54 @@
    "w1_prev": 7.58,
    "holdings": [
     {
-     "symbol": "SNOW",
-     "name": "Snowflake Inc Ordinary Shares",
-     "pct": 3.12
-    },
-    {
      "symbol": "NET",
      "name": "Cloudflare Inc",
-     "pct": 2.73
+     "pct": 3.34
     },
     {
-     "symbol": "DDOG",
-     "name": "Datadog Inc Class A",
-     "pct": 2.35
+     "symbol": "SNOW",
+     "name": "Snowflake Inc Ordinary Shares",
+     "pct": 3.07
     },
     {
      "symbol": "SPG",
      "name": "Simon Property Group Inc",
-     "pct": 2.12
-    },
-    {
-     "symbol": "TRGP",
-     "name": "Targa Resources Corp",
-     "pct": 2.04
-    },
-    {
-     "symbol": "MPC",
-     "name": "Marathon Petroleum Corp",
-     "pct": 2.03
-    },
-    {
-     "symbol": "LITE",
-     "name": "Lumentum Holdings Inc",
-     "pct": 1.98
+     "pct": 2.35
     },
     {
      "symbol": "COR",
      "name": "Cencora Inc",
-     "pct": 1.88
+     "pct": 2.05
     },
     {
-     "symbol": "NTRA",
-     "name": "Natera Inc",
-     "pct": 1.72
+     "symbol": "TRGP",
+     "name": "Targa Resources Corp",
+     "pct": 1.94
     },
     {
-     "symbol": "HOOD",
-     "name": "Robinhood Markets Inc Class A",
-     "pct": 1.65
+     "symbol": "DDOG",
+     "name": "Datadog Inc Class A",
+     "pct": 1.77
+    },
+    {
+     "symbol": "MPC",
+     "name": "Marathon Petroleum Corp",
+     "pct": 1.76
+    },
+    {
+     "symbol": "GWW",
+     "name": "W.W. Grainger Inc",
+     "pct": 1.68
+    },
+    {
+     "symbol": "ADSK",
+     "name": "Autodesk Inc",
+     "pct": 1.61
+    },
+    {
+     "symbol": "FAST",
+     "name": "Fastenal Co",
+     "pct": 1.56
     }
    ]
   },
@@ -5669,54 +5669,54 @@
    "w1_prev": 6.27,
    "holdings": [
     {
+     "symbol": "CON",
+     "name": "Concentra Group Holdings Parent Inc",
+     "pct": 2.13
+    },
+    {
      "symbol": "RHP",
      "name": "Ryman Hospitality Properties Inc",
-     "pct": 2.07
+     "pct": 2.13
     },
     {
      "symbol": "CVLT",
      "name": "CommVault Systems Inc",
-     "pct": 2.03
-    },
-    {
-     "symbol": "QLYS",
-     "name": "Qualys Inc",
-     "pct": 1.97
-    },
-    {
-     "symbol": "CON",
-     "name": "Concentra Group Holdings Parent Inc",
-     "pct": 1.97
-    },
-    {
-     "symbol": "HALO",
-     "name": "Halozyme Therapeutics Inc",
-     "pct": 1.95
-    },
-    {
-     "symbol": "CART",
-     "name": "Maplebear Inc",
-     "pct": 1.92
-    },
-    {
-     "symbol": "MEDP",
-     "name": "Medpace Holdings Inc",
-     "pct": 1.92
+     "pct": 2.06
     },
     {
      "symbol": "GEN",
      "name": "Gen Digital Inc",
-     "pct": 1.91
+     "pct": 2.0
     },
     {
-     "symbol": "EXEL",
-     "name": "Exelixis Inc",
-     "pct": 1.89
+     "symbol": "CART",
+     "name": "Maplebear Inc",
+     "pct": 1.98
     },
     {
      "symbol": "EQH",
      "name": "Equitable Holdings Inc",
+     "pct": 1.94
+    },
+    {
+     "symbol": "QLYS",
+     "name": "Qualys Inc",
+     "pct": 1.89
+    },
+    {
+     "symbol": "EXEL",
+     "name": "Exelixis Inc",
      "pct": 1.87
+    },
+    {
+     "symbol": "MEDP",
+     "name": "Medpace Holdings Inc",
+     "pct": 1.8
+    },
+    {
+     "symbol": "STEP",
+     "name": "StepStone Group Inc Ordinary Shares - Class A",
+     "pct": 1.75
     }
    ]
   },
