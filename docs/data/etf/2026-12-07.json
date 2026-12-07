@@ -299,54 +299,54 @@
    "w1_prev": -4.79,
    "holdings": [
     {
-     "symbol": "0700.HK",
-     "name": "Tencent Holdings Ltd",
-     "pct": 9.92
-    },
-    {
      "symbol": "PDD",
      "name": "PDD Holdings Inc ADR",
-     "pct": 8.68
+     "pct": 10.0
+    },
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 9.55
     },
     {
      "symbol": "9988.HK",
      "name": "Alibaba Group Holding Ltd Ordinary Shares",
-     "pct": 8.63
+     "pct": 8.13
     },
     {
      "symbol": "3690.HK",
      "name": "Meituan Class B",
-     "pct": 7.53
+     "pct": 7.44
     },
     {
      "symbol": "9999.HK",
      "name": "NetEase Inc Ordinary Shares",
-     "pct": 6.64
+     "pct": 6.41
     },
     {
      "symbol": "2423.HK",
      "name": "KE Holdings Inc Class A",
-     "pct": 5.01
+     "pct": 5.47
     },
     {
      "symbol": "9618.HK",
      "name": "JD.com Inc Ordinary Shares - Class A",
-     "pct": 4.22
-    },
-    {
-     "symbol": "0992.HK",
-     "name": "Lenovo Group Ltd",
-     "pct": 4.0
+     "pct": 4.57
     },
     {
      "symbol": "9961.HK",
      "name": "Trip.com Group Ltd",
-     "pct": 3.8
+     "pct": 4.16
+    },
+    {
+     "symbol": "0992.HK",
+     "name": "Lenovo Group Ltd",
+     "pct": 3.81
     },
     {
      "symbol": "YMM",
      "name": "Full Truck Alliance Co Ltd ADR",
-     "pct": 3.15
+     "pct": 3.56
     }
    ]
   },
@@ -423,52 +423,52 @@
     {
      "symbol": "META",
      "name": "Meta Platforms Inc Class A",
-     "pct": 24.52
+     "pct": 22.34
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet Inc Class A",
-     "pct": 13.12
+     "pct": 14.33
     },
     {
      "symbol": "GOOG",
      "name": "Alphabet Inc Class C",
-     "pct": 7.27
+     "pct": 8.39
     },
     {
      "symbol": "DIS",
      "name": "The Walt Disney Co",
-     "pct": 4.84
-    },
-    {
-     "symbol": "VZ",
-     "name": "Verizon Communications Inc",
-     "pct": 4.55
-    },
-    {
-     "symbol": "T",
-     "name": "AT&T Inc",
-     "pct": 4.18
+     "pct": 4.57
     },
     {
      "symbol": "NFLX",
      "name": "Netflix Inc",
-     "pct": 3.88
+     "pct": 4.48
+    },
+    {
+     "symbol": "VZ",
+     "name": "Verizon Communications Inc",
+     "pct": 4.45
+    },
+    {
+     "symbol": "T",
+     "name": "AT&T Inc",
+     "pct": 4.11
+    },
+    {
+     "symbol": "APP",
+     "name": "AppLovin Corp Ordinary Shares - Class A",
+     "pct": 3.03
     },
     {
      "symbol": "CMCSA",
      "name": "Comcast Corp Class A",
-     "pct": 3.06
+     "pct": 2.94
     },
     {
      "symbol": "SPCX",
      "name": "Space Exploration Technologies Corp Class A",
-     "pct": 3.05
-    },
-    {
-     "symbol": "TMUS",
-     "name": "T-Mobile US Inc",
-     "pct": 2.77
+     "pct": 2.93
     }
    ]
   },
@@ -604,54 +604,54 @@
    "w1_prev": -1.02,
    "holdings": [
     {
+     "symbol": "BME.L",
+     "name": "B&M European Value Retail PLC",
+     "pct": 7.16
+    },
+    {
      "symbol": "LGEN.L",
      "name": "Legal & General Group PLC",
-     "pct": 6.24
+     "pct": 6.22
     },
     {
      "symbol": "TEP.PA",
      "name": "Teleperformance SE",
-     "pct": 6.18
-    },
-    {
-     "symbol": "BME.L",
-     "name": "B&M European Value Retail PLC",
-     "pct": 5.6
-    },
-    {
-     "symbol": "AKRBP.OL",
-     "name": "Aker BP ASA",
-     "pct": 5.1
-    },
-    {
-     "symbol": "TW.L",
-     "name": "Taylor Wimpey PLC",
-     "pct": 4.38
-    },
-    {
-     "symbol": "ABN.AS",
-     "name": "ABN AMRO Bank NV",
-     "pct": 4.08
+     "pct": 5.05
     },
     {
      "symbol": "AGN.AS",
      "name": "Aegon Ltd",
-     "pct": 3.96
+     "pct": 4.27
     },
     {
-     "symbol": "INVP.L",
-     "name": "Investec PLC",
-     "pct": 3.87
+     "symbol": "AKRBP.OL",
+     "name": "Aker BP ASA",
+     "pct": 4.05
+    },
+    {
+     "symbol": "TW.L",
+     "name": "Taylor Wimpey PLC",
+     "pct": 4.05
+    },
+    {
+     "symbol": "ABN.AS",
+     "name": "ABN AMRO Bank NV",
+     "pct": 3.99
     },
     {
      "symbol": "ASRNL.AS",
      "name": "ASR Nederland NV",
-     "pct": 3.71
+     "pct": 3.92
     },
     {
-     "symbol": "NWG.L",
-     "name": "NatWest Group PLC",
-     "pct": 3.63
+     "symbol": "INVP.L",
+     "name": "Investec PLC",
+     "pct": 3.62
+    },
+    {
+     "symbol": "BMW.DE",
+     "name": "Bayerische Motoren Werke AG",
+     "pct": 3.59
     }
    ]
   },
@@ -667,52 +667,52 @@
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 16.37
+     "pct": 16.9
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 14.26
+     "pct": 15.51
     },
     {
      "symbol": "BBVA.MC",
      "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 12.56
-    },
-    {
-     "symbol": "REP.MC",
-     "name": "Repsol SA",
-     "pct": 5.32
-    },
-    {
-     "symbol": "ITX.MC",
-     "name": "Industria De Diseno Textil SA Share From Split",
-     "pct": 4.57
+     "pct": 12.78
     },
     {
      "symbol": "AMS.MC",
      "name": "Amadeus IT Group SA",
-     "pct": 4.32
+     "pct": 4.62
     },
     {
      "symbol": "FER",
      "name": "Ferrovial NV",
-     "pct": 4.26
+     "pct": 4.45
+    },
+    {
+     "symbol": "REP.MC",
+     "name": "Repsol SA",
+     "pct": 4.44
     },
     {
      "symbol": "CABK.MC",
      "name": "CaixaBank SA",
-     "pct": 4.18
+     "pct": 4.4
+    },
+    {
+     "symbol": "ITX.MC",
+     "name": "Industria De Diseno Textil SA Share From Split",
+     "pct": 4.36
     },
     {
      "symbol": "AENA.MC",
      "name": "Aena SME SA",
-     "pct": 3.86
+     "pct": 3.92
     },
     {
      "symbol": "SAB.MC",
      "name": "Banco de Sabadell SA",
-     "pct": 3.55
+     "pct": 3.46
     }
    ]
   },
@@ -728,52 +728,52 @@
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 8.91
+     "pct": 8.62
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 5.65
+     "pct": 5.92
     },
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 4.88
+     "pct": 5.0
     },
     {
      "symbol": "UBSG.SW",
      "name": "UBS Group AG Registered Shares",
-     "pct": 4.5
+     "pct": 4.23
     },
     {
      "symbol": "BBVA.MC",
      "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 3.98
-    },
-    {
-     "symbol": "ZURN.SW",
-     "name": "Zurich Insurance Group AG",
-     "pct": 3.4
+     "pct": 4.07
     },
     {
      "symbol": "UCG.MI",
      "name": "UniCredit SpA",
-     "pct": 3.35
+     "pct": 3.87
+    },
+    {
+     "symbol": "ZURN.SW",
+     "name": "Zurich Insurance Group AG",
+     "pct": 3.5
     },
     {
      "symbol": "BNP.PA",
      "name": "BNP Paribas Act. Cat.A",
-     "pct": 2.87
+     "pct": 3.02
     },
     {
      "symbol": "ISP.MI",
      "name": "Intesa Sanpaolo",
-     "pct": 2.82
+     "pct": 2.63
     },
     {
      "symbol": "INGA.AS",
      "name": "ING Groep NV",
-     "pct": 2.75
+     "pct": 2.63
     }
    ]
   },
@@ -789,52 +789,52 @@
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 5.18
+     "pct": 4.94
     },
     {
      "symbol": "BATS.L",
      "name": "British American Tobacco PLC",
-     "pct": 3.93
-    },
-    {
-     "symbol": "ENI.MI",
-     "name": "Eni SpA",
-     "pct": 3.23
+     "pct": 4.05
     },
     {
      "symbol": "ENEL.MI",
      "name": "Enel SpA",
-     "pct": 2.86
+     "pct": 3.06
+    },
+    {
+     "symbol": "ENI.MI",
+     "name": "Eni SpA",
+     "pct": 3.03
     },
     {
      "symbol": "REP.MC",
      "name": "Repsol SA",
-     "pct": 2.51
-    },
-    {
-     "symbol": "AKRBP.OL",
-     "name": "Aker BP ASA",
-     "pct": 2.42
+     "pct": 2.4
     },
     {
      "symbol": "RIO.L",
      "name": "Rio Tinto PLC Ordinary Shares",
-     "pct": 2.34
-    },
-    {
-     "symbol": "OMV.VI",
-     "name": "OMV AG",
-     "pct": 2.09
+     "pct": 2.33
     },
     {
      "symbol": "ZURN.SW",
      "name": "Zurich Insurance Group AG",
+     "pct": 2.24
+    },
+    {
+     "symbol": "IMB.L",
+     "name": "Imperial Brands PLC",
      "pct": 2.08
     },
     {
      "symbol": "TEF.MC",
      "name": "Telefonica SA",
-     "pct": 2.0
+     "pct": 2.06
+    },
+    {
+     "symbol": "OMV.VI",
+     "name": "OMV AG",
+     "pct": 1.95
     }
    ]
   },
@@ -850,52 +850,52 @@
     {
      "symbol": "UCG.MI",
      "name": "UniCredit SpA",
-     "pct": 16.42
+     "pct": 19.56
     },
     {
      "symbol": "ISP.MI",
      "name": "Intesa Sanpaolo",
-     "pct": 13.76
+     "pct": 13.35
     },
     {
      "symbol": "ENEL.MI",
      "name": "Enel SpA",
-     "pct": 11.66
-    },
-    {
-     "symbol": "ENI.MI",
-     "name": "Eni SpA",
-     "pct": 5.49
+     "pct": 12.22
     },
     {
      "symbol": "G.MI",
      "name": "Generali",
-     "pct": 4.79
+     "pct": 4.55
+    },
+    {
+     "symbol": "ENI.MI",
+     "name": "Eni SpA",
+     "pct": 4.42
     },
     {
      "symbol": "RACE.MI",
      "name": "Ferrari NV",
-     "pct": 4.74
+     "pct": 4.41
     },
     {
      "symbol": "PRY.MI",
      "name": "Prysmian SpA",
-     "pct": 4.32
+     "pct": 4.37
     },
     {
      "symbol": "LDO.MI",
      "name": "Leonardo SpA Az nom Post raggruppamento",
-     "pct": 3.9
+     "pct": 3.88
     },
     {
      "symbol": "BMPS.MI",
      "name": "Banca Monte dei Paschi di Siena",
-     "pct": 3.85
+     "pct": 3.77
     },
     {
      "symbol": "PST.MI",
      "name": "Poste Italiane SpA",
-     "pct": 3.71
+     "pct": 3.73
     }
    ]
   },
@@ -911,17 +911,17 @@
     {
      "symbol": "0700.HK",
      "name": "Tencent Holdings Ltd",
-     "pct": 13.21
+     "pct": 12.69
     },
     {
      "symbol": "9988.HK",
      "name": "Alibaba Group Holding Ltd Ordinary Shares",
-     "pct": 9.14
+     "pct": 8.92
     },
     {
      "symbol": "00939",
      "name": "China Construction Bank Corp Class H",
-     "pct": 4.84
+     "pct": 4.92
     },
     {
      "symbol": "01398",
@@ -931,32 +931,32 @@
     {
      "symbol": "1810.HK",
      "name": "Xiaomi Corp Class B",
-     "pct": 2.54
+     "pct": 2.63
     },
     {
      "symbol": "03988",
      "name": "Bank Of China Ltd Class H",
-     "pct": 2.3
+     "pct": 2.35
     },
     {
      "symbol": "3690.HK",
      "name": "Meituan Class B",
-     "pct": 2.02
-    },
-    {
-     "symbol": "PDD",
-     "name": "PDD Holdings Inc ADR",
-     "pct": 1.78
-    },
-    {
-     "symbol": "9999.HK",
-     "name": "NetEase Inc Ordinary Shares",
-     "pct": 1.75
+     "pct": 2.0
     },
     {
      "symbol": "02318",
      "name": "Ping An Insurance (Group) Co. of China Ltd Class H",
-     "pct": 1.72
+     "pct": 1.91
+    },
+    {
+     "symbol": "PDD",
+     "name": "PDD Holdings Inc ADR",
+     "pct": 1.84
+    },
+    {
+     "symbol": "9999.HK",
+     "name": "NetEase Inc Ordinary Shares",
+     "pct": 1.69
     }
    ]
   },
@@ -972,52 +972,52 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 9.73
+     "pct": 8.47
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 4.82
+     "pct": 4.42
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 4.42
+     "pct": 4.24
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 4.42
+     "pct": 4.12
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 3.79
+     "pct": 4.05
     },
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 3.45
+     "pct": 3.72
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 3.12
+     "pct": 3.33
     },
     {
      "symbol": "SU.PA",
      "name": "Schneider Electric SE",
-     "pct": 3.12
+     "pct": 2.98
     },
     {
      "symbol": "BBVA.MC",
      "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 2.67
+     "pct": 2.82
     },
     {
      "symbol": "AI.PA",
      "name": "Air Liquide SA",
-     "pct": 2.62
+     "pct": 2.8
     }
    ]
   },
@@ -1033,52 +1033,52 @@
     {
      "symbol": "00939",
      "name": "China Construction Bank Corp Class H",
-     "pct": 9.95
-    },
-    {
-     "symbol": "9988.HK",
-     "name": "Alibaba Group Holding Ltd Ordinary Shares",
-     "pct": 8.54
+     "pct": 10.15
     },
     {
      "symbol": "0700.HK",
      "name": "Tencent Holdings Ltd",
-     "pct": 8.47
+     "pct": 8.03
+    },
+    {
+     "symbol": "9988.HK",
+     "name": "Alibaba Group Holding Ltd Ordinary Shares",
+     "pct": 8.02
     },
     {
      "symbol": "01398",
      "name": "Industrial And Commercial Bank Of China Ltd Class H",
-     "pct": 6.87
+     "pct": 6.85
     },
     {
      "symbol": "1810.HK",
      "name": "Xiaomi Corp Class B",
-     "pct": 4.96
+     "pct": 5.38
     },
     {
      "symbol": "03988",
      "name": "Bank Of China Ltd Class H",
-     "pct": 4.77
+     "pct": 4.93
     },
     {
      "symbol": "3690.HK",
      "name": "Meituan Class B",
-     "pct": 4.51
-    },
-    {
-     "symbol": "9999.HK",
-     "name": "NetEase Inc Ordinary Shares",
-     "pct": 3.76
+     "pct": 4.41
     },
     {
      "symbol": "02318",
      "name": "Ping An Insurance (Group) Co. of China Ltd Class H",
-     "pct": 3.52
+     "pct": 3.78
     },
     {
-     "symbol": "01211",
-     "name": "BYD Co Ltd Class H",
-     "pct": 2.97
+     "symbol": "9999.HK",
+     "name": "NetEase Inc Ordinary Shares",
+     "pct": 3.69
+    },
+    {
+     "symbol": "9618.HK",
+     "name": "JD.com Inc Ordinary Shares - Class A",
+     "pct": 3.18
     }
    ]
   },
@@ -1099,47 +1099,47 @@
     {
      "symbol": "BATS.L",
      "name": "British American Tobacco PLC",
-     "pct": 4.36
-    },
-    {
-     "symbol": "ENI.MI",
-     "name": "Eni SpA",
-     "pct": 4.33
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 4.15
-    },
-    {
-     "symbol": "DHL.DE",
-     "name": "DHL AG",
-     "pct": 4.07
+     "pct": 4.34
     },
     {
      "symbol": "ULVR.L",
      "name": "Unilever PLC",
-     "pct": 3.99
+     "pct": 4.1
     },
     {
      "symbol": "ENEL.MI",
      "name": "Enel SpA",
-     "pct": 3.94
+     "pct": 4.06
     },
     {
      "symbol": "GSK.L",
      "name": "GSK PLC",
-     "pct": 3.9
+     "pct": 4.06
     },
     {
-     "symbol": "WES.AX",
-     "name": "Wesfarmers Ltd",
-     "pct": 3.85
+     "symbol": "DHL.DE",
+     "name": "DHL AG",
+     "pct": 3.97
     },
     {
      "symbol": "DG.PA",
      "name": "Vinci SA",
-     "pct": 3.7
+     "pct": 3.91
+    },
+    {
+     "symbol": "ENI.MI",
+     "name": "Eni SpA",
+     "pct": 3.89
+    },
+    {
+     "symbol": "TTE.PA",
+     "name": "TotalEnergies SE",
+     "pct": 3.8
+    },
+    {
+     "symbol": "WES.AX",
+     "name": "Wesfarmers Ltd",
+     "pct": 3.76
     }
    ]
   },
@@ -1155,52 +1155,52 @@
     {
      "symbol": "HDFCBANK.NS",
      "name": "HDFC Bank Ltd",
-     "pct": 5.17
+     "pct": 5.84
     },
     {
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries Ltd",
-     "pct": 5.12
+     "pct": 5.44
     },
     {
      "symbol": "ICICIBANK.NS",
      "name": "ICICI Bank Ltd",
-     "pct": 4.86
+     "pct": 5.24
     },
     {
      "symbol": "BHARTIARTL.NS",
      "name": "Bharti Airtel Ltd",
-     "pct": 4.02
+     "pct": 3.91
     },
     {
      "symbol": "INFY.NS",
      "name": "Infosys Ltd",
-     "pct": 2.74
-    },
-    {
-     "symbol": "AXISBANK.BO",
-     "name": "Axis Bank Ltd",
-     "pct": 1.83
+     "pct": 2.45
     },
     {
      "symbol": "M&M.NS",
      "name": "Mahindra & Mahindra Ltd",
-     "pct": 1.72
+     "pct": 1.9
     },
     {
-     "symbol": "LT.NS",
-     "name": "Larsen & Toubro Ltd",
-     "pct": 1.71
+     "symbol": "AXISBANK.BO",
+     "name": "Axis Bank Ltd",
+     "pct": 1.87
     },
     {
      "symbol": "BAJFINANCE.BO",
      "name": "Bajaj Finance Ltd",
-     "pct": 1.67
+     "pct": 1.75
     },
     {
-     "symbol": "TCS.NS",
-     "name": "Tata Consultancy Services Ltd",
-     "pct": 1.67
+     "symbol": "LT.NS",
+     "name": "Larsen & Toubro Ltd",
+     "pct": 1.66
+    },
+    {
+     "symbol": "KOTAKBANK.NS",
+     "name": "Kotak Mahindra Bank Ltd",
+     "pct": 1.64
     }
    ]
   },
@@ -1216,52 +1216,52 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 8.48
+     "pct": 7.42
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 3.31
+     "pct": 2.87
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 2.97
+     "pct": 2.86
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 2.58
+     "pct": 2.78
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 2.56
+     "pct": 2.4
     },
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 2.23
+     "pct": 2.35
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 2.13
+     "pct": 2.27
     },
     {
      "symbol": "SU.PA",
      "name": "Schneider Electric SE",
-     "pct": 2.02
+     "pct": 1.94
     },
     {
      "symbol": "BBVA.MC",
      "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 1.82
+     "pct": 1.91
     },
     {
-     "symbol": "AIR.PA",
-     "name": "Airbus SE",
-     "pct": 1.77
+     "symbol": "AI.PA",
+     "name": "Air Liquide SA",
+     "pct": 1.87
     }
    ]
   },
@@ -1277,52 +1277,52 @@
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 12.69
+     "pct": 11.47
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 11.39
+     "pct": 11.03
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 9.9
+     "pct": 10.52
     },
     {
      "symbol": "ENR.DE",
      "name": "Siemens Energy AG Ordinary Shares",
-     "pct": 5.83
+     "pct": 5.57
     },
     {
      "symbol": "DTE.DE",
      "name": "Deutsche Telekom AG",
-     "pct": 5.25
+     "pct": 5.19
     },
     {
      "symbol": "MUV2.DE",
      "name": "Munchener Ruckversicherungs-Gesellschaft AG",
-     "pct": 4.27
+     "pct": 4.56
     },
     {
      "symbol": "IFX.DE",
      "name": "Infineon Technologies AG",
-     "pct": 3.91
+     "pct": 3.52
     },
     {
      "symbol": "DB1.DE",
      "name": "Deutsche Boerse AG",
-     "pct": 3.45
-    },
-    {
-     "symbol": "DHL.DE",
-     "name": "DHL AG",
-     "pct": 3.2
+     "pct": 3.51
     },
     {
      "symbol": "DBK.DE",
      "name": "Deutsche Bank AG",
-     "pct": 3.07
+     "pct": 3.31
+    },
+    {
+     "symbol": "DHL.DE",
+     "name": "DHL AG",
+     "pct": 3.25
     }
    ]
   },
@@ -1338,52 +1338,52 @@
     {
      "symbol": "HDFCBANK.NS",
      "name": "HDFC Bank Ltd",
-     "pct": 6.28
+     "pct": 6.98
     },
     {
      "symbol": "ICICIBANK.NS",
      "name": "ICICI Bank Ltd",
-     "pct": 5.91
+     "pct": 6.25
     },
     {
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries Ltd",
-     "pct": 5.32
+     "pct": 5.57
     },
     {
      "symbol": "BHARTIARTL.NS",
      "name": "Bharti Airtel Ltd",
-     "pct": 4.4
+     "pct": 4.22
     },
     {
      "symbol": "INFY.NS",
      "name": "Infosys Ltd",
-     "pct": 2.86
+     "pct": 2.52
     },
     {
-     "symbol": "AXISBANK.BO",
-     "name": "Axis Bank Ltd",
-     "pct": 2.24
-    },
-    {
-     "symbol": "LT.NS",
-     "name": "Larsen & Toubro Ltd",
-     "pct": 2.07
-    },
-    {
-     "symbol": "KOTAKBANK.NS",
-     "name": "Kotak Mahindra Bank Ltd",
-     "pct": 2.0
+     "symbol": "XTSLA",
+     "name": "BlackRock Cash Funds Treasury SL Agency",
+     "pct": 2.46
     },
     {
      "symbol": "M&M.NS",
      "name": "Mahindra & Mahindra Ltd",
-     "pct": 1.96
+     "pct": 2.13
     },
     {
-     "symbol": "BAJFINANCE.BO",
-     "name": "Bajaj Finance Ltd",
-     "pct": 1.86
+     "symbol": "AXISBANK.BO",
+     "name": "Axis Bank Ltd",
+     "pct": 2.05
+    },
+    {
+     "symbol": "LT.NS",
+     "name": "Larsen & Toubro Ltd",
+     "pct": 1.98
+    },
+    {
+     "symbol": "KOTAKBANK.NS",
+     "name": "Kotak Mahindra Bank Ltd",
+     "pct": 1.96
     }
    ]
   },
@@ -1460,17 +1460,12 @@
     {
      "symbol": "ACN",
      "name": "Accenture PLC Class A",
-     "pct": 2.72
+     "pct": 2.55
     },
     {
-     "symbol": "CVX",
-     "name": "Chevron Corp",
-     "pct": 2.36
-    },
-    {
-     "symbol": "CNQ.TO",
-     "name": "Canadian Natural Resources Ltd",
-     "pct": 2.3
+     "symbol": "SAN.PA",
+     "name": "Sanofi SA",
+     "pct": 2.26
     },
     {
      "symbol": "MDT",
@@ -1478,34 +1473,39 @@
      "pct": 2.22
     },
     {
-     "symbol": "PFE",
-     "name": "Pfizer Inc",
-     "pct": 2.2
-    },
-    {
-     "symbol": "PM",
-     "name": "Philip Morris International Inc",
-     "pct": 2.2
-    },
-    {
      "symbol": "ULVR.L",
      "name": "Unilever PLC",
-     "pct": 2.19
+     "pct": 2.21
     },
     {
-     "symbol": "BP.L",
-     "name": "BP PLC",
+     "symbol": "CVX",
+     "name": "Chevron Corp",
      "pct": 2.16
     },
     {
-     "symbol": "ENI.MI",
-     "name": "Eni SpA",
-     "pct": 2.09
+     "symbol": "PFE",
+     "name": "Pfizer Inc",
+     "pct": 2.1
     },
     {
      "symbol": "BMY",
      "name": "Bristol-Myers Squibb Co",
+     "pct": 2.07
+    },
+    {
+     "symbol": "CMCSA",
+     "name": "Comcast Corp Class A",
      "pct": 2.05
+    },
+    {
+     "symbol": "NESN.SW",
+     "name": "Nestle SA",
+     "pct": 2.04
+    },
+    {
+     "symbol": "MO",
+     "name": "Altria Group Inc",
+     "pct": 2.02
     }
    ]
   },
@@ -1521,52 +1521,52 @@
     {
      "symbol": "SHEL.L",
      "name": "Shell PLC",
-     "pct": 5.98
-    },
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 5.51
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 5.02
+     "pct": 5.01
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 4.68
+     "pct": 4.98
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 4.33
+     "pct": 4.78
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 4.71
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 4.25
+     "pct": 4.13
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 3.55
+     "pct": 3.91
     },
     {
      "symbol": "ULVR.L",
      "name": "Unilever PLC",
-     "pct": 3.19
+     "pct": 3.46
     },
     {
      "symbol": "NOVO-B.CO",
      "name": "Novo Nordisk AS Class B",
-     "pct": 2.91
+     "pct": 3.25
     },
     {
      "symbol": "BATS.L",
      "name": "British American Tobacco PLC",
-     "pct": 2.8
+     "pct": 2.96
+    },
+    {
+     "symbol": "SAN.PA",
+     "name": "Sanofi SA",
+     "pct": 2.87
     }
    ]
   },
@@ -1580,54 +1580,54 @@
    "w1_prev": 1.25,
    "holdings": [
     {
-     "symbol": "MC.PA",
-     "name": "Lvmh Moet Hennessy Louis Vuitton SE",
-     "pct": 4.88
-    },
-    {
      "symbol": "SAN.PA",
      "name": "Sanofi SA",
-     "pct": 4.6
+     "pct": 5.49
+    },
+    {
+     "symbol": "MC.PA",
+     "name": "Lvmh Moet Hennessy Louis Vuitton SE",
+     "pct": 4.85
     },
     {
      "symbol": "DTE.DE",
      "name": "Deutsche Telekom AG",
-     "pct": 4.46
+     "pct": 4.51
     },
     {
      "symbol": "BBVA.MC",
      "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 4.25
-    },
-    {
-     "symbol": "ASML.AS",
-     "name": "ASML Holding NV",
-     "pct": 3.82
-    },
-    {
-     "symbol": "SIE.DE",
-     "name": "Siemens AG",
-     "pct": 3.73
+     "pct": 4.29
     },
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 3.7
+     "pct": 3.9
     },
     {
      "symbol": "OR.PA",
      "name": "L'Oreal SA",
-     "pct": 3.61
+     "pct": 3.56
+    },
+    {
+     "symbol": "SIE.DE",
+     "name": "Siemens AG",
+     "pct": 3.41
     },
     {
      "symbol": "ABI.BR",
      "name": "Anheuser-Busch InBev SA/NV",
-     "pct": 3.34
+     "pct": 3.23
+    },
+    {
+     "symbol": "ASML.AS",
+     "name": "ASML Holding NV",
+     "pct": 3.17
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 3.14
+     "pct": 2.8
     }
    ]
   },
@@ -1643,27 +1643,27 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 3.99
+     "pct": 3.49
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.24
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.04
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.94
+     "pct": 2.27
     },
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 1.92
+     "pct": 1.89
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.86
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.85
     },
     {
      "symbol": "AZN.L",
@@ -1673,22 +1673,22 @@
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.73
+     "pct": 1.79
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 1.56
+     "pct": 1.35
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 1.4
+     "pct": 1.34
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 1.21
+     "pct": 1.3
     }
    ]
   },
@@ -1704,32 +1704,32 @@
     {
      "symbol": "RHI",
      "name": "Robert Half Inc",
-     "pct": 2.72
-    },
-    {
-     "symbol": "017800.KQ",
-     "name": "Hyundai Elevator Co Ltd",
-     "pct": 1.94
-    },
-    {
-     "symbol": "TEP.PA",
-     "name": "Teleperformance SE",
-     "pct": 1.85
-    },
-    {
-     "symbol": "HPQ",
-     "name": "HP Inc",
-     "pct": 1.8
+     "pct": 2.49
     },
     {
      "symbol": "BME.L",
      "name": "B&M European Value Retail PLC",
-     "pct": 1.73
+     "pct": 2.23
+    },
+    {
+     "symbol": "017800.KQ",
+     "name": "Hyundai Elevator Co Ltd",
+     "pct": 1.98
+    },
+    {
+     "symbol": "HPQ",
+     "name": "HP Inc",
+     "pct": 1.81
     },
     {
      "symbol": "OMV.VI",
      "name": "OMV AG",
-     "pct": 1.72
+     "pct": 1.63
+    },
+    {
+     "symbol": "BBY",
+     "name": "Best Buy Co Inc",
+     "pct": 1.58
     },
     {
      "symbol": "LGEN.L",
@@ -1737,19 +1737,19 @@
      "pct": 1.54
     },
     {
-     "symbol": "SDLF.L",
-     "name": "Standard Life PLC",
+     "symbol": "TEP.PA",
+     "name": "Teleperformance SE",
      "pct": 1.52
     },
     {
-     "symbol": "HRB",
-     "name": "H&R Block Inc",
-     "pct": 1.5
+     "symbol": "SDLF.L",
+     "name": "Standard Life PLC",
+     "pct": 1.48
     },
     {
-     "symbol": "BBY",
-     "name": "Best Buy Co Inc",
-     "pct": 1.48
+     "symbol": "BAMI.MI",
+     "name": "Banco BPM SpA",
+     "pct": 1.47
     }
    ]
   },
@@ -1765,52 +1765,52 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 4.44
+     "pct": 3.85
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.51
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.28
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 2.17
+     "pct": 2.52
     },
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 2.14
+     "pct": 2.11
     },
     {
      "symbol": "AZN.L",
      "name": "AstraZeneca PLC",
-     "pct": 2.11
+     "pct": 2.1
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 2.08
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 2.05
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.93
+     "pct": 1.99
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 1.75
+     "pct": 1.6
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 1.55
+     "pct": 1.48
     },
     {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 1.41
+     "symbol": "ALV.DE",
+     "name": "Allianz SE",
+     "pct": 1.45
     }
    ]
   },
@@ -1887,27 +1887,22 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 4.52
+     "pct": 3.88
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.52
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.35
+     "pct": 2.56
     },
     {
      "symbol": "NOVN.SW",
      "name": "Novartis AG Registered Shares",
-     "pct": 2.29
+     "pct": 2.19
     },
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 2.19
+     "pct": 2.16
     },
     {
      "symbol": "AZN.L",
@@ -1915,24 +1910,29 @@
      "pct": 2.16
     },
     {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 2.13
+    },
+    {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.91
+     "pct": 1.98
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 1.68
+     "pct": 1.53
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 1.58
+     "pct": 1.52
     },
     {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 1.44
+     "symbol": "ALV.DE",
+     "name": "Allianz SE",
+     "pct": 1.49
     }
    ]
   },
@@ -1946,54 +1946,54 @@
    "w1_prev": 0.3,
    "holdings": [
     {
-     "symbol": "SHEL",
-     "name": "Shell PLC ADR (Representing - Ordinary Shares)",
-     "pct": 2.38
+     "symbol": "BBVA",
+     "name": "Banco Bilbao Vizcaya Argentaria SA ADR",
+     "pct": 2.27
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.21
+     "pct": 2.26
     },
     {
-     "symbol": "BBVA",
-     "name": "Banco Bilbao Vizcaya Argentaria SA ADR",
-     "pct": 2.15
-    },
-    {
-     "symbol": "BP",
-     "name": "BP PLC ADR",
-     "pct": 1.63
+     "symbol": "SHEL",
+     "name": "Shell PLC ADR (Representing - Ordinary Shares)",
+     "pct": 2.02
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 1.52
-    },
-    {
-     "symbol": "ZURN.SW",
-     "name": "Zurich Insurance Group AG",
-     "pct": 1.47
+     "pct": 1.62
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 1.46
+     "pct": 1.57
     },
     {
-     "symbol": "TD",
-     "name": "The Toronto-Dominion Bank",
-     "pct": 1.41
+     "symbol": "ZURN.SW",
+     "name": "Zurich Insurance Group AG",
+     "pct": 1.55
+    },
+    {
+     "symbol": "BP",
+     "name": "BP PLC ADR",
+     "pct": 1.45
     },
     {
      "symbol": "RR.L",
      "name": "Rolls-Royce Holdings PLC",
-     "pct": 1.35
+     "pct": 1.43
     },
     {
-     "symbol": "UBSG.SW",
-     "name": "UBS Group AG Registered Shares",
-     "pct": 1.3
+     "symbol": "TD",
+     "name": "The Toronto-Dominion Bank",
+     "pct": 1.36
+    },
+    {
+     "symbol": "SAF.PA",
+     "name": "Safran SA",
+     "pct": 1.28
     }
    ]
   },
@@ -2131,52 +2131,52 @@
     {
      "symbol": "005930.KQ",
      "name": "Samsung Electronics Co Ltd",
-     "pct": 3.35
+     "pct": 3.06
     },
     {
-     "symbol": "2330.TW",
-     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-     "pct": 2.48
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 1.85
+     "symbol": "JIMXX",
+     "name": "JPMorgan Prime Money Market IM",
+     "pct": 2.96
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.66
+     "pct": 1.71
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.67
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.56
-    },
-    {
-     "symbol": "TD",
-     "name": "The Toronto-Dominion Bank",
-     "pct": 1.45
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.25
+     "pct": 1.57
     },
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 1.16
+     "pct": 1.42
+    },
+    {
+     "symbol": "2330.TW",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+     "pct": 1.29
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.2
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 1.1
+     "pct": 1.01
     },
     {
-     "symbol": "RY",
-     "name": "Royal Bank of Canada",
-     "pct": 1.08
+     "symbol": "BBVA.MC",
+     "name": "Banco Bilbao Vizcaya Argentaria SA",
+     "pct": 0.93
     }
    ]
   },
@@ -2192,22 +2192,17 @@
     {
      "symbol": "SHEL.L",
      "name": "Shell PLC",
-     "pct": 2.91
+     "pct": 2.61
     },
     {
      "symbol": "CNQ.TO",
      "name": "Canadian Natural Resources Ltd",
-     "pct": 2.75
+     "pct": 2.3
     },
     {
      "symbol": "SU.TO",
      "name": "Suncor Energy Inc",
-     "pct": 2.74
-    },
-    {
-     "symbol": "BNS.TO",
-     "name": "Bank of Nova Scotia",
-     "pct": 2.3
+     "pct": 2.27
     },
     {
      "symbol": "ULVR.L",
@@ -2215,29 +2210,34 @@
      "pct": 2.25
     },
     {
+     "symbol": "BNS.TO",
+     "name": "Bank of Nova Scotia",
+     "pct": 2.07
+    },
+    {
      "symbol": "NOVN.SW",
      "name": "Novartis AG Registered Shares",
-     "pct": 2.14
+     "pct": 1.96
     },
     {
      "symbol": "BHP.AX",
      "name": "BHP Group Ltd",
-     "pct": 2.11
+     "pct": 1.92
     },
     {
-     "symbol": "CM.TO",
-     "name": "Canadian Imperial Bank of Commerce",
-     "pct": 1.97
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
+     "symbol": "8058.T",
+     "name": "Mitsubishi Corp",
      "pct": 1.9
     },
     {
-     "symbol": "ISP.MI",
-     "name": "Intesa Sanpaolo",
-     "pct": 1.86
+     "symbol": "ROP.SW",
+     "name": "Roche Holding AG Ordinary Shares new",
+     "pct": 1.81
+    },
+    {
+     "symbol": "ALV.DE",
+     "name": "Allianz SE",
+     "pct": 1.77
     }
    ]
   },
@@ -2253,52 +2253,52 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 4.53
+     "pct": 3.6
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.37
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.17
+     "pct": 2.35
     },
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 2.06
+     "pct": 1.97
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.92
     },
     {
      "symbol": "NOVN.SW",
      "name": "Novartis AG Registered Shares",
-     "pct": 2.04
+     "pct": 1.91
     },
     {
      "symbol": "AZN.L",
      "name": "AstraZeneca PLC",
-     "pct": 1.83
+     "pct": 1.9
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.79
+     "pct": 1.85
     },
     {
      "symbol": "SAP.DE",
      "name": "SAP SE",
-     "pct": 1.64
+     "pct": 1.39
     },
     {
      "symbol": "SIE.DE",
      "name": "Siemens AG",
-     "pct": 1.53
+     "pct": 1.39
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 1.29
+     "pct": 1.35
     }
    ]
   },
@@ -2314,52 +2314,52 @@
     {
      "symbol": "4502.T",
      "name": "Takeda Pharmaceutical Co Ltd",
-     "pct": 2.73
-    },
-    {
-     "symbol": "SU.TO",
-     "name": "Suncor Energy Inc",
-     "pct": 2.55
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.5
-    },
-    {
-     "symbol": "BP.L",
-     "name": "BP PLC",
-     "pct": 2.3
+     "pct": 2.95
     },
     {
      "symbol": "6758.T",
      "name": "Sony Group Corp",
+     "pct": 2.55
+    },
+    {
+     "symbol": "SAN.PA",
+     "name": "Sanofi SA",
+     "pct": 2.4
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
      "pct": 2.26
     },
     {
-     "symbol": "9433.T",
-     "name": "KDDI Corp",
-     "pct": 2.18
+     "symbol": "SU.TO",
+     "name": "Suncor Energy Inc",
+     "pct": 2.14
     },
     {
      "symbol": "DHL.DE",
      "name": "DHL AG",
-     "pct": 2.18
+     "pct": 2.13
     },
     {
-     "symbol": "VOD.L",
-     "name": "Vodafone Group PLC",
-     "pct": 2.16
+     "symbol": "IMB.L",
+     "name": "Imperial Brands PLC",
+     "pct": 2.13
+    },
+    {
+     "symbol": "9433.T",
+     "name": "KDDI Corp",
+     "pct": 2.11
     },
     {
      "symbol": "AEM.TO",
      "name": "Agnico Eagle Mines Ltd",
-     "pct": 2.02
+     "pct": 2.11
     },
     {
      "symbol": "4689.T",
      "name": "LY Corp",
-     "pct": 2.01
+     "pct": 2.06
     }
    ]
   },
@@ -2375,52 +2375,47 @@
     {
      "symbol": "SPSN.SW",
      "name": "Swiss Prime Site AG",
-     "pct": 0.89
+     "pct": 0.91
     },
     {
      "symbol": "KGF.L",
      "name": "Kingfisher PLC",
-     "pct": 0.75
-    },
-    {
-     "symbol": "EVK.DE",
-     "name": "Evonik Industries AG",
-     "pct": 0.69
-    },
-    {
-     "symbol": "WCP.TO",
-     "name": "Whitecap Resources Inc",
-     "pct": 0.68
-    },
-    {
-     "symbol": "SYENS.BR",
-     "name": "Syensqo SA",
-     "pct": 0.68
-    },
-    {
-     "symbol": "FME.DE",
-     "name": "Fresenius Medical Care AG",
-     "pct": 0.63
+     "pct": 0.8
     },
     {
      "symbol": "CA.PA",
      "name": "Carrefour",
-     "pct": 0.63
+     "pct": 0.7
     },
     {
-     "symbol": "CG.TO",
-     "name": "Centerra Gold Inc",
-     "pct": 0.63
-    },
-    {
-     "symbol": "5711.T",
-     "name": "Mitsubishi Materials Corp",
-     "pct": 0.62
+     "symbol": "SYENS.BR",
+     "name": "Syensqo SA",
+     "pct": 0.69
     },
     {
      "symbol": "BTO.TO",
      "name": "B2Gold Corp",
+     "pct": 0.67
+    },
+    {
+     "symbol": "WTB.L",
+     "name": "Whitbread PLC",
+     "pct": 0.63
+    },
+    {
+     "symbol": "EVK.DE",
+     "name": "Evonik Industries AG",
      "pct": 0.62
+    },
+    {
+     "symbol": "ADEN.SW",
+     "name": "Adecco Group AG",
+     "pct": 0.62
+    },
+    {
+     "symbol": "FME.DE",
+     "name": "Fresenius Medical Care AG",
+     "pct": 0.6
     }
    ]
   },
@@ -2497,52 +2492,52 @@
     {
      "symbol": "WTB.L",
      "name": "Whitbread PLC",
-     "pct": 0.73
-    },
-    {
-     "symbol": "ATS.VI",
-     "name": "AT&S Austria Technologie & Systemtechnik AG",
-     "pct": 0.69
+     "pct": 0.74
     },
     {
      "symbol": "PRU.AX",
      "name": "Perseus Mining Ltd",
-     "pct": 0.64
-    },
-    {
-     "symbol": "BGEO.L",
-     "name": "Lion Finance Group PLC",
-     "pct": 0.58
+     "pct": 0.69
     },
     {
      "symbol": "TVE.TO",
-     "name": "Tamarack Valley Energy Ltd",
-     "pct": 0.58
-    },
-    {
-     "symbol": "CLIS.TA",
-     "name": "Clal Insurance Enterprises Holdings Ltd",
-     "pct": 0.58
-    },
-    {
-     "symbol": "JMAT.L",
-     "name": "Johnson Matthey PLC",
-     "pct": 0.56
-    },
-    {
-     "symbol": "TRMD-A.CO",
-     "name": "TORM PLC Class A",
-     "pct": 0.55
+     "name": "Tamarack Valley Energy Ltd Ordinary Shares - New",
+     "pct": 0.65
     },
     {
      "symbol": "BRBY.L",
      "name": "Burberry Group PLC",
-     "pct": 0.55
+     "pct": 0.6
+    },
+    {
+     "symbol": "JMAT.L",
+     "name": "Johnson Matthey PLC",
+     "pct": 0.59
+    },
+    {
+     "symbol": "BGEO.L",
+     "name": "Lion Finance Group PLC",
+     "pct": 0.59
     },
     {
      "symbol": "BTO.TO",
      "name": "B2Gold Corp",
-     "pct": 0.55
+     "pct": 0.58
+    },
+    {
+     "symbol": "OGC.TO",
+     "name": "OceanaGold Corp",
+     "pct": 0.58
+    },
+    {
+     "symbol": "DRX.L",
+     "name": "Drax Group PLC",
+     "pct": 0.53
+    },
+    {
+     "symbol": "CLIS.TA",
+     "name": "Clal Insurance Enterprises Holdings Ltd",
+     "pct": 0.52
     }
    ]
   },
@@ -2558,51 +2553,51 @@
     {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 1.77
+     "pct": 1.69
     },
     {
      "symbol": "DB1.DE",
      "name": "Deutsche Boerse AG",
-     "pct": 1.44
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.41
-    },
-    {
-     "symbol": "SAP.DE",
-     "name": "SAP SE",
-     "pct": 1.34
-    },
-    {
-     "symbol": "ASML.AS",
-     "name": "ASML Holding NV",
-     "pct": 1.33
-    },
-    {
-     "symbol": "O39.SI",
-     "name": "Oversea-Chinese Banking Corp Ltd",
-     "pct": 1.3
+     "pct": 1.43
     },
     {
      "symbol": "PUB.PA",
      "name": "Publicis Groupe SA",
-     "pct": 1.25
+     "pct": 1.27
+    },
+    {
+     "symbol": "O39.SI",
+     "name": "Oversea-Chinese Banking Corp Ltd",
+     "pct": 1.21
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.2
+     "pct": 1.21
     },
     {
-     "symbol": "INGA.AS",
-     "name": "ING Groep NV",
-     "pct": 1.11
+     "symbol": "ASML.AS",
+     "name": "ASML Holding NV",
+     "pct": 1.18
     },
     {
      "symbol": "CFR.SW",
      "name": "Compagnie Financiere Richemont SA Class A",
+     "pct": 1.13
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.13
+    },
+    {
+     "symbol": "SAN.PA",
+     "name": "Sanofi SA",
+     "pct": 1.08
+    },
+    {
+     "symbol": "INGA.AS",
+     "name": "ING Groep NV",
      "pct": 1.07
     }
    ]
@@ -2619,52 +2614,52 @@
     {
      "symbol": "SHEL",
      "name": "Shell PLC ADR (Representing - Ordinary Shares)",
-     "pct": 3.83
+     "pct": 3.42
     },
     {
      "symbol": "TTE.PA",
      "name": "TotalEnergies SE",
-     "pct": 2.34
+     "pct": 2.18
     },
     {
      "symbol": "7203.T",
      "name": "Toyota Motor Corp",
-     "pct": 1.81
+     "pct": 2.05
     },
     {
      "symbol": "SAN.MC",
      "name": "Banco Santander SA",
-     "pct": 1.53
+     "pct": 1.63
     },
     {
      "symbol": "BAS.DE",
      "name": "Basf SE",
-     "pct": 1.26
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 1.13
-    },
-    {
-     "symbol": "BP",
-     "name": "BP PLC ADR",
-     "pct": 1.1
-    },
-    {
-     "symbol": "TD",
-     "name": "The Toronto-Dominion Bank",
-     "pct": 1.06
+     "pct": 1.21
     },
     {
      "symbol": "ZURN.SW",
      "name": "Zurich Insurance Group AG",
-     "pct": 1.05
+     "pct": 1.11
     },
     {
      "symbol": "BAYN.DE",
      "name": "Bayer AG",
-     "pct": 1.05
+     "pct": 1.08
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.04
+    },
+    {
+     "symbol": "SREN.SW",
+     "name": "Swiss Re AG",
+     "pct": 1.04
+    },
+    {
+     "symbol": "TD",
+     "name": "The Toronto-Dominion Bank",
+     "pct": 1.0
     }
    ]
   },
@@ -2739,54 +2734,54 @@
    "w1_prev": -0.78,
    "holdings": [
     {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 2.11
-    },
-    {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.08
+     "pct": 2.09
     },
     {
-     "symbol": "ASML.AS",
-     "name": "ASML Holding NV",
-     "pct": 1.94
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.99
     },
     {
      "symbol": "AZN.L",
      "name": "AstraZeneca PLC",
-     "pct": 1.75
+     "pct": 1.73
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.63
+     "pct": 1.68
+    },
+    {
+     "symbol": "ASML.AS",
+     "name": "ASML Holding NV",
+     "pct": 1.68
     },
     {
      "symbol": "SHEL.L",
      "name": "Shell PLC",
-     "pct": 1.45
-    },
-    {
-     "symbol": "SAP.DE",
-     "name": "SAP SE",
-     "pct": 1.23
+     "pct": 1.32
     },
     {
      "symbol": "ULVR.L",
      "name": "Unilever PLC",
-     "pct": 1.22
+     "pct": 1.24
+    },
+    {
+     "symbol": "SAP.DE",
+     "name": "SAP SE",
+     "pct": 1.12
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 1.04
+     "pct": 1.11
     },
     {
      "symbol": "ZURN.SW",
      "name": "Zurich Insurance Group AG",
-     "pct": 1.03
+     "pct": 1.08
     }
    ]
   },
@@ -2861,54 +2856,54 @@
    "w1_prev": 0.56,
    "holdings": [
     {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.87
-    },
-    {
      "symbol": "HSBA.L",
      "name": "HSBC Holdings PLC",
-     "pct": 2.69
+     "pct": 2.66
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 2.61
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 2.43
+     "pct": 2.52
     },
     {
      "symbol": "8306.T",
      "name": "Mitsubishi UFJ Financial Group Inc",
-     "pct": 2.14
-    },
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.05
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.77
-    },
-    {
-     "symbol": "ALV.DE",
-     "name": "Allianz SE",
-     "pct": 1.71
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 1.7
+     "pct": 2.06
     },
     {
      "symbol": "7203.T",
      "name": "Toyota Motor Corp",
-     "pct": 1.7
+     "pct": 1.92
     },
     {
-     "symbol": "IBE.MC",
-     "name": "Iberdrola SA",
-     "pct": 1.41
+     "symbol": "TTE.PA",
+     "name": "TotalEnergies SE",
+     "pct": 1.59
+    },
+    {
+     "symbol": "8316.T",
+     "name": "Sumitomo Mitsui Financial Group Inc",
+     "pct": 1.33
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.3
+    },
+    {
+     "symbol": "BBVA.MC",
+     "name": "Banco Bilbao Vizcaya Argentaria SA",
+     "pct": 1.26
+    },
+    {
+     "symbol": "UCG.MI",
+     "name": "UniCredit SpA",
+     "pct": 1.2
     }
    ]
   },
@@ -2922,54 +2917,54 @@
    "w1_prev": 0.75,
    "holdings": [
     {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 1.69
+     "symbol": "9735.T",
+     "name": "SECOM Co Ltd",
+     "pct": 1.57
     },
     {
      "symbol": "4502.T",
      "name": "Takeda Pharmaceutical Co Ltd",
-     "pct": 1.68
+     "pct": 1.55
     },
     {
-     "symbol": "EQNR.OL",
-     "name": "Equinor ASA",
-     "pct": 1.64
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.53
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 1.54
+     "pct": 1.52
     },
     {
      "symbol": "ENI.MI",
      "name": "Eni SpA",
-     "pct": 1.54
-    },
-    {
-     "symbol": "9735.T",
-     "name": "SECOM Co Ltd",
-     "pct": 1.49
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 1.45
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.41
-    },
-    {
-     "symbol": "D05.SI",
-     "name": "DBS Group Holdings Ltd",
      "pct": 1.39
+    },
+    {
+     "symbol": "ZURN.SW",
+     "name": "Zurich Insurance Group AG",
+     "pct": 1.36
     },
     {
      "symbol": "SCMN.SW",
      "name": "Swisscom AG",
-     "pct": 1.34
+     "pct": 1.33
+    },
+    {
+     "symbol": "TTE.PA",
+     "name": "TotalEnergies SE",
+     "pct": 1.33
+    },
+    {
+     "symbol": "D05.SI",
+     "name": "DBS Group Holdings Ltd",
+     "pct": 1.28
+    },
+    {
+     "symbol": "EQNR.OL",
+     "name": "Equinor ASA",
+     "pct": 1.27
     }
    ]
   },
@@ -2985,52 +2980,52 @@
     {
      "symbol": "BATS.L",
      "name": "British American Tobacco PLC",
-     "pct": 4.09
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 4.05
+     "pct": 4.16
     },
     {
      "symbol": "005930.KQ",
      "name": "Samsung Electronics Co Ltd",
-     "pct": 3.56
+     "pct": 3.88
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 3.66
     },
     {
      "symbol": "IMO.TO",
      "name": "Imperial Oil Ltd",
-     "pct": 3.17
-    },
-    {
-     "symbol": "DSY.PA",
-     "name": "Dassault Systemes SE",
-     "pct": 2.85
-    },
-    {
-     "symbol": "MRK.DE",
-     "name": "Merck KGaA",
-     "pct": 2.38
+     "pct": 2.86
     },
     {
      "symbol": "MC.PA",
      "name": "Lvmh Moet Hennessy Louis Vuitton SE",
-     "pct": 2.35
+     "pct": 2.61
     },
     {
-     "symbol": "PRX.AS",
-     "name": "Prosus NV Ordinary Shares - Class N",
-     "pct": 2.18
+     "symbol": "DSY.PA",
+     "name": "Dassault Systemes SE",
+     "pct": 2.5
+    },
+    {
+     "symbol": "MRK.DE",
+     "name": "Merck KGaA",
+     "pct": 2.35
     },
     {
      "symbol": "FMX",
      "name": "Fomento Economico Mexicano SAB de CV ADR",
-     "pct": 2.1
+     "pct": 2.18
     },
     {
-     "symbol": "CFR.SW",
-     "name": "Compagnie Financiere Richemont SA Class A",
-     "pct": 1.88
+     "symbol": "PRX.AS",
+     "name": "Prosus NV Ordinary Shares - Class N",
+     "pct": 1.96
+    },
+    {
+     "symbol": "8725.T",
+     "name": "MS&AD Insurance Group Holdings Inc",
+     "pct": 1.89
     }
    ]
   },
@@ -3046,52 +3041,47 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 3.11
+     "pct": 2.75
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.87
+     "pct": 1.89
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.67
+     "pct": 1.61
     },
     {
      "symbol": "NOVN.SW",
      "name": "Novartis AG Registered Shares",
-     "pct": 1.48
-    },
-    {
-     "symbol": "6098.T",
-     "name": "Recruit Holdings Co Ltd",
-     "pct": 1.3
-    },
-    {
-     "symbol": "6857.T",
-     "name": "Advantest Corp",
-     "pct": 1.23
+     "pct": 1.41
     },
     {
      "symbol": "IBE.MC",
      "name": "Iberdrola SA",
-     "pct": 1.22
+     "pct": 1.26
+    },
+    {
+     "symbol": "6098.T",
+     "name": "Recruit Holdings Co Ltd",
+     "pct": 1.19
     },
     {
      "symbol": "6758.T",
      "name": "Sony Group Corp",
-     "pct": 1.21
+     "pct": 1.19
     },
     {
-     "symbol": "UBSG.SW",
-     "name": "UBS Group AG Registered Shares",
-     "pct": 1.16
-    },
-    {
-     "symbol": "8306.T",
-     "name": "Mitsubishi UFJ Financial Group Inc",
+     "symbol": "SAP.DE",
+     "name": "SAP SE",
      "pct": 1.15
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.14
     }
    ]
   },
@@ -3107,52 +3097,52 @@
     {
      "symbol": "ASML.AS",
      "name": "ASML Holding NV",
-     "pct": 5.21
+     "pct": 4.49
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 2.65
+     "pct": 2.84
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 2.48
-    },
-    {
-     "symbol": "6098.T",
-     "name": "Recruit Holdings Co Ltd",
-     "pct": 1.99
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 1.96
+     "pct": 2.53
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.87
-    },
-    {
-     "symbol": "6857.T",
-     "name": "Advantest Corp",
-     "pct": 1.86
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.86
-    },
-    {
-     "symbol": "AZN.L",
-     "name": "AstraZeneca PLC",
-     "pct": 1.85
+     "pct": 1.97
     },
     {
      "symbol": "ZURN.SW",
      "name": "Zurich Insurance Group AG",
-     "pct": 1.83
+     "pct": 1.94
+    },
+    {
+     "symbol": "AZN.L",
+     "name": "AstraZeneca PLC",
+     "pct": 1.88
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.82
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.79
+    },
+    {
+     "symbol": "6098.T",
+     "name": "Recruit Holdings Co Ltd",
+     "pct": 1.77
+    },
+    {
+     "symbol": "8766.T",
+     "name": "Tokio Marine Holdings Inc",
+     "pct": 1.7
     }
    ]
   },
@@ -3229,52 +3219,52 @@
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.58
+     "pct": 1.55
     },
     {
      "symbol": "SHEL.L",
      "name": "Shell PLC",
-     "pct": 1.54
-    },
-    {
-     "symbol": "BHP.AX",
-     "name": "BHP Group Ltd",
-     "pct": 1.3
-    },
-    {
-     "symbol": "HSBA.L",
-     "name": "HSBC Holdings PLC",
-     "pct": 1.23
+     "pct": 1.38
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 1.18
+     "pct": 1.23
     },
     {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.14
+     "symbol": "BHP.AX",
+     "name": "BHP Group Ltd",
+     "pct": 1.19
+    },
+    {
+     "symbol": "HSBA.L",
+     "name": "HSBC Holdings PLC",
+     "pct": 1.19
     },
     {
      "symbol": "NESN.SW",
      "name": "Nestle SA",
-     "pct": 1.14
+     "pct": 1.16
     },
     {
      "symbol": "ITX.MC",
      "name": "Industria De Diseno Textil SA Share From Split",
-     "pct": 1.09
+     "pct": 1.1
+    },
+    {
+     "symbol": "7203.T",
+     "name": "Toyota Motor Corp",
+     "pct": 1.1
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.06
     },
     {
      "symbol": "8306.T",
      "name": "Mitsubishi UFJ Financial Group Inc",
-     "pct": 1.06
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 1.05
+     "pct": 0.99
     }
    ]
   },
@@ -3290,52 +3280,52 @@
     {
      "symbol": "ASML",
      "name": "ASML Holding NV ADR",
-     "pct": 2.51
+     "pct": 2.17
     },
     {
      "symbol": "ROP.SW",
      "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.49
+     "pct": 1.5
     },
     {
      "symbol": "NVS",
      "name": "Novartis AG ADR",
-     "pct": 1.08
-    },
-    {
-     "symbol": "6098.T",
-     "name": "Recruit Holdings Co Ltd",
-     "pct": 1.07
+     "pct": 1.04
     },
     {
      "symbol": "RY",
      "name": "Royal Bank of Canada",
-     "pct": 1.06
+     "pct": 0.99
+    },
+    {
+     "symbol": "6098.T",
+     "name": "Recruit Holdings Co Ltd",
+     "pct": 0.96
     },
     {
      "symbol": "AZN.L",
      "name": "AstraZeneca PLC",
-     "pct": 0.83
+     "pct": 0.82
     },
     {
      "symbol": "SU.PA",
      "name": "Schneider Electric SE",
-     "pct": 0.75
-    },
-    {
-     "symbol": "UL",
-     "name": "Unilever PLC ADR",
-     "pct": 0.65
+     "pct": 0.71
     },
     {
      "symbol": "RR.L",
      "name": "Rolls-Royce Holdings PLC",
-     "pct": 0.65
+     "pct": 0.69
     },
     {
      "symbol": "ALV.DE",
      "name": "Allianz SE",
-     "pct": 0.64
+     "pct": 0.69
+    },
+    {
+     "symbol": "UL",
+     "name": "Unilever PLC ADR",
+     "pct": 0.66
     }
    ]
   }
