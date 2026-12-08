@@ -4464,56 +4464,56 @@
    {
     "symbol": "SLB",
     "name": "SLB Ltd",
-    "pct": 19.61
+    "pct": 20.95
    },
    {
     "symbol": "BKR",
     "name": "Baker Hughes Co Class A",
-    "pct": 10.76
+    "pct": 10.7
    },
    {
     "symbol": "HAL",
     "name": "Halliburton Co",
-    "pct": 6.55
+    "pct": 6.76
    },
    {
     "symbol": "FTI",
     "name": "TechnipFMC PLC",
-    "pct": 6.13
-   },
-   {
-    "symbol": "RIG",
-    "name": "Transocean Ltd",
-    "pct": 5.71
+    "pct": 6.21
    },
    {
     "symbol": "TS",
     "name": "Tenaris SA ADR",
-    "pct": 5.47
+    "pct": 5.93
    },
    {
-    "symbol": "WFRD",
-    "name": "Weatherford International PLC Ordinary Shares - New",
-    "pct": 4.58
+    "symbol": "RIG",
+    "name": "Transocean Ltd",
+    "pct": 4.92
    },
    {
     "symbol": "SEI",
     "name": "Solaris Energy Infrastructure Inc Class A",
-    "pct": 4.52
+    "pct": 4.87
    },
    {
-    "symbol": "VAL",
-    "name": "Valaris Ltd",
-    "pct": 4.43
+    "symbol": "WFRD",
+    "name": "Weatherford International Corp Ordinary Shares - New",
+    "pct": 4.69
+   },
+   {
+    "symbol": "NOV",
+    "name": "NOV Inc",
+    "pct": 4.05
    },
    {
     "symbol": "NE",
     "name": "Noble Corp PLC Class A",
-    "pct": 4.31
+    "pct": 3.97
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "PBJ": {
   "holdings": [
@@ -9406,56 +9406,56 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-    "pct": 4.34
-   },
-   {
-    "symbol": "MSFT",
-    "name": "Microsoft Corp",
-    "pct": 3.98
+    "pct": 4.16
    },
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "pct": 3.64
+    "pct": 3.95
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft Corp",
+    "pct": 3.89
    },
    {
     "symbol": "SPCX",
     "name": "Space Exploration Technologies Corp Class A",
-    "pct": 3.31
-   },
-   {
-    "symbol": "ORCL",
-    "name": "Oracle Corp",
-    "pct": 3.17
-   },
-   {
-    "symbol": "AAPL",
-    "name": "Apple Inc",
-    "pct": 3.12
+    "pct": 3.56
    },
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "pct": 2.99
+    "pct": 3.38
+   },
+   {
+    "symbol": "AAPL",
+    "name": "Apple Inc",
+    "pct": 3.36
    },
    {
     "symbol": "META",
     "name": "Meta Platforms Inc Class A",
-    "pct": 2.95
+    "pct": 3.19
    },
    {
-    "symbol": "NVDA",
-    "name": "NVIDIA Corp",
-    "pct": 2.85
+    "symbol": "ANT",
+    "name": "Anthropic, PBC Ordinary Shares - Class A",
+    "pct": 3.12
    },
    {
-    "symbol": "TSM",
-    "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-    "pct": 2.84
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc Class A",
+    "pct": 2.83
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corp",
+    "pct": 2.8
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "AIRR": {
   "holdings": [
@@ -9649,34 +9649,34 @@
  "AMLP": {
   "holdings": [
    {
-    "symbol": "PAA",
-    "name": "Plains All American Pipeline LP",
-    "pct": 14.0
-   },
-   {
     "symbol": "MPLX",
     "name": "MPLX LP Partnership Units",
-    "pct": 13.7
+    "pct": 13.95
+   },
+   {
+    "symbol": "PAA",
+    "name": "Plains All American Pipeline LP",
+    "pct": 13.75
    },
    {
     "symbol": "EPD",
     "name": "Enterprise Products Partners LP",
-    "pct": 13.18
-   },
-   {
-    "symbol": "WES",
-    "name": "Western Midstream Partners LP",
-    "pct": 13.08
+    "pct": 13.75
    },
    {
     "symbol": "ET",
     "name": "Energy Transfer LP",
-    "pct": 13.07
+    "pct": 13.12
+   },
+   {
+    "symbol": "WES",
+    "name": "Western Midstream Partners LP",
+    "pct": 12.89
    },
    {
     "symbol": "SUN",
     "name": "Sunoco LP",
-    "pct": 12.61
+    "pct": 12.17
    },
    {
     "symbol": "HESM",
@@ -9686,21 +9686,21 @@
    {
     "symbol": "CQP",
     "name": "Cheniere Energy Partners LP",
-    "pct": 4.8
+    "pct": 4.67
    },
    {
     "symbol": "USAC",
     "name": "USA Compression Partners LP",
-    "pct": 4.1
+    "pct": 4.11
    },
    {
     "symbol": "WBI",
     "name": "WaterBridge Infrastructure LLC Ordinary Shares - Class A",
-    "pct": 2.85
+    "pct": 2.71
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "ANGL": {
   "holdings": [],
@@ -10090,56 +10090,56 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "pct": 12.97
+    "pct": 14.44
    },
    {
     "symbol": "SPCX",
     "name": "Space Exploration Technologies Corp Class A",
-    "pct": 8.23
-   },
-   {
-    "symbol": "NVDA",
-    "name": "NVIDIA Corp",
-    "pct": 5.78
+    "pct": 10.25
    },
    {
     "symbol": "KTOS",
     "name": "Kratos Defense & Security Solutions Inc",
-    "pct": 5.61
+    "pct": 4.78
    },
    {
-    "symbol": "PLTR",
-    "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-    "pct": 5.05
-   },
-   {
-    "symbol": "GOOG",
-    "name": "Alphabet Inc Class C",
-    "pct": 4.16
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "pct": 4.65
    },
    {
     "symbol": "RKLB",
     "name": "Rocket Lab Corp",
-    "pct": 3.86
+    "pct": 4.43
    },
    {
-    "symbol": "TER",
-    "name": "Teradyne Inc",
-    "pct": 3.68
+    "symbol": "GOOG",
+    "name": "Alphabet Inc Class C",
+    "pct": 4.2
    },
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "pct": 3.6
+    "pct": 3.92
    },
    {
-    "symbol": "AVAV",
-    "name": "AeroVironment Inc",
-    "pct": 3.46
+    "symbol": "PLTR",
+    "name": "Palantir Technologies Inc Ordinary Shares - Class A",
+    "pct": 3.8
+   },
+   {
+    "symbol": "LHX",
+    "name": "L3Harris Technologies Inc",
+    "pct": 3.58
+   },
+   {
+    "symbol": "TER",
+    "name": "Teradyne Inc",
+    "pct": 3.42
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "ARKW": {
   "holdings": [
@@ -12539,56 +12539,56 @@
    {
     "symbol": "ISRG",
     "name": "Intuitive Surgical Inc",
-    "pct": 9.94
+    "pct": 10.36
    },
    {
     "symbol": "6861.T",
     "name": "Keyence Corp",
-    "pct": 8.65
+    "pct": 8.68
    },
    {
     "symbol": "6954.T",
     "name": "Fanuc Corp",
-    "pct": 8.59
-   },
-   {
-    "symbol": "NVDA",
-    "name": "NVIDIA Corp",
-    "pct": 7.81
+    "pct": 8.54
    },
    {
     "symbol": "ABBN.SW",
     "name": "ABB Ltd",
-    "pct": 7.71
+    "pct": 7.56
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "pct": 6.11
    },
    {
     "symbol": "6273.T",
     "name": "SMC Corp",
-    "pct": 4.67
-   },
-   {
-    "symbol": "6383.T",
-    "name": "Daifuku Co Ltd",
-    "pct": 3.43
+    "pct": 4.59
    },
    {
     "symbol": "300124.SZ",
     "name": "Shenzhen Inovance Technology Co Ltd Class A",
-    "pct": 2.93
+    "pct": 3.14
    },
    {
-    "symbol": "CGNX",
-    "name": "Cognex Corp",
-    "pct": 2.6
+    "symbol": "6383.T",
+    "name": "Daifuku Co Ltd",
+    "pct": 3.03
    },
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "pct": 2.4
+    "pct": 2.61
+   },
+   {
+    "symbol": "277810.KQ",
+    "name": "Rainbow Robotics Ordinary Shares",
+    "pct": 2.44
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "BOXX": {
   "holdings": [],
@@ -14424,56 +14424,56 @@
    {
     "symbol": "PDD",
     "name": "PDD Holdings Inc ADR",
-    "pct": 12.47
+    "pct": 13.66
    },
    {
     "symbol": "3690.HK",
     "name": "Meituan Class B",
-    "pct": 11.82
+    "pct": 10.97
    },
    {
     "symbol": "0700.HK",
     "name": "Tencent Holdings Ltd",
-    "pct": 11.05
+    "pct": 9.99
    },
    {
     "symbol": "9888.HK",
     "name": "Baidu Inc",
-    "pct": 6.85
+    "pct": 5.65
    },
    {
     "symbol": "1024.HK",
     "name": "Kuaishou Technology Ordinary Shares - Class B",
-    "pct": 3.99
+    "pct": 3.06
    },
    {
     "symbol": "688256.SS",
     "name": "Cambricon Technologies Corp Ltd Class A",
-    "pct": 1.97
+    "pct": 2.51
    },
    {
     "symbol": "1347.HK",
-    "name": "Hua Hong Grace Semiconductor Ltd Shs Unitary 144A/Reg S",
-    "pct": 1.85
+    "name": "Hua Hong Grace Semiconductor Ltd Class H",
+    "pct": 2.43
    },
    {
     "symbol": "2382.HK",
     "name": "Sunny Optical Technology (Group) Co Ltd",
-    "pct": 1.79
+    "pct": 1.92
    },
    {
-    "symbol": "1888.HK",
-    "name": "Kingboard Laminates Holdings Ltd",
-    "pct": 1.71
+    "symbol": "1698.HK",
+    "name": "Tencent Music Entertainment Group Class A",
+    "pct": 1.76
    },
    {
-    "symbol": "0020.HK",
-    "name": "SenseTime Group Inc Class B",
-    "pct": 1.51
+    "symbol": "688041.SS",
+    "name": "Hygon Information Technology Co Ltd Class A",
+    "pct": 1.61
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "CRBN": {
   "holdings": [
@@ -18160,56 +18160,56 @@
    {
     "symbol": "2330.TW",
     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-    "pct": 16.64
+    "pct": 16.88
    },
    {
     "symbol": "005930.KQ",
     "name": "Samsung Electronics Co Ltd",
-    "pct": 6.02
+    "pct": 5.65
    },
    {
     "symbol": "000660.KQ",
     "name": "SK hynix Inc",
-    "pct": 4.0
+    "pct": 4.44
    },
    {
     "symbol": "0700.HK",
     "name": "Tencent Holdings Ltd",
-    "pct": 3.22
+    "pct": 3.1
    },
    {
     "symbol": "9988.HK",
     "name": "Alibaba Group Holding Ltd Ordinary Shares",
-    "pct": 2.23
+    "pct": 2.1
    },
    {
     "symbol": "2454.TW",
     "name": "MediaTek Inc",
-    "pct": 1.88
+    "pct": 1.94
    },
    {
     "symbol": "00939",
     "name": "China Construction Bank Corp Class H",
-    "pct": 1.2
-   },
-   {
-    "symbol": "2317.TW",
-    "name": "Hon Hai Precision Industry Co Ltd",
-    "pct": 0.99
+    "pct": 1.21
    },
    {
     "symbol": "HDFCBANK.NS",
     "name": "HDFC Bank Ltd",
-    "pct": 0.91
+    "pct": 1.2
    },
    {
     "symbol": "ICICIBANK.NS",
     "name": "ICICI Bank Ltd",
-    "pct": 0.88
+    "pct": 1.08
+   },
+   {
+    "symbol": "RELIANCE.NS",
+    "name": "Reliance Industries Ltd",
+    "pct": 0.96
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "EEMV": {
   "holdings": [
@@ -21311,56 +21311,56 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "pct": 10.08
+    "pct": 11.21
    },
    {
     "symbol": "META",
     "name": "Meta Platforms Inc Class A",
-    "pct": 9.97
+    "pct": 10.6
    },
    {
     "symbol": "CSCO",
     "name": "Cisco Systems Inc",
-    "pct": 9.02
+    "pct": 8.54
    },
    {
     "symbol": "NFLX",
     "name": "Netflix Inc",
-    "pct": 5.36
+    "pct": 5.58
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "pct": 4.97
+    "pct": 5.41
    },
    {
     "symbol": "ANET",
     "name": "Arista Networks Inc",
-    "pct": 4.49
+    "pct": 4.65
    },
    {
-    "symbol": "CRM",
-    "name": "Salesforce Inc",
-    "pct": 4.44
-   },
-   {
-    "symbol": "SNOW",
-    "name": "Snowflake Inc Ordinary Shares",
-    "pct": 4.08
-   },
-   {
-    "symbol": "ORCL",
-    "name": "Oracle Corp",
-    "pct": 4.06
+    "symbol": "GOOG",
+    "name": "Alphabet Inc Class C",
+    "pct": 4.33
    },
    {
     "symbol": "BKNG",
     "name": "Booking Holdings Inc",
-    "pct": 4.03
+    "pct": 4.21
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare Inc",
+    "pct": 3.98
+   },
+   {
+    "symbol": "CRM",
+    "name": "Salesforce Inc",
+    "pct": 3.9
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "FDRR": {
   "holdings": [
@@ -23936,56 +23936,56 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc",
-    "pct": 17.73
+    "pct": 19.94
    },
    {
     "symbol": "NVDA",
     "name": "NVIDIA Corp",
-    "pct": 16.95
+    "pct": 12.57
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft Corp",
-    "pct": 12.22
+    "pct": 12.5
    },
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "pct": 4.11
+    "pct": 4.16
    },
    {
     "symbol": "MU",
     "name": "Micron Technology Inc",
-    "pct": 3.99
+    "pct": 3.44
    },
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "pct": 3.28
+    "pct": 3.07
    },
    {
     "symbol": "CSCO",
     "name": "Cisco Systems Inc",
-    "pct": 1.68
+    "pct": 1.74
    },
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-    "pct": 1.64
-   },
-   {
-    "symbol": "AMAT",
-    "name": "Applied Materials Inc",
-    "pct": 1.26
+    "pct": 1.66
    },
    {
     "symbol": "PANW",
     "name": "Palo Alto Networks Inc",
+    "pct": 1.5
+   },
+   {
+    "symbol": "INTC",
+    "name": "Intel Corp",
     "pct": 1.23
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "FTGC": {
   "holdings": [
@@ -24001,58 +24001,58 @@
  "FTGS": {
   "holdings": [
    {
-    "symbol": "VRT",
-    "name": "Vertiv Holdings Co Class A",
-    "pct": 2.36
+    "symbol": "APP",
+    "name": "AppLovin Corp Ordinary Shares - Class A",
+    "pct": 3.17
    },
    {
     "symbol": "BX",
     "name": "Blackstone Inc",
-    "pct": 2.24
-   },
-   {
-    "symbol": "UTHR",
-    "name": "United Therapeutics Corp",
-    "pct": 2.2
-   },
-   {
-    "symbol": "FIVE",
-    "name": "Five Below Inc",
-    "pct": 2.18
-   },
-   {
-    "symbol": "STX",
-    "name": "Seagate Technology Holdings PLC",
-    "pct": 2.17
-   },
-   {
-    "symbol": "LLY",
-    "name": "Eli Lilly and Co",
-    "pct": 2.16
+    "pct": 2.35
    },
    {
     "symbol": "DAL",
     "name": "Delta Air Lines Inc",
-    "pct": 2.14
+    "pct": 2.29
    },
    {
-    "symbol": "GD",
-    "name": "General Dynamics Corp",
-    "pct": 2.13
+    "symbol": "LLY",
+    "name": "Eli Lilly and Co",
+    "pct": 2.29
    },
    {
-    "symbol": "CDNS",
-    "name": "Cadence Design Systems Inc",
-    "pct": 2.12
+    "symbol": "SYK",
+    "name": "Stryker Corp",
+    "pct": 2.29
+   },
+   {
+    "symbol": "CINF",
+    "name": "Cincinnati Financial Corp",
+    "pct": 2.29
+   },
+   {
+    "symbol": "MPWR",
+    "name": "Monolithic Power Systems Inc",
+    "pct": 2.24
+   },
+   {
+    "symbol": "TPR",
+    "name": "Tapestry Inc",
+    "pct": 2.24
+   },
+   {
+    "symbol": "ACGL",
+    "name": "Arch Capital Group Ltd",
+    "pct": 2.22
    },
    {
     "symbol": "SPGI",
     "name": "S&P Global Inc",
-    "pct": 2.12
+    "pct": 2.22
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "FTHI": {
   "holdings": [
@@ -25176,56 +25176,56 @@
    {
     "symbol": "LLY",
     "name": "Eli Lilly and Co",
-    "pct": 4.74
-   },
-   {
-    "symbol": "NVDA",
-    "name": "NVIDIA Corp",
-    "pct": 3.27
-   },
-   {
-    "symbol": "RPRX",
-    "name": "Royalty Pharma PLC Class A",
-    "pct": 2.95
+    "pct": 4.97
    },
    {
     "symbol": "CAH",
     "name": "Cardinal Health Inc",
-    "pct": 2.92
+    "pct": 3.49
+   },
+   {
+    "symbol": "RPRX",
+    "name": "Royalty Pharma PLC Class A",
+    "pct": 3.25
    },
    {
     "symbol": "CAT",
     "name": "Caterpillar Inc",
-    "pct": 2.67
+    "pct": 2.6
    },
    {
-    "symbol": "DELL",
-    "name": "Dell Technologies Inc Ordinary Shares - Class C",
-    "pct": 2.62
-   },
-   {
-    "symbol": "SNDK",
-    "name": "SanDisk Corp Ordinary Shares",
-    "pct": 2.41
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "pct": 2.59
    },
    {
     "symbol": "NEM",
     "name": "Newmont Corp",
-    "pct": 2.12
+    "pct": 2.23
    },
    {
-    "symbol": "AMAT",
-    "name": "Applied Materials Inc",
-    "pct": 2.0
+    "symbol": "DELL",
+    "name": "Dell Technologies Inc Ordinary Shares - Class C",
+    "pct": 2.16
    },
    {
-    "symbol": "LRCX",
-    "name": "Lam Research Corp",
-    "pct": 1.89
+    "symbol": "MCK",
+    "name": "McKesson Corp",
+    "pct": 2.08
+   },
+   {
+    "symbol": "NFLX",
+    "name": "Netflix Inc",
+    "pct": 1.93
+   },
+   {
+    "symbol": "ABNB",
+    "name": "Airbnb Inc Ordinary Shares - Class A",
+    "pct": 1.86
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "GGOV": {
   "holdings": [],
@@ -26614,32 +26614,32 @@
    {
     "symbol": "GS",
     "name": "The Goldman Sachs Group Inc",
-    "pct": 17.87
+    "pct": 16.98
    },
    {
     "symbol": "MS",
     "name": "Morgan Stanley",
-    "pct": 15.1
+    "pct": 14.42
    },
    {
     "symbol": "SCHW",
     "name": "Charles Schwab Corp",
-    "pct": 8.46
-   },
-   {
-    "symbol": "SPGI",
-    "name": "S&P Global Inc",
-    "pct": 5.4
+    "pct": 9.23
    },
    {
     "symbol": "CME",
     "name": "CME Group Inc Class A",
-    "pct": 5.35
+    "pct": 5.72
    },
    {
     "symbol": "ICE",
     "name": "Intercontinental Exchange Inc",
-    "pct": 5.23
+    "pct": 5.64
+   },
+   {
+    "symbol": "SPGI",
+    "name": "S&P Global Inc",
+    "pct": 5.47
    },
    {
     "symbol": "MCO",
@@ -26649,21 +26649,21 @@
    {
     "symbol": "NDAQ",
     "name": "Nasdaq Inc",
-    "pct": 4.51
+    "pct": 4.75
    },
    {
     "symbol": "MSCI",
     "name": "MSCI Inc",
-    "pct": 4.36
+    "pct": 4.56
    },
    {
-    "symbol": "HOOD",
-    "name": "Robinhood Markets Inc Class A",
-    "pct": 3.57
+    "symbol": "CBOE",
+    "name": "Cboe Global Markets Inc",
+    "pct": 3.68
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "IALT": {
   "holdings": [],
@@ -31284,56 +31284,56 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc",
-    "pct": 13.32
+    "pct": 15.12
    },
    {
     "symbol": "NVDA",
     "name": "NVIDIA Corp",
-    "pct": 13.11
+    "pct": 10.81
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft Corp",
-    "pct": 10.26
+    "pct": 10.59
    },
    {
     "symbol": "2330.TW",
     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-    "pct": 4.64
+    "pct": 4.88
    },
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "pct": 4.11
+    "pct": 4.52
    },
    {
     "symbol": "MU",
     "name": "Micron Technology Inc",
-    "pct": 4.0
+    "pct": 3.45
    },
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "pct": 3.3
+    "pct": 3.09
    },
    {
     "symbol": "005930.KQ",
     "name": "Samsung Electronics Co Ltd",
-    "pct": 3.09
+    "pct": 2.92
    },
    {
     "symbol": "000660.KQ",
     "name": "SK hynix Inc",
-    "pct": 2.49
+    "pct": 2.42
    },
    {
     "symbol": "ASML.AS",
     "name": "ASML Holding NV",
-    "pct": 2.44
+    "pct": 2.28
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "IXUS": {
   "holdings": [
@@ -31900,56 +31900,56 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc",
-    "pct": 17.41
-   },
-   {
-    "symbol": "NVDA",
-    "name": "NVIDIA Corp",
-    "pct": 16.68
+    "pct": 20.03
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft Corp",
+    "pct": 14.16
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
     "pct": 13.56
    },
    {
     "symbol": "META",
     "name": "Meta Platforms Inc Class A",
-    "pct": 3.17
+    "pct": 3.58
    },
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "pct": 3.16
+    "pct": 3.35
    },
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "pct": 2.89
-   },
-   {
-    "symbol": "MU",
-    "name": "Micron Technology Inc",
-    "pct": 2.74
+    "pct": 2.69
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "pct": 2.19
+    "pct": 2.38
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology Inc",
+    "pct": 2.22
    },
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-    "pct": 2.13
+    "pct": 2.21
    },
    {
     "symbol": "GOOG",
     "name": "Alphabet Inc Class C",
-    "pct": 1.78
+    "pct": 1.93
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "IYY": {
   "holdings": [
@@ -34849,7 +34849,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "MGNR": {
   "holdings": [
@@ -38410,112 +38410,112 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc",
-    "pct": 3.98
+    "pct": 4.24
    },
    {
     "symbol": "MA",
     "name": "Mastercard Inc Class A",
-    "pct": 3.71
+    "pct": 4.0
    },
    {
     "symbol": "LLY",
     "name": "Eli Lilly and Co",
-    "pct": 3.49
+    "pct": 3.56
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft Corp",
-    "pct": 3.29
+    "pct": 3.18
    },
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "pct": 2.81
+    "pct": 3.15
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "pct": 2.77
+    "pct": 3.03
    },
    {
     "symbol": "LMT",
     "name": "Lockheed Martin Corp",
-    "pct": 2.74
-   },
-   {
-    "symbol": "PLTR",
-    "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-    "pct": 2.68
-   },
-   {
-    "symbol": "APH",
-    "name": "Amphenol Corp Class A",
-    "pct": 2.44
+    "pct": 2.7
    },
    {
     "symbol": "ANET",
     "name": "Arista Networks Inc",
-    "pct": 2.3
+    "pct": 2.57
+   },
+   {
+    "symbol": "PLTR",
+    "name": "Palantir Technologies Inc Ordinary Shares - Class A",
+    "pct": 2.54
+   },
+   {
+    "symbol": "APH",
+    "name": "Amphenol Corp Class A",
+    "pct": 2.52
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "QGRW": {
   "holdings": [
    {
     "symbol": "NVDA",
     "name": "NVIDIA Corp",
-    "pct": 12.0
+    "pct": 10.1
    },
    {
     "symbol": "MSFT",
     "name": "Microsoft Corp",
-    "pct": 10.35
+    "pct": 10.08
    },
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "pct": 7.05
+    "pct": 7.89
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc Class A",
-    "pct": 6.46
+    "pct": 7.14
    },
    {
     "symbol": "META",
     "name": "Meta Platforms Inc Class A",
-    "pct": 6.18
+    "pct": 6.66
    },
    {
     "symbol": "LLY",
     "name": "Eli Lilly and Co",
-    "pct": 4.06
+    "pct": 4.15
    },
    {
-    "symbol": "AAPL",
-    "name": "Apple Inc",
-    "pct": 3.47
+    "symbol": "SPCX",
+    "name": "Space Exploration Technologies Corp Class A",
+    "pct": 3.41
    },
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "pct": 2.81
+    "pct": 2.94
    },
    {
-    "symbol": "MU",
-    "name": "Micron Technology Inc",
-    "pct": 2.47
+    "symbol": "V",
+    "name": "Visa Inc Class A",
+    "pct": 2.45
    },
    {
-    "symbol": "AMD",
-    "name": "Advanced Micro Devices Inc",
-    "pct": 2.34
+    "symbol": "MA",
+    "name": "Mastercard Inc Class A",
+    "pct": 2.08
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "QINT": {
   "holdings": [
@@ -39029,58 +39029,58 @@
  "QTEC": {
   "holdings": [
    {
-    "symbol": "AMD",
-    "name": "Advanced Micro Devices Inc",
-    "pct": 2.65
-   },
-   {
-    "symbol": "TXN",
-    "name": "Texas Instruments Inc",
-    "pct": 2.64
-   },
-   {
-    "symbol": "ADI",
-    "name": "Analog Devices Inc",
-    "pct": 2.64
+    "symbol": "APP",
+    "name": "AppLovin Corp Ordinary Shares - Class A",
+    "pct": 3.34
    },
    {
     "symbol": "NXPI",
     "name": "NXP Semiconductors NV",
-    "pct": 2.61
+    "pct": 2.92
    },
    {
-    "symbol": "SHOP",
-    "name": "Shopify Inc Registered Shs -A- Subord Vtg",
-    "pct": 2.5
-   },
-   {
-    "symbol": "CRWD",
-    "name": "CrowdStrike Holdings Inc Class A",
-    "pct": 2.49
-   },
-   {
-    "symbol": "DDOG",
-    "name": "Datadog Inc Class A",
-    "pct": 2.47
-   },
-   {
-    "symbol": "SNPS",
-    "name": "Synopsys Inc",
-    "pct": 2.46
-   },
-   {
-    "symbol": "MCHP",
-    "name": "Microchip Technology Inc",
-    "pct": 2.43
+    "symbol": "ROP",
+    "name": "Roper Technologies Inc",
+    "pct": 2.89
    },
    {
     "symbol": "AAPL",
     "name": "Apple Inc",
-    "pct": 2.43
+    "pct": 2.85
+   },
+   {
+    "symbol": "META",
+    "name": "Meta Platforms Inc Class A",
+    "pct": 2.82
+   },
+   {
+    "symbol": "TXN",
+    "name": "Texas Instruments Inc",
+    "pct": 2.78
+   },
+   {
+    "symbol": "PANW",
+    "name": "Palo Alto Networks Inc",
+    "pct": 2.69
+   },
+   {
+    "symbol": "PDD",
+    "name": "PDD Holdings Inc ADR",
+    "pct": 2.68
+   },
+   {
+    "symbol": "MPWR",
+    "name": "Monolithic Power Systems Inc",
+    "pct": 2.65
+   },
+   {
+    "symbol": "CRWD",
+    "name": "CrowdStrike Holdings Inc Class A",
+    "pct": 2.6
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "QTUM": {
   "holdings": [
@@ -39978,56 +39978,56 @@
    {
     "symbol": "ISRG",
     "name": "Intuitive Surgical Inc",
-    "pct": 2.2
+    "pct": 2.38
    },
    {
     "symbol": "PTC",
     "name": "PTC Inc",
-    "pct": 1.85
-   },
-   {
-    "symbol": "ROK",
-    "name": "Rockwell Automation Inc",
-    "pct": 1.79
+    "pct": 2.03
    },
    {
     "symbol": "6954.T",
     "name": "Fanuc Corp",
-    "pct": 1.78
-   },
-   {
-    "symbol": "NOVT",
-    "name": "Novanta Inc",
-    "pct": 1.76
+    "pct": 1.84
    },
    {
     "symbol": "EMR",
     "name": "Emerson Electric Co",
+    "pct": 1.8
+   },
+   {
+    "symbol": "ROK",
+    "name": "Rockwell Automation Inc",
+    "pct": 1.77
+   },
+   {
+    "symbol": "JBTM",
+    "name": "JBT Marel Corp",
+    "pct": 1.7
+   },
+   {
+    "symbol": "G1A.DE",
+    "name": "GEA Group AG",
+    "pct": 1.69
+   },
+   {
+    "symbol": "NDSN",
+    "name": "Nordson Corp",
     "pct": 1.67
+   },
+   {
+    "symbol": "HEXA-B.ST",
+    "name": "Hexagon AB Class B",
+    "pct": 1.64
    },
    {
     "symbol": "2317.TW",
     "name": "Hon Hai Precision Industry Co Ltd",
     "pct": 1.61
-   },
-   {
-    "symbol": "ILMN",
-    "name": "Illumina Inc",
-    "pct": 1.6
-   },
-   {
-    "symbol": "HEXA-B.ST",
-    "name": "Hexagon AB Class B",
-    "pct": 1.59
-   },
-   {
-    "symbol": "IPGP",
-    "name": "IPG Photonics Corp",
-    "pct": 1.58
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "ROCQ": {
   "holdings": [
@@ -47398,7 +47398,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-11-19"
+  "at": "2026-12-08"
  },
  "VHT": {
   "holdings": [
@@ -50481,56 +50481,56 @@
    {
     "symbol": "MU",
     "name": "Micron Technology Inc",
-    "pct": 8.74
+    "pct": 7.47
    },
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "pct": 5.71
-   },
-   {
-    "symbol": "MRVL",
-    "name": "Marvell Technology Inc",
-    "pct": 5.54
+    "pct": 5.3
    },
    {
     "symbol": "CRWD",
     "name": "CrowdStrike Holdings Inc Class A",
-    "pct": 4.73
+    "pct": 4.86
    },
    {
-    "symbol": "INTC",
-    "name": "Intel Corp",
-    "pct": 4.14
+    "symbol": "MRVL",
+    "name": "Marvell Technology Inc",
+    "pct": 4.48
    },
    {
     "symbol": "TXN",
     "name": "Texas Instruments Inc",
-    "pct": 4.0
+    "pct": 4.14
+   },
+   {
+    "symbol": "INTC",
+    "name": "Intel Corp",
+    "pct": 4.09
+   },
+   {
+    "symbol": "ANET",
+    "name": "Arista Networks Inc",
+    "pct": 3.81
    },
    {
     "symbol": "AMAT",
     "name": "Applied Materials Inc",
-    "pct": 3.59
+    "pct": 3.34
    },
    {
-    "symbol": "LRCX",
-    "name": "Lam Research Corp",
-    "pct": 3.55
+    "symbol": "AAPL",
+    "name": "Apple Inc",
+    "pct": 3.32
    },
    {
-    "symbol": "ASML",
-    "name": "ASML Holding NV ADR",
-    "pct": 3.45
-   },
-   {
-    "symbol": "TSM",
-    "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-    "pct": 3.31
+    "symbol": "CSCO",
+    "name": "Cisco Systems Inc",
+    "pct": 3.29
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-08"
  },
  "XONE": {
   "holdings": [],
