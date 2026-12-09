@@ -38,7 +38,8 @@
    "ath": false,
    "since": "2019-11-05",
    "per": 0.1,
-   "rs": 99
+   "rs": 99,
+   "psr": 0.95
   },
   {
    "ticker": "MBX",
@@ -76,7 +77,9 @@
    "ref": 72.64,
    "ath": true,
    "since": "2024-09-13",
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "NAVN",
@@ -101,7 +104,9 @@
    "ref": 30.88,
    "ath": true,
    "since": "2025-10-30",
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 9.18
   },
   {
    "ticker": "CIX",
@@ -126,7 +131,9 @@
    "ref": 51.48,
    "ath": true,
    "since": "1998-03-06",
-   "rs": 97
+   "rs": 97,
+   "per": 27.8,
+   "psr": 3.88
   },
   {
    "ticker": "PRCH",
@@ -152,7 +159,8 @@
    "ath": false,
    "since": "2020-01-13",
    "per": 298.4,
-   "rs": 98
+   "rs": 98,
+   "psr": 5.15
   },
   {
    "ticker": "UPBD",
@@ -178,7 +186,8 @@
    "ath": false,
    "since": "1995-01-25",
    "per": 16.1,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.38
   },
   {
    "ticker": "U",
@@ -203,7 +212,9 @@
    "ref": 54.26,
    "ath": false,
    "since": "2020-09-18",
-   "rs": 96
+   "rs": 96,
+   "per": null,
+   "psr": 11.03
   },
   {
    "ticker": "BATRK",
@@ -228,7 +239,9 @@
    "ref": 55.89,
    "ath": true,
    "since": "2016-04-18",
-   "rs": 84
+   "rs": 84,
+   "per": null,
+   "psr": 3.99
   },
   {
    "ticker": "GUER",
@@ -253,7 +266,9 @@
    "ref": 9.15,
    "ath": true,
    "since": "2024-08-15",
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 4.88
   },
   {
    "ticker": "BATRA",
@@ -278,7 +293,9 @@
    "ref": 60.48,
    "ath": true,
    "since": "2016-04-18",
-   "rs": 81
+   "rs": 81,
+   "per": null,
+   "psr": 0.82
   },
   {
    "ticker": "TGLS",
@@ -303,8 +320,9 @@
    "ref": 59.75,
    "ath": false,
    "since": "2012-05-10",
-   "per": 25.6,
-   "rs": 91
+   "per": 25.7,
+   "rs": 91,
+   "psr": 2.38
   },
   {
    "ticker": "AMG",
@@ -329,7 +347,9 @@
    "ref": 408.07,
    "ath": true,
    "since": "1997-11-21",
-   "rs": 87
+   "rs": 87,
+   "per": 14.4,
+   "psr": 4.37
   },
   {
    "ticker": "LILAK",
@@ -354,7 +374,9 @@
    "ref": 10.42,
    "ath": false,
    "since": "2015-06-23",
-   "rs": 95
+   "rs": 95,
+   "per": null,
+   "psr": 0.34
   },
   {
    "ticker": "ICE",
@@ -379,7 +401,9 @@
    "ref": 181.76,
    "ath": false,
    "since": "2005-11-16",
-   "rs": 80
+   "rs": 80,
+   "per": 24.6,
+   "psr": 9.43
   },
   {
    "ticker": "CHYM",
@@ -404,7 +428,9 @@
    "ref": 36.54,
    "ath": false,
    "since": "2025-06-12",
-   "rs": 94
+   "rs": 94,
+   "per": 31.7,
+   "psr": 4.93
   },
   {
    "ticker": "QNST",
@@ -429,8 +455,9 @@
    "ref": 22.29,
    "ath": false,
    "since": "2010-02-11",
-   "per": 12.7,
-   "rs": 94
+   "per": 13.9,
+   "rs": 94,
+   "psr": 0.9
   },
   {
    "ticker": "LILA",
@@ -455,7 +482,9 @@
    "ref": 10.33,
    "ath": false,
    "since": "2015-07-02",
-   "rs": 95
+   "rs": 95,
+   "per": null,
+   "psr": 0.09
   },
   {
    "ticker": "FWONA",
@@ -480,7 +509,9 @@
    "ref": 108.73,
    "ath": true,
    "since": "2013-01-10",
-   "rs": 88
+   "rs": 88,
+   "per": 105.5,
+   "psr": 0.6
   },
   {
    "ticker": "WSBK",
@@ -506,7 +537,8 @@
    "ath": true,
    "since": "2025-05-02",
    "per": 27.5,
-   "rs": 80
+   "rs": 80,
+   "psr": 4.9
   },
   {
    "ticker": "CHT",
@@ -531,7 +563,9 @@
    "ref": 50.81,
    "ath": true,
    "since": "2003-07-18",
-   "rs": 76
+   "rs": 76,
+   "per": 29.7,
+   "psr": 0.16
   },
   {
    "ticker": "MGNI",
@@ -556,7 +590,9 @@
    "ref": 31.08,
    "ath": false,
    "since": "2014-04-02",
-   "rs": 97
+   "rs": 97,
+   "per": 26.0,
+   "psr": 5.83
   },
   {
    "ticker": "LH",
@@ -581,7 +617,9 @@
    "ref": 388.33,
    "ath": true,
    "since": "1990-03-29",
-   "rs": 90
+   "rs": 90,
+   "per": 31.7,
+   "psr": 2.15
   },
   {
    "ticker": "LYV",
@@ -606,7 +644,9 @@
    "ref": 193.93,
    "ath": true,
    "since": "2005-12-21",
-   "rs": 79
+   "rs": 79,
+   "per": null,
+   "psr": 1.64
   },
   {
    "ticker": "PBA",
@@ -632,7 +672,8 @@
    "ath": true,
    "since": "2010-10-06",
    "per": 21.7,
-   "rs": 74
+   "rs": 74,
+   "psr": 3.64
   },
   {
    "ticker": "ZIM",
@@ -658,7 +699,8 @@
    "ath": false,
    "since": "2021-01-28",
    "per": 4.7,
-   "rs": 84
+   "rs": 84,
+   "psr": 0.53
   },
   {
    "ticker": "YUM",
@@ -684,7 +726,8 @@
    "ath": true,
    "since": "1997-09-17",
    "per": 13.6,
-   "rs": 74
+   "rs": 74,
+   "psr": 5.16
   },
   {
    "ticker": "APLE",
@@ -709,7 +752,9 @@
    "ref": 20.48,
    "ath": false,
    "since": "2015-05-18",
-   "rs": 93
+   "rs": 93,
+   "per": 25.7,
+   "psr": 3.27
   },
   {
    "ticker": "SPOT",
@@ -735,7 +780,8 @@
    "ath": false,
    "since": "2018-04-03",
    "per": 39.1,
-   "rs": 82
+   "rs": 82,
+   "psr": 7.08
   },
   {
    "ticker": "LLYVA",
@@ -760,7 +806,9 @@
    "ref": 113.05,
    "ath": true,
    "since": "2023-08-04",
-   "rs": 82
+   "rs": 82,
+   "per": null,
+   "psr": 6.35
   }
  ],
  "top_d1": [
@@ -794,7 +842,9 @@
    "turnover": 7757600023,
    "score": 217.69,
    "chart": true,
-   "rs": 88
+   "rs": 88,
+   "per": 105.0,
+   "psr": 3.68
   },
   {
    "ticker": "MU",
@@ -826,7 +876,9 @@
    "turnover": 36341021931,
    "score": 9.32,
    "chart": true,
-   "rs": 92
+   "rs": 92,
+   "per": 9.8,
+   "psr": 6.2
   },
   {
    "ticker": "CBRS",
@@ -857,7 +909,9 @@
    ],
    "turnover": 897552251,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 22.32
   },
   {
    "ticker": "QXO",
@@ -893,7 +947,9 @@
    ],
    "turnover": 267658213,
    "chart": true,
-   "rs": 23
+   "rs": 23,
+   "per": null,
+   "psr": 1.08
   },
   {
    "ticker": "SNPS",
@@ -935,8 +991,9 @@
    "turnover": 1988334955,
    "score": 10.75,
    "chart": true,
-   "per": 77.0,
-   "rs": 63
+   "per": 80.8,
+   "rs": 63,
+   "psr": 9.31
   },
   {
    "ticker": "MSTR",
@@ -958,7 +1015,9 @@
    "rel1m": -40.32,
    "above50": false,
    "above200": false,
-   "rs": 6
+   "rs": 6,
+   "per": null,
+   "psr": 58.12
   },
   {
    "ticker": "COIN",
@@ -980,7 +1039,9 @@
    "rel1m": -17.23,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "per": null,
+   "psr": 4.42
   },
   {
    "ticker": "NU",
@@ -1013,7 +1074,8 @@
    "score": 15.46,
    "chart": true,
    "per": 16.5,
-   "rs": 35
+   "rs": 35,
+   "psr": 5.46
   },
   {
    "ticker": "NBIS",
@@ -1035,7 +1097,9 @@
    "rel1m": -25.36,
    "above50": false,
    "above200": false,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 12.05
   },
   {
    "ticker": "FTAI",
@@ -1057,7 +1121,9 @@
    "rel1m": -1.01,
    "above50": true,
    "above200": false,
-   "rs": 43
+   "rs": 43,
+   "per": 37.9,
+   "psr": 5.65
   },
   {
    "ticker": "FN",
@@ -1088,7 +1154,9 @@
    ],
    "turnover": 202927168,
    "chart": true,
-   "rs": 15
+   "rs": 15,
+   "per": 25.4,
+   "psr": 2.34
   },
   {
    "ticker": "MDGL",
@@ -1120,7 +1188,9 @@
    "turnover": 384394007,
    "score": 18.81,
    "chart": true,
-   "rs": 40
+   "rs": 40,
+   "per": null,
+   "psr": 7.62
   },
   {
    "ticker": "HOOD",
@@ -1151,7 +1221,9 @@
    ],
    "turnover": 1773815869,
    "chart": true,
-   "rs": 16
+   "rs": 16,
+   "per": 34.1,
+   "psr": 11.61
   },
   {
    "ticker": "CRS",
@@ -1174,7 +1246,9 @@
    "above50": false,
    "above200": false,
    "score": 13.75,
-   "rs": 18
+   "rs": 18,
+   "per": 26.9,
+   "psr": 4.74
   },
   {
    "ticker": "CMG",
@@ -1197,7 +1271,9 @@
    "above50": true,
    "above200": true,
    "score": 27.29,
-   "rs": 80
+   "rs": 80,
+   "per": 38.5,
+   "psr": 4.06
   },
   {
    "ticker": "SMCI",
@@ -1220,7 +1296,8 @@
    "above50": false,
    "above200": false,
    "per": 5.0,
-   "rs": 15
+   "rs": 15,
+   "psr": 0.29
   },
   {
    "ticker": "ALAB",
@@ -1242,7 +1319,9 @@
    "rel1m": -7.52,
    "above50": false,
    "above200": false,
-   "rs": 37
+   "rs": 37,
+   "per": 76.0,
+   "psr": 21.58
   },
   {
    "ticker": "SITM",
@@ -1265,7 +1344,8 @@
    "above50": false,
    "above200": false,
    "per": 416.7,
-   "rs": 32
+   "rs": 32,
+   "psr": 18.8
   },
   {
    "ticker": "CLS",
@@ -1287,7 +1367,9 @@
    "rel1m": -5.14,
    "above50": false,
    "above200": false,
-   "rs": 10
+   "rs": 10,
+   "per": 18.9,
+   "psr": 1.4
   },
   {
    "ticker": "MOH",
@@ -1319,7 +1401,9 @@
    "turnover": 165618564,
    "score": 20.37,
    "chart": true,
-   "rs": 83
+   "rs": 83,
+   "per": null,
+   "psr": 0.27
   },
   {
    "ticker": "TDG",
@@ -1343,7 +1427,8 @@
    "above200": true,
    "score": 16.86,
    "per": 35.6,
-   "rs": 62
+   "rs": 62,
+   "psr": 6.61
   },
   {
    "ticker": "QNT",
@@ -1366,7 +1451,9 @@
    "above50": true,
    "above200": null,
    "score": 68.04,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 80.08
   },
   {
    "ticker": "WDC",
@@ -1398,7 +1485,8 @@
    "turnover": 1319484939,
    "chart": true,
    "per": 11.1,
-   "rs": 54
+   "rs": 54,
+   "psr": 8.15
   },
   {
    "ticker": "LTM",
@@ -1421,7 +1509,9 @@
    "above50": true,
    "above200": false,
    "score": 8.99,
-   "rs": 54
+   "rs": 54,
+   "per": 9.0,
+   "psr": 0.87
   },
   {
    "ticker": "RVMD",
@@ -1443,7 +1533,9 @@
    "rel1m": -3.53,
    "above50": false,
    "above200": true,
-   "rs": 93
+   "rs": 93,
+   "per": null,
+   "psr": 202.91
   },
   {
    "ticker": "UAL",
@@ -1466,7 +1558,8 @@
    "above50": false,
    "above200": false,
    "per": 9.8,
-   "rs": 60
+   "rs": 60,
+   "psr": 0.53
   },
   {
    "ticker": "CRCL",
@@ -1488,7 +1581,9 @@
    "rel1m": -23.93,
    "above50": false,
    "above200": false,
-   "rs": 7
+   "rs": 7,
+   "per": 29.4,
+   "psr": 3.82
   },
   {
    "ticker": "ARM",
@@ -1510,7 +1605,9 @@
    "rel1m": -9.64,
    "above50": false,
    "above200": false,
-   "rs": 28
+   "rs": 28,
+   "per": 185.2,
+   "psr": 31.56
   },
   {
    "ticker": "MTZ",
@@ -1541,7 +1638,9 @@
    ],
    "turnover": 291147222,
    "chart": true,
-   "rs": 14
+   "rs": 14,
+   "per": 29.5,
+   "psr": 0.84
   },
   {
    "ticker": "MRVL",
@@ -1573,7 +1672,9 @@
    "turnover": 2772838440,
    "score": 5.31,
    "chart": true,
-   "rs": 63
+   "rs": 63,
+   "per": 96.2,
+   "psr": 12.83
   },
   {
    "ticker": "BMRN",
@@ -1596,7 +1697,9 @@
    "above50": true,
    "above200": true,
    "score": 26.73,
-   "rs": 73
+   "rs": 73,
+   "per": null,
+   "psr": 3.59
   },
   {
    "ticker": "SKHY",
@@ -1619,8 +1722,9 @@
    "above50": false,
    "above200": null,
    "score": 7.2,
-   "per": 7.2,
-   "rs": null
+   "per": 7.3,
+   "rs": null,
+   "psr": 0.0
   },
   {
    "ticker": "STX",
@@ -1652,7 +1756,8 @@
    "turnover": 1397352050,
    "chart": true,
    "per": 28.2,
-   "rs": 59
+   "rs": 59,
+   "psr": 8.95
   },
   {
    "ticker": "CRWV",
@@ -1674,7 +1779,9 @@
    "rel1m": -0.3,
    "above50": false,
    "above200": false,
-   "rs": 7
+   "rs": 7,
+   "per": null,
+   "psr": 2.21
   },
   {
    "ticker": "CNC",
@@ -1696,7 +1803,9 @@
    "rel1m": -2.23,
    "above50": false,
    "above200": true,
-   "rs": 86
+   "rs": 86,
+   "per": 22.5,
+   "psr": 0.18
   },
   {
    "ticker": "VST",
@@ -1720,7 +1829,8 @@
    "above200": false,
    "score": 10.3,
    "per": 18.2,
-   "rs": 35
+   "rs": 35,
+   "psr": 2.26
   },
   {
    "ticker": "LITE",
@@ -1751,7 +1861,9 @@
    ],
    "turnover": 1893847078,
    "chart": true,
-   "rs": 34
+   "rs": 34,
+   "per": null,
+   "psr": 14.0
   },
   {
    "ticker": "AMD",
@@ -1773,7 +1885,9 @@
    "rel1m": -10.04,
    "above50": false,
    "above200": false,
-   "rs": 90
+   "rs": 90,
+   "per": 93.6,
+   "psr": 15.95
   },
   {
    "ticker": "NRG",
@@ -1806,7 +1920,8 @@
    "score": 9.63,
    "chart": true,
    "per": 17.7,
-   "rs": 22
+   "rs": 22,
+   "psr": 0.61
   },
   {
    "ticker": "MPWR",
@@ -1847,7 +1962,9 @@
    ],
    "turnover": 701045743,
    "chart": true,
-   "rs": 77
+   "rs": 77,
+   "per": 74.9,
+   "psr": 17.71
   },
   {
    "ticker": "VMC",
@@ -1880,7 +1997,8 @@
    "score": 7.64,
    "chart": true,
    "per": 34.4,
-   "rs": 67
+   "rs": 67,
+   "psr": 4.66
   },
   {
    "ticker": "GFI",
@@ -1903,7 +2021,9 @@
    "above50": true,
    "above200": false,
    "score": 15.07,
-   "rs": 43
+   "rs": 43,
+   "per": 8.1,
+   "psr": 3.12
   },
   {
    "ticker": "COHR",
@@ -1925,7 +2045,9 @@
    "rel1m": 10.78,
    "above50": false,
    "above200": false,
-   "rs": 37
+   "rs": 37,
+   "per": 49.8,
+   "psr": 6.0
   },
   {
    "ticker": "OC",
@@ -1948,7 +2070,9 @@
    "above50": true,
    "above200": true,
    "score": 27.15,
-   "rs": 77
+   "rs": 77,
+   "per": null,
+   "psr": 1.09
   },
   {
    "ticker": "MAIR",
@@ -1971,7 +2095,9 @@
    "above50": true,
    "above200": null,
    "score": 20.32,
-   "rs": null
+   "rs": null,
+   "per": 185.2,
+   "psr": 1.75
   },
   {
    "ticker": "TOL",
@@ -1994,7 +2120,8 @@
    "above50": false,
    "above200": false,
    "per": 12.6,
-   "rs": 60
+   "rs": 60,
+   "psr": 1.18
   },
   {
    "ticker": "GNRC",
@@ -2025,7 +2152,9 @@
    ],
    "turnover": 147252752,
    "chart": true,
-   "rs": 75
+   "rs": 75,
+   "per": 43.8,
+   "psr": 2.83
   },
   {
    "ticker": "SNDK",
@@ -2047,8 +2176,9 @@
    "rel1m": -11.83,
    "above50": false,
    "above200": false,
-   "per": 6.1,
-   "rs": 75
+   "per": 6.6,
+   "rs": 75,
+   "psr": 4.03
   },
   {
    "ticker": "KLAR",
@@ -2071,7 +2201,9 @@
    "above50": true,
    "above200": false,
    "score": 20.5,
-   "rs": 36
+   "rs": 36,
+   "per": null,
+   "psr": 1.39
   },
   {
    "ticker": "MTSI",
@@ -2102,7 +2234,9 @@
    ],
    "turnover": 166221690,
    "chart": true,
-   "rs": 38
+   "rs": 38,
+   "per": 53.2,
+   "psr": 13.26
   },
   {
    "ticker": "MBX",
@@ -2139,7 +2273,9 @@
    "turnover": 623021500,
    "score": 79.86,
    "chart": true,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "AVAV",
@@ -2171,7 +2307,9 @@
    "turnover": 1208446800,
    "score": 51.15,
    "chart": true,
-   "rs": 20
+   "rs": 20,
+   "per": null,
+   "psr": 3.55
   },
   {
    "ticker": "CHWY",
@@ -2213,7 +2351,9 @@
    "turnover": 1287156978,
    "score": 53.48,
    "chart": true,
-   "rs": 71
+   "rs": 71,
+   "per": 40.0,
+   "psr": 0.46
   },
   {
    "ticker": "DNTH",
@@ -2255,7 +2395,9 @@
    "turnover": 436622508,
    "score": 25.0,
    "chart": true,
-   "rs": 87
+   "rs": 87,
+   "per": null,
+   "psr": 2032.27
   },
   {
    "ticker": "NAVN",
@@ -2278,7 +2420,9 @@
    "above50": true,
    "above200": true,
    "score": 49.65,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 9.18
   },
   {
    "ticker": "MARA",
@@ -2300,7 +2444,9 @@
    "rel1m": -13.0,
    "above50": false,
    "above200": false,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 2.99
   },
   {
    "ticker": "CIFR",
@@ -2323,7 +2469,9 @@
    "above50": false,
    "above200": false,
    "score": 23.91,
-   "rs": 4
+   "rs": 4,
+   "per": null,
+   "psr": 21.87
   },
   {
    "ticker": "NRIX",
@@ -2356,7 +2504,8 @@
    "score": 13.52,
    "chart": true,
    "per": 6.7,
-   "rs": 24
+   "rs": 24,
+   "psr": 2.53
   },
   {
    "ticker": "VKTX",
@@ -2388,7 +2537,9 @@
    "turnover": 278351417,
    "score": 27.28,
    "chart": true,
-   "rs": 63
+   "rs": 63,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "CLSK",
@@ -2410,7 +2561,9 @@
    "rel1m": -19.0,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": 2.41
   },
   {
    "ticker": "FRVO",
@@ -2433,7 +2586,9 @@
    "above50": true,
    "above200": null,
    "score": 22.6,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 9571.61
   },
   {
    "ticker": "VOR",
@@ -2457,7 +2612,8 @@
    "above200": true,
    "score": 39.15,
    "per": 0.1,
-   "rs": 96
+   "rs": 96,
+   "psr": null
   },
   {
    "ticker": "KRMN",
@@ -2488,7 +2644,9 @@
    ],
    "turnover": 109741218,
    "chart": true,
-   "rs": 15
+   "rs": 15,
+   "per": 92.1,
+   "psr": 6.75
   },
   {
    "ticker": "EROC",
@@ -2519,7 +2677,9 @@
    ],
    "turnover": 33960691,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": 10.0,
+   "psr": 1.26
   },
   {
    "ticker": "USAR",
@@ -2541,7 +2701,9 @@
    "rel1m": -15.43,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": 164.16
   },
   {
    "ticker": "PURR",
@@ -2564,7 +2726,8 @@
    "above50": false,
    "above200": false,
    "per": 3.3,
-   "rs": 79
+   "rs": 79,
+   "psr": 100.42
   },
   {
    "ticker": "VAC",
@@ -2601,7 +2764,9 @@
    "turnover": 136021711,
    "score": 17.94,
    "chart": true,
-   "rs": 94
+   "rs": 94,
+   "per": null,
+   "psr": 1.18
   },
   {
    "ticker": "OMER",
@@ -2638,7 +2803,8 @@
    "turnover": 16322843,
    "chart": true,
    "per": 18.3,
-   "rs": 74
+   "rs": 74,
+   "psr": 15.25
   },
   {
    "ticker": "KRSA",
@@ -2669,7 +2835,9 @@
    ],
    "turnover": 14598214,
    "chart": true,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "RIOT",
@@ -2700,7 +2868,9 @@
    ],
    "turnover": 338114164,
    "chart": true,
-   "rs": 56
+   "rs": 56,
+   "per": null,
+   "psr": 10.48
   },
   {
    "ticker": "CNR",
@@ -2722,7 +2892,9 @@
    "rel1m": -1.6,
    "above50": false,
    "above200": false,
-   "rs": 26
+   "rs": 26,
+   "per": 49.5,
+   "psr": 0.86
   },
   {
    "ticker": "GPCR",
@@ -2753,7 +2925,9 @@
    ],
    "turnover": 26650732,
    "chart": true,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "AGLT",
@@ -2785,7 +2959,9 @@
    "turnover": 27514317,
    "score": 31.81,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 5125.44
   },
   {
    "ticker": "PL",
@@ -2807,7 +2983,9 @@
    "rel1m": -13.88,
    "above50": false,
    "above200": false,
-   "rs": 10
+   "rs": 10,
+   "per": null,
+   "psr": 10.63
   },
   {
    "ticker": "LUMN",
@@ -2839,7 +3017,9 @@
    "turnover": 117636948,
    "score": 27.33,
    "chart": true,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 0.42
   },
   {
    "ticker": "HUT",
@@ -2861,7 +3041,9 @@
    "rel1m": 13.46,
    "above50": false,
    "above200": false,
-   "rs": 40
+   "rs": 40,
+   "per": null,
+   "psr": 24.55
   },
   {
    "ticker": "GLXY",
@@ -2883,7 +3065,9 @@
    "rel1m": -21.77,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": 0.05
   },
   {
    "ticker": "XXI",
@@ -2905,7 +3089,9 @@
    "rel1m": -28.09,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "FPS",
@@ -2937,7 +3123,9 @@
    "turnover": 201155216,
    "score": 4.35,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": 47.0,
+   "psr": 3.83
   },
   {
    "ticker": "AMC",
@@ -2960,7 +3148,9 @@
    "above50": true,
    "above200": true,
    "score": 30.6,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 0.56
   },
   {
    "ticker": "RUM",
@@ -2982,7 +3172,9 @@
    "rel1m": -10.11,
    "above50": false,
    "above200": false,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 6.38
   },
   {
    "ticker": "ULCC",
@@ -3014,7 +3206,9 @@
    "turnover": 26339190,
    "score": 5.45,
    "chart": true,
-   "rs": 96
+   "rs": 96,
+   "per": null,
+   "psr": 0.42
   },
   {
    "ticker": "HUBG",
@@ -3036,7 +3230,9 @@
    "rel1m": -5.97,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "per": 13.4,
+   "psr": 0.36
   },
   {
    "ticker": "BULL",
@@ -3058,7 +3254,9 @@
    "rel1m": -15.24,
    "above50": false,
    "above200": false,
-   "rs": 6
+   "rs": 6,
+   "per": 56.9,
+   "psr": 2.61
   },
   {
    "ticker": "RLAY",
@@ -3094,7 +3292,9 @@
    ],
    "turnover": 73695954,
    "chart": true,
-   "rs": 94
+   "rs": 94,
+   "per": null,
+   "psr": 410.54
   },
   {
    "ticker": "AEHR",
@@ -3116,7 +3316,9 @@
    "rel1m": -18.17,
    "above50": false,
    "above200": false,
-   "rs": 36
+   "rs": 36,
+   "per": null,
+   "psr": 33.73
   },
   {
    "ticker": "ASST",
@@ -3138,7 +3340,9 @@
    "rel1m": -47.11,
    "above50": false,
    "above200": false,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 130.41
   },
   {
    "ticker": "KMT",
@@ -3170,7 +3374,9 @@
    "turnover": 62352221,
    "score": 5.19,
    "chart": true,
-   "rs": 17
+   "rs": 17,
+   "per": 3.1,
+   "psr": 0.69
   },
   {
    "ticker": "KTOS",
@@ -3201,7 +3407,9 @@
    ],
    "turnover": 158681438,
    "chart": true,
-   "rs": 7
+   "rs": 7,
+   "per": 273.0,
+   "psr": 3.75
   },
   {
    "ticker": "UAA",
@@ -3237,7 +3445,9 @@
    ],
    "turnover": 53104573,
    "chart": true,
-   "rs": 41
+   "rs": 41,
+   "per": null,
+   "psr": 0.19
   },
   {
    "ticker": "MXL",
@@ -3259,7 +3469,9 @@
    "rel1m": -15.83,
    "above50": false,
    "above200": false,
-   "rs": 90
+   "rs": 90,
+   "per": null,
+   "psr": 6.19
   },
   {
    "ticker": "XNCR",
@@ -3290,7 +3502,9 @@
    ],
    "turnover": 44930668,
    "chart": true,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 15.02
   },
   {
    "ticker": "ALGT",
@@ -3321,7 +3535,9 @@
    ],
    "turnover": 64973064,
    "chart": true,
-   "rs": 72
+   "rs": 72,
+   "per": 34.2,
+   "psr": 0.74
   },
   {
    "ticker": "BEAM",
@@ -3353,7 +3569,9 @@
    "turnover": 48362361,
    "score": 21.1,
    "chart": true,
-   "rs": 72
+   "rs": 72,
+   "per": null,
+   "psr": 20.81
   },
   {
    "ticker": "BMNR",
@@ -3375,7 +3593,9 @@
    "rel1m": -28.97,
    "above50": false,
    "above200": false,
-   "rs": 7
+   "rs": 7,
+   "per": null,
+   "psr": 62.74
   },
   {
    "ticker": "TSAT",
@@ -3398,7 +3618,9 @@
    "above50": true,
    "above200": true,
    "score": 15.62,
-   "rs": 83
+   "rs": 83,
+   "per": null,
+   "psr": 2.16
   },
   {
    "ticker": "IREN",
@@ -3420,7 +3642,9 @@
    "rel1m": -29.39,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 8.73
   },
   {
    "ticker": "QUBT",
@@ -3442,7 +3666,9 @@
    "rel1m": -10.57,
    "above50": false,
    "above200": false,
-   "rs": 12
+   "rs": 12,
+   "per": null,
+   "psr": 67.46
   },
   {
    "ticker": "IOND",
@@ -3473,7 +3699,9 @@
    ],
    "turnover": 40216401,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 15.09
   },
   {
    "ticker": "AMPX",
@@ -3504,7 +3732,9 @@
    ],
    "turnover": 40960914,
    "chart": true,
-   "rs": 9
+   "rs": 9,
+   "per": null,
+   "psr": 8.47
   },
   {
    "ticker": "XHG",
@@ -3537,7 +3767,8 @@
    "score": 276.23,
    "chart": true,
    "per": 0.1,
-   "rs": 99
+   "rs": 99,
+   "psr": 0.95
   },
   {
    "ticker": "NUS",
@@ -3574,7 +3805,9 @@
    "turnover": 86382195,
    "score": 58.33,
    "chart": true,
-   "rs": 29
+   "rs": 29,
+   "per": null,
+   "psr": 0.19
   },
   {
    "ticker": "PPIH",
@@ -3617,7 +3850,8 @@
    "score": 36.11,
    "chart": true,
    "per": 17.7,
-   "rs": 77
+   "rs": 77,
+   "psr": 1.2
   },
   {
    "ticker": "TROO",
@@ -3648,7 +3882,9 @@
    ],
    "turnover": 4055903,
    "chart": true,
-   "rs": 46
+   "rs": 46,
+   "per": null,
+   "psr": 21.43
   },
   {
    "ticker": "GALT",
@@ -3679,7 +3915,9 @@
    ],
    "turnover": 852173,
    "chart": true,
-   "rs": 30
+   "rs": 30,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "BYND",
@@ -3702,7 +3940,9 @@
    "above50": true,
    "above200": false,
    "score": 91.15,
-   "rs": 7
+   "rs": 7,
+   "per": 0.6,
+   "psr": 0.59
   },
   {
    "ticker": "BTDR",
@@ -3724,7 +3964,9 @@
    "rel1m": -40.01,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 0.89
   },
   {
    "ticker": "SIF",
@@ -3762,7 +4004,8 @@
    "score": 57.37,
    "chart": true,
    "per": 32.6,
-   "rs": 93
+   "rs": 93,
+   "psr": null
   },
   {
    "ticker": "SUJA",
@@ -3793,7 +4036,9 @@
    ],
    "turnover": 2148725,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 0.42
   },
   {
    "ticker": "PCT",
@@ -3816,7 +4061,9 @@
    "above50": false,
    "above200": false,
    "score": 40.04,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 32.76
   },
   {
    "ticker": "IQ",
@@ -3838,7 +4085,9 @@
    "rel1m": -42.02,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": 0.01
   },
   {
    "ticker": "OPTU",
@@ -3870,7 +4119,9 @@
    "turnover": 9167856,
    "score": 15.62,
    "chart": true,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 0.03
   },
   {
    "ticker": "MPLT",
@@ -3892,7 +4143,9 @@
    "rel1m": -2.18,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "CSIQ",
@@ -3914,7 +4167,9 @@
    "rel1m": -60.64,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 0.05
   },
   {
    "ticker": "LDI",
@@ -3936,7 +4191,9 @@
    "rel1m": -15.32,
    "above50": false,
    "above200": false,
-   "rs": 2
+   "rs": 2,
+   "per": null,
+   "psr": 0.09
   },
   {
    "ticker": "CDNL",
@@ -3958,7 +4215,9 @@
    "rel1m": -58.51,
    "above50": false,
    "above200": false,
-   "rs": null
+   "rs": null,
+   "per": 6.3,
+   "psr": 0.17
   },
   {
    "ticker": "IMSR",
@@ -3989,7 +4248,9 @@
    ],
    "turnover": 7170986,
    "chart": true,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "TDUP",
@@ -4011,7 +4272,9 @@
    "rel1m": 2.03,
    "above50": false,
    "above200": false,
-   "rs": 2
+   "rs": 2,
+   "per": null,
+   "psr": 0.44
   },
   {
    "ticker": "OPAL",
@@ -4042,7 +4305,9 @@
    ],
    "turnover": 513359,
    "chart": true,
-   "rs": 6
+   "rs": 6,
+   "per": null,
+   "psr": 0.1
   },
   {
    "ticker": "FISN",
@@ -4065,7 +4330,9 @@
    "above50": true,
    "above200": null,
    "score": 45.0,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "XRX",
@@ -4087,7 +4354,9 @@
    "rel1m": -18.35,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 0.01
   },
   {
    "ticker": "XTND",
@@ -4110,7 +4379,9 @@
    "above50": true,
    "above200": null,
    "score": 224.28,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 20.83
   },
   {
    "ticker": "PLBY",
@@ -4148,7 +4419,8 @@
    "score": 22.29,
    "chart": true,
    "per": 68.0,
-   "rs": 41
+   "rs": 41,
+   "psr": 1.25
   },
   {
    "ticker": "NVA",
@@ -4170,7 +4442,9 @@
    "rel1m": -24.19,
    "above50": false,
    "above200": false,
-   "rs": 4
+   "rs": 4,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "DTIL",
@@ -4206,7 +4480,9 @@
    ],
    "turnover": 3037584,
    "chart": true,
-   "rs": 91
+   "rs": 91,
+   "per": 33.1,
+   "psr": 7.02
   },
   {
    "ticker": "RNAC",
@@ -4228,7 +4504,9 @@
    "rel1m": -9.81,
    "above50": false,
    "above200": false,
-   "rs": 20
+   "rs": 20,
+   "per": null,
+   "psr": 186.97
   },
   {
    "ticker": "AIRJ",
@@ -4250,7 +4528,9 @@
    "rel1m": -38.38,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "HIVE",
@@ -4272,7 +4552,9 @@
    "rel1m": -18.23,
    "above50": false,
    "above200": false,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 1.19
   },
   {
    "ticker": "RPGL",
@@ -4295,8 +4577,9 @@
    "above50": true,
    "above200": false,
    "score": 188.97,
-   "per": 0.0,
-   "rs": 3
+   "per": 0.1,
+   "rs": 3,
+   "psr": 27.05
   },
   {
    "ticker": "INDI",
@@ -4318,7 +4601,9 @@
    "rel1m": -18.41,
    "above50": false,
    "above200": false,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 1.59
   },
   {
    "ticker": "PSQL",
@@ -4341,7 +4626,9 @@
    "above50": false,
    "above200": false,
    "score": 20.35,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 39.9
   },
   {
    "ticker": "PSFE",
@@ -4363,7 +4650,9 @@
    "rel1m": -55.65,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "per": null,
+   "psr": 0.08
   },
   {
    "ticker": "ABTC",
@@ -4385,7 +4674,9 @@
    "rel1m": 7.83,
    "above50": false,
    "above200": false,
-   "rs": 4
+   "rs": 4,
+   "per": null,
+   "psr": 0.55
   },
   {
    "ticker": "METCB",
@@ -4407,7 +4698,9 @@
    "rel1m": -20.76,
    "above50": false,
    "above200": false,
-   "rs": 2
+   "rs": 2,
+   "per": null,
+   "psr": 0.07
   },
   {
    "ticker": "CMPX",
@@ -4429,7 +4722,9 @@
    "rel1m": -8.68,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "USDE",
@@ -4460,7 +4755,9 @@
    ],
    "turnover": 4380747,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "ENHA",
@@ -4491,7 +4788,9 @@
    ],
    "turnover": 233434,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 4.56
   },
   {
    "ticker": "LCID",
@@ -4513,7 +4812,9 @@
    "rel1m": -24.75,
    "above50": false,
    "above200": false,
-   "rs": 4
+   "rs": 4,
+   "per": null,
+   "psr": 0.65
   },
   {
    "ticker": "YB",
@@ -4546,7 +4847,8 @@
    "score": 38.16,
    "chart": true,
    "per": 2.8,
-   "rs": 19
+   "rs": 19,
+   "psr": 0.08
   },
   {
    "ticker": "VRA",
@@ -4568,7 +4870,9 @@
    "rel1m": -30.42,
    "above50": false,
    "above200": true,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 0.55
   },
   {
    "ticker": "NANO",
@@ -4590,7 +4894,9 @@
    "rel1m": -20.37,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 88.91
   },
   {
    "ticker": "PUSA",
@@ -4622,7 +4928,9 @@
    "turnover": 4493056,
    "score": 51.94,
    "chart": true,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 39.77
   },
   {
    "ticker": "GTE",
@@ -4654,7 +4962,9 @@
    "turnover": 8802921,
    "score": 20.83,
    "chart": true,
-   "rs": 88
+   "rs": 88,
+   "per": null,
+   "psr": 0.55
   },
   {
    "ticker": "KLXE",
@@ -4676,7 +4986,9 @@
    "rel1m": -1.54,
    "above50": false,
    "above200": false,
-   "rs": 7
+   "rs": 7,
+   "per": null,
+   "psr": 0.17
   },
   {
    "ticker": "ZNTL",
@@ -4698,7 +5010,9 @@
    "rel1m": -10.5,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "AHG",
@@ -4735,7 +5049,9 @@
    "turnover": 17455,
    "score": 15.21,
    "chart": true,
-   "rs": 79
+   "rs": 79,
+   "per": null,
+   "psr": 79.03
   },
   {
    "ticker": "STIM",
@@ -4766,7 +5082,9 @@
    ],
    "turnover": 2909368,
    "chart": true,
-   "rs": 46
+   "rs": 46,
+   "per": null,
+   "psr": 0.97
   },
   {
    "ticker": "OKUR",
@@ -4797,7 +5115,9 @@
    ],
    "turnover": 583950,
    "chart": true,
-   "rs": 28
+   "rs": 28,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "SPRY",
@@ -4829,7 +5149,9 @@
    "turnover": 4923777,
    "score": 42.88,
    "chart": true,
-   "rs": 7
+   "rs": 7,
+   "per": null,
+   "psr": 3.18
   },
   {
    "ticker": "AIBZ",
@@ -4851,7 +5173,9 @@
    "rel1m": -4.57,
    "above50": false,
    "above200": null,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 4.53
   },
   {
    "ticker": "MOG-A",
@@ -4872,7 +5196,10 @@
    "above50": false,
    "above200": false,
    "score": 4.82,
-   "rs": 62
+   "rs": 62,
+   "mcap": 9741620109.34,
+   "per": 26.2,
+   "psr": 2.15
   },
   {
    "ticker": "PFBC",
@@ -4893,7 +5220,9 @@
    "above50": false,
    "above200": false,
    "per": 8.6,
-   "rs": 40
+   "rs": 40,
+   "mcap": 1106175245.72,
+   "psr": 3.9
   },
   {
    "ticker": "BF-B",
@@ -4913,7 +5242,10 @@
    "rel1m": -0.81,
    "above50": true,
    "above200": true,
-   "rs": 66
+   "rs": 66,
+   "mcap": 8842175017.199999,
+   "per": 19.6,
+   "psr": 2.27
   },
   {
    "ticker": "IBOC",
@@ -4933,7 +5265,10 @@
    "rel1m": -7.65,
    "above50": false,
    "above200": false,
-   "rs": 28
+   "rs": 28,
+   "mcap": 3894216488.24,
+   "per": 9.3,
+   "psr": 4.59
   },
   {
    "ticker": "CFR",
@@ -4953,7 +5288,10 @@
    "rel1m": -12.56,
    "above50": false,
    "above200": false,
-   "rs": 37
+   "rs": 37,
+   "mcap": 8673561432.25,
+   "per": 12.7,
+   "psr": 3.78
   }
  ],
  "top_w1": [
@@ -5178,7 +5516,7 @@
    "above200": true,
    "score": 66.39,
    "rs": 97,
-   "per": 772.7,
+   "per": 790.9,
    "psr": 30.77
   },
   {
@@ -5326,7 +5664,7 @@
    "rel1m": -15.89,
    "above50": false,
    "above200": false,
-   "per": 6.1,
+   "per": 6.6,
    "rs": 75,
    "psr": 4.03
   },
@@ -5476,7 +5814,7 @@
    "above50": true,
    "above200": true,
    "score": 55.34,
-   "per": 42.4,
+   "per": 42.8,
    "rs": 86,
    "psr": 12.85
   },
@@ -5600,7 +5938,7 @@
    "above50": true,
    "above200": true,
    "score": 44.27,
-   "per": 35.1,
+   "per": 35.6,
    "rs": 74,
    "psr": 2.73
   },
@@ -5700,7 +6038,7 @@
    "above200": true,
    "score": 30.7,
    "rs": 70,
-   "per": 58.1,
+   "per": 59.3,
    "psr": 2.65
   },
   {
@@ -5947,7 +6285,7 @@
    "above50": true,
    "above200": true,
    "score": 25.85,
-   "per": 27.7,
+   "per": 27.6,
    "rs": 85,
    "psr": 3.68
   },
@@ -5981,7 +6319,7 @@
    "turnover": 265612778,
    "score": 23.06,
    "chart": true,
-   "per": 47.4,
+   "per": 47.2,
    "rs": 72,
    "psr": 2.65
   },
@@ -6006,7 +6344,7 @@
    "above50": true,
    "above200": true,
    "score": 35.77,
-   "per": 43.3,
+   "per": 45.7,
    "rs": 97,
    "psr": 5.1
   },
@@ -6057,7 +6395,7 @@
    "above200": true,
    "score": 16.47,
    "rs": 94,
-   "per": 127.3,
+   "per": 122.2,
    "psr": 7.87
   },
   {
@@ -6080,7 +6418,7 @@
    "rel1m": -2.42,
    "above50": false,
    "above200": null,
-   "per": 7.2,
+   "per": 7.3,
    "rs": null,
    "psr": 0.0
   },
@@ -6181,7 +6519,7 @@
    "above200": true,
    "score": 34.75,
    "rs": 97,
-   "per": 93.1,
+   "per": 137.6,
    "psr": 12.08
   },
   {
@@ -6280,7 +6618,7 @@
    "above50": false,
    "above200": true,
    "rs": 99,
-   "per": 19.6,
+   "per": 21.7,
    "psr": 5.54
   },
   {
@@ -6783,7 +7121,7 @@
    "above50": true,
    "above200": true,
    "score": 43.55,
-   "per": 88.8,
+   "per": 92.1,
    "rs": 97,
    "psr": 2.16
   },
@@ -6995,7 +7333,7 @@
    "above50": true,
    "above200": true,
    "score": 42.48,
-   "per": 394.9,
+   "per": 431.6,
    "rs": 98,
    "psr": 5.49
   },
@@ -7120,7 +7458,7 @@
    "above200": true,
    "score": 38.87,
    "rs": 97,
-   "per": 37.3,
+   "per": 40.6,
    "psr": 11.8
   },
   {
@@ -7144,7 +7482,7 @@
    "above50": true,
    "above200": true,
    "score": 49.32,
-   "per": 75.7,
+   "per": 79.0,
    "rs": 73,
    "psr": 5.39
   },
@@ -7415,7 +7753,7 @@
    "above200": true,
    "score": 50.11,
    "rs": 90,
-   "per": 19.8,
+   "per": 20.3,
    "psr": 1.08
   },
   {
@@ -7465,7 +7803,7 @@
    "above200": false,
    "score": 19.41,
    "rs": 15,
-   "per": 37.7,
+   "per": 38.0,
    "psr": 0.5
   },
   {
@@ -8188,7 +8526,7 @@
    "above200": false,
    "score": 50.34,
    "rs": 8,
-   "per": 1.3,
+   "per": 1.5,
    "psr": 491.22
   },
   {
@@ -8926,7 +9264,9 @@
    "turnover": 7757600023,
    "score": 217.69,
    "chart": true,
-   "rs": 88
+   "rs": 88,
+   "per": 105.0,
+   "psr": 3.68
   },
   {
    "ticker": "NTSK",
@@ -8949,7 +9289,9 @@
    "above50": true,
    "above200": true,
    "score": 79.67,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 12.46
   },
   {
    "ticker": "CHTR",
@@ -8972,7 +9314,9 @@
    "above50": true,
    "above200": true,
    "score": 75.57,
-   "rs": 71
+   "rs": 71,
+   "per": 16.7,
+   "psr": 0.37
   },
   {
    "ticker": "FTNT",
@@ -8995,7 +9339,9 @@
    "above50": true,
    "above200": true,
    "score": 68.27,
-   "rs": 94
+   "rs": 94,
+   "per": 58.3,
+   "psr": 16.62
   },
   {
    "ticker": "QNT",
@@ -9018,7 +9364,9 @@
    "above50": true,
    "above200": null,
    "score": 68.04,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 80.08
   },
   {
    "ticker": "S",
@@ -9041,7 +9389,9 @@
    "above50": true,
    "above200": true,
    "score": 67.61,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 9.45
   },
   {
    "ticker": "AKAM",
@@ -9064,7 +9414,9 @@
    "above50": true,
    "above200": true,
    "score": 67.36,
-   "rs": 66
+   "rs": 66,
+   "per": 42.3,
+   "psr": 3.58
   },
   {
    "ticker": "RBLX",
@@ -9087,7 +9439,9 @@
    "above50": true,
    "above200": true,
    "score": 62.36,
-   "rs": 89
+   "rs": 89,
+   "per": null,
+   "psr": 7.97
   },
   {
    "ticker": "AXON",
@@ -9110,7 +9464,9 @@
    "above50": true,
    "above200": false,
    "score": 56.49,
-   "rs": 25
+   "rs": 25,
+   "per": 136.2,
+   "psr": 9.77
   },
   {
    "ticker": "PANW",
@@ -9133,8 +9489,9 @@
    "above50": true,
    "above200": true,
    "score": 56.25,
-   "per": 772.7,
-   "rs": 97
+   "per": 790.9,
+   "rs": 97,
+   "psr": 30.77
   },
   {
    "ticker": "FFIV",
@@ -9157,7 +9514,9 @@
    "above50": true,
    "above200": true,
    "score": 53.07,
-   "rs": 80
+   "rs": 80,
+   "per": 31.6,
+   "psr": 6.6
   },
   {
    "ticker": "BAH",
@@ -9180,7 +9539,9 @@
    "above50": true,
    "above200": true,
    "score": 52.34,
-   "rs": 90
+   "rs": 90,
+   "per": 15.9,
+   "psr": 1.11
   },
   {
    "ticker": "INSM",
@@ -9203,7 +9564,9 @@
    "above50": true,
    "above200": true,
    "score": 52.26,
-   "rs": 88
+   "rs": 88,
+   "per": null,
+   "psr": 24.62
   },
   {
    "ticker": "ZS",
@@ -9226,7 +9589,9 @@
    "above50": true,
    "above200": true,
    "score": 47.82,
-   "rs": 96
+   "rs": 96,
+   "per": null,
+   "psr": 13.87
   },
   {
    "ticker": "CSCO",
@@ -9249,7 +9614,9 @@
    "above50": true,
    "above200": true,
    "score": 46.88,
-   "rs": 85
+   "rs": 85,
+   "per": 29.1,
+   "psr": 6.44
   },
   {
    "ticker": "LSCC",
@@ -9272,7 +9639,9 @@
    "above50": true,
    "above200": true,
    "score": 42.59,
-   "rs": 90
+   "rs": 90,
+   "per": 480.1,
+   "psr": 25.33
   },
   {
    "ticker": "BIIB",
@@ -9295,7 +9664,9 @@
    "above50": true,
    "above200": true,
    "score": 40.71,
-   "rs": 94
+   "rs": 94,
+   "per": 130.5,
+   "psr": 4.33
   },
   {
    "ticker": "CHKP",
@@ -9318,7 +9689,9 @@
    "above50": true,
    "above200": true,
    "score": 35.39,
-   "rs": 82
+   "rs": 82,
+   "per": 21.1,
+   "psr": 6.5
   },
   {
    "ticker": "ARGX",
@@ -9341,7 +9714,9 @@
    "above50": true,
    "above200": true,
    "score": 33.61,
-   "rs": 89
+   "rs": 89,
+   "per": 41.1,
+   "psr": 12.63
   },
   {
    "ticker": "IBM",
@@ -9364,7 +9739,9 @@
    "above50": true,
    "above200": true,
    "score": 33.27,
-   "rs": 69
+   "rs": 69,
+   "per": 24.2,
+   "psr": 3.84
   },
   {
    "ticker": "NET",
@@ -9387,7 +9764,9 @@
    "above50": true,
    "above200": true,
    "score": 30.76,
-   "rs": 92
+   "rs": 92,
+   "per": null,
+   "psr": 45.68
   },
   {
    "ticker": "ACM",
@@ -9410,7 +9789,9 @@
    "above50": true,
    "above200": true,
    "score": 30.06,
-   "rs": 74
+   "rs": 74,
+   "per": 30.2,
+   "psr": 0.73
   },
   {
    "ticker": "ALNY",
@@ -9433,7 +9814,9 @@
    "above50": false,
    "above200": false,
    "score": 29.49,
-   "rs": 9
+   "rs": 9,
+   "per": 9.1,
+   "psr": 4.8
   },
   {
    "ticker": "CACI",
@@ -9456,7 +9839,9 @@
    "above50": true,
    "above200": true,
    "score": 28.37,
-   "rs": 83
+   "rs": 83,
+   "per": 28.7,
+   "psr": 1.62
   },
   {
    "ticker": "CMG",
@@ -9479,7 +9864,9 @@
    "above50": true,
    "above200": true,
    "score": 27.29,
-   "rs": 80
+   "rs": 80,
+   "per": 38.5,
+   "psr": 4.06
   },
   {
    "ticker": "OC",
@@ -9502,7 +9889,9 @@
    "above50": true,
    "above200": true,
    "score": 27.15,
-   "rs": 77
+   "rs": 77,
+   "per": null,
+   "psr": 1.09
   },
   {
    "ticker": "KRYS",
@@ -9525,7 +9914,9 @@
    "above50": true,
    "above200": true,
    "score": 27.04,
-   "rs": 83
+   "rs": 83,
+   "per": 49.0,
+   "psr": 22.75
   },
   {
    "ticker": "PKX",
@@ -9548,8 +9939,9 @@
    "above50": true,
    "above200": false,
    "score": 26.8,
-   "per": 18.7,
-   "rs": 38
+   "per": 20.0,
+   "rs": 38,
+   "psr": 0.0
   },
   {
    "ticker": "BMRN",
@@ -9572,7 +9964,9 @@
    "above50": true,
    "above200": true,
    "score": 26.73,
-   "rs": 73
+   "rs": 73,
+   "per": null,
+   "psr": 3.59
   },
   {
    "ticker": "VIK",
@@ -9596,7 +9990,8 @@
    "above200": true,
    "score": 26.43,
    "per": 34.4,
-   "rs": 88
+   "rs": 88,
+   "psr": 4.54
   },
   {
    "ticker": "BIP",
@@ -9619,7 +10014,9 @@
    "above50": true,
    "above200": true,
    "score": 26.29,
-   "rs": 84
+   "rs": 84,
+   "per": 335.4,
+   "psr": 1.45
   },
   {
    "ticker": "ATI",
@@ -9642,7 +10039,9 @@
    "above50": true,
    "above200": true,
    "score": 26.1,
-   "rs": 89
+   "rs": 89,
+   "per": 50.6,
+   "psr": 5.48
   },
   {
    "ticker": "SAIL",
@@ -9665,7 +10064,9 @@
    "above50": true,
    "above200": true,
    "score": 25.96,
-   "rs": 91
+   "rs": 91,
+   "per": null,
+   "psr": 12.87
   },
   {
    "ticker": "REGN",
@@ -9688,8 +10089,9 @@
    "above50": true,
    "above200": true,
    "score": 25.5,
-   "per": 22.7,
-   "rs": 93
+   "per": 23.3,
+   "rs": 93,
+   "psr": 6.33
   },
   {
    "ticker": "CHYM",
@@ -9712,7 +10114,9 @@
    "above50": true,
    "above200": true,
    "score": 24.17,
-   "rs": 94
+   "rs": 94,
+   "per": 31.7,
+   "psr": 4.93
   },
   {
    "ticker": "CMCSA",
@@ -9735,7 +10139,9 @@
    "above50": true,
    "above200": true,
    "score": 24.09,
-   "rs": 61
+   "rs": 61,
+   "per": 8.6,
+   "psr": 0.78
   },
   {
    "ticker": "CDW",
@@ -9758,7 +10164,9 @@
    "above50": true,
    "above200": true,
    "score": 23.36,
-   "rs": 90
+   "rs": 90,
+   "per": 21.4,
+   "psr": 0.93
   },
   {
    "ticker": "BBIO",
@@ -9781,7 +10189,9 @@
    "above50": true,
    "above200": true,
    "score": 23.28,
-   "rs": 84
+   "rs": 84,
+   "per": null,
+   "psr": 18.51
   },
   {
    "ticker": "OKTA",
@@ -9804,8 +10214,9 @@
    "above50": true,
    "above200": true,
    "score": 22.41,
-   "per": 93.1,
-   "rs": 97
+   "per": 137.6,
+   "rs": 97,
+   "psr": 12.08
   },
   {
    "ticker": "PAYC",
@@ -9829,7 +10240,8 @@
    "above200": true,
    "score": 22.08,
    "per": 24.2,
-   "rs": 95
+   "rs": 95,
+   "psr": 5.37
   },
   {
    "ticker": "SOLS",
@@ -9852,8 +10264,9 @@
    "above50": true,
    "above200": true,
    "score": 21.99,
-   "per": 35.1,
-   "rs": 74
+   "per": 35.6,
+   "rs": 74,
+   "psr": 2.73
   },
   {
    "ticker": "TTWO",
@@ -9876,7 +10289,9 @@
    "above50": true,
    "above200": true,
    "score": 21.86,
-   "rs": 67
+   "rs": 67,
+   "per": null,
+   "psr": 7.02
   },
   {
    "ticker": "DPZ",
@@ -9899,7 +10314,9 @@
    "above50": true,
    "above200": true,
    "score": 21.81,
-   "rs": 63
+   "rs": 63,
+   "per": 20.4,
+   "psr": 2.4
   },
   {
    "ticker": "TRGP",
@@ -9922,8 +10339,9 @@
    "above50": true,
    "above200": true,
    "score": 21.71,
-   "per": 27.7,
-   "rs": 85
+   "per": 27.6,
+   "rs": 85,
+   "psr": 3.68
   },
   {
    "ticker": "CHRW",
@@ -9946,7 +10364,9 @@
    "above50": true,
    "above200": false,
    "score": 20.96,
-   "rs": 34
+   "rs": 34,
+   "per": 26.7,
+   "psr": 0.93
   },
   {
    "ticker": "KLAR",
@@ -9969,7 +10389,9 @@
    "above50": true,
    "above200": false,
    "score": 20.5,
-   "rs": 36
+   "rs": 36,
+   "per": null,
+   "psr": 1.39
   },
   {
    "ticker": "MOH",
@@ -10001,7 +10423,9 @@
    "turnover": 165618564,
    "score": 20.37,
    "chart": true,
-   "rs": 83
+   "rs": 83,
+   "per": null,
+   "psr": 0.27
   },
   {
    "ticker": "MAIR",
@@ -10024,7 +10448,9 @@
    "above50": true,
    "above200": null,
    "score": 20.32,
-   "rs": null
+   "rs": null,
+   "per": 185.2,
+   "psr": 1.75
   },
   {
    "ticker": "XPO",
@@ -10047,8 +10473,9 @@
    "above50": true,
    "above200": true,
    "score": 20.13,
-   "per": 47.4,
-   "rs": 72
+   "per": 47.2,
+   "rs": 72,
+   "psr": 2.65
   },
   {
    "ticker": "ENLT",
@@ -10071,7 +10498,9 @@
    "above50": true,
    "above200": false,
    "score": 20.12,
-   "rs": 79
+   "rs": 79,
+   "per": 115.6,
+   "psr": 17.11
   },
   {
    "ticker": "SLS",
@@ -10094,7 +10523,9 @@
    "above50": true,
    "above200": true,
    "score": 116.86,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "BRBR",
@@ -10117,7 +10548,9 @@
    "above50": true,
    "above200": true,
    "score": 87.18,
-   "rs": 92
+   "rs": 92,
+   "per": 13.6,
+   "psr": 0.82
   },
   {
    "ticker": "MBX",
@@ -10154,7 +10587,9 @@
    "turnover": 623021500,
    "score": 79.86,
    "chart": true,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "CRTO",
@@ -10177,7 +10612,9 @@
    "above50": true,
    "above200": true,
    "score": 78.48,
-   "rs": 90
+   "rs": 90,
+   "per": 18.1,
+   "psr": 0.68
   },
   {
    "ticker": "MAAS",
@@ -10200,7 +10637,9 @@
    "above50": true,
    "above200": true,
    "score": 69.08,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 33.49
   },
   {
    "ticker": "BRVE",
@@ -10223,7 +10662,9 @@
    "above50": true,
    "above200": null,
    "score": 61.76,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "CTY",
@@ -10246,7 +10687,9 @@
    "above50": null,
    "above200": null,
    "score": 57.13,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 104.22
   },
   {
    "ticker": "AAON",
@@ -10269,7 +10712,9 @@
    "above50": true,
    "above200": false,
    "score": 57.09,
-   "rs": 58
+   "rs": 58,
+   "per": 36.9,
+   "psr": 3.27
   },
   {
    "ticker": "ATEN",
@@ -10292,7 +10737,9 @@
    "above50": true,
    "above200": true,
    "score": 54.4,
-   "rs": 95
+   "rs": 95,
+   "per": 58.8,
+   "psr": 8.87
   },
   {
    "ticker": "CHWY",
@@ -10334,7 +10781,9 @@
    "turnover": 1287156978,
    "score": 53.48,
    "chart": true,
-   "rs": 71
+   "rs": 71,
+   "per": 40.0,
+   "psr": 0.46
   },
   {
    "ticker": "AVAV",
@@ -10366,7 +10815,9 @@
    "turnover": 1208446800,
    "score": 51.15,
    "chart": true,
-   "rs": 20
+   "rs": 20,
+   "per": null,
+   "psr": 3.55
   },
   {
    "ticker": "AVEX",
@@ -10389,7 +10840,9 @@
    "above50": true,
    "above200": null,
    "score": 50.6,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 1.48
   },
   {
    "ticker": "LFTO",
@@ -10412,7 +10865,9 @@
    "above50": true,
    "above200": null,
    "score": 49.91,
-   "rs": null
+   "rs": null,
+   "per": 32.9,
+   "psr": 5.27
   },
   {
    "ticker": "NAVN",
@@ -10435,7 +10890,9 @@
    "above50": true,
    "above200": true,
    "score": 49.65,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 9.18
   },
   {
    "ticker": "PLBL",
@@ -10458,7 +10915,9 @@
    "above50": true,
    "above200": true,
    "score": 46.74,
-   "rs": 70
+   "rs": 70,
+   "per": null,
+   "psr": 119.78
   },
   {
    "ticker": "ATEX",
@@ -10481,7 +10940,9 @@
    "above50": true,
    "above200": true,
    "score": 45.22,
-   "rs": 98
+   "rs": 98,
+   "per": 302.8,
+   "psr": 303.94
   },
   {
    "ticker": "DGICB",
@@ -10504,7 +10965,9 @@
    "above50": true,
    "above200": true,
    "score": 45.16,
-   "rs": 96
+   "rs": 96,
+   "per": 18.2,
+   "psr": 0.2
   },
   {
    "ticker": "LQDA",
@@ -10527,7 +10990,9 @@
    "above50": true,
    "above200": true,
    "score": 45.01,
-   "rs": 85
+   "rs": 85,
+   "per": null,
+   "psr": 9.29
   },
   {
    "ticker": "TENB",
@@ -10550,8 +11015,9 @@
    "above50": true,
    "above200": true,
    "score": 43.23,
-   "per": 394.9,
-   "rs": 98
+   "per": 431.6,
+   "rs": 98,
+   "psr": 5.49
   },
   {
    "ticker": "RDWR",
@@ -10574,8 +11040,9 @@
    "above50": true,
    "above200": true,
    "score": 41.89,
-   "per": 83.5,
-   "rs": 94
+   "per": 87.1,
+   "rs": 94,
+   "psr": 5.27
   },
   {
    "ticker": "QLYS",
@@ -10598,8 +11065,9 @@
    "above50": true,
    "above200": true,
    "score": 39.99,
-   "per": 37.3,
-   "rs": 97
+   "per": 40.6,
+   "rs": 97,
+   "psr": 11.8
   },
   {
    "ticker": "VOR",
@@ -10623,7 +11091,8 @@
    "above200": true,
    "score": 39.15,
    "per": 0.1,
-   "rs": 96
+   "rs": 96,
+   "psr": null
   },
   {
    "ticker": "OBX",
@@ -10646,7 +11115,9 @@
    "above50": true,
    "above200": null,
    "score": 38.85,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "TGLS",
@@ -10669,8 +11140,9 @@
    "above50": true,
    "above200": true,
    "score": 38.72,
-   "per": 25.6,
-   "rs": 91
+   "per": 25.7,
+   "rs": 91,
+   "psr": 2.38
   },
   {
    "ticker": "QNST",
@@ -10693,8 +11165,9 @@
    "above50": true,
    "above200": true,
    "score": 38.67,
-   "per": 12.7,
-   "rs": 94
+   "per": 13.9,
+   "rs": 94,
+   "psr": 0.9
   },
   {
    "ticker": "FSLY",
@@ -10717,7 +11190,9 @@
    "above50": false,
    "above200": false,
    "score": 38.36,
-   "rs": 63
+   "rs": 63,
+   "per": null,
+   "psr": 4.45
   },
   {
    "ticker": "UNFI",
@@ -10740,8 +11215,9 @@
    "above50": true,
    "above200": true,
    "score": 38.06,
-   "per": 36.3,
-   "rs": 88
+   "per": 41.5,
+   "rs": 88,
+   "psr": 0.11
   },
   {
    "ticker": "LYCA",
@@ -10764,7 +11240,9 @@
    "above50": null,
    "above200": null,
    "score": 36.22,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 554.66
   },
   {
    "ticker": "PUBM",
@@ -10787,7 +11265,9 @@
    "above50": true,
    "above200": true,
    "score": 36.16,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 2.86
   },
   {
    "ticker": "IRTC",
@@ -10819,7 +11299,9 @@
    "turnover": 73918278,
    "score": 35.53,
    "chart": true,
-   "rs": 30
+   "rs": 30,
+   "per": null,
+   "psr": 4.24
   },
   {
    "ticker": "HROW",
@@ -10842,7 +11324,9 @@
    "above50": true,
    "above200": false,
    "score": 35.27,
-   "rs": 40
+   "rs": 40,
+   "per": null,
+   "psr": 4.41
   },
   {
    "ticker": "AD",
@@ -10865,7 +11349,9 @@
    "above50": true,
    "above200": false,
    "score": 34.61,
-   "rs": 21
+   "rs": 21,
+   "per": 4.8,
+   "psr": 8.4
   },
   {
    "ticker": "UPBD",
@@ -10889,7 +11375,8 @@
    "above200": true,
    "score": 34.39,
    "per": 16.1,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.38
   },
   {
    "ticker": "BBNX",
@@ -10912,7 +11399,9 @@
    "above50": true,
    "above200": true,
    "score": 33.98,
-   "rs": 79
+   "rs": 79,
+   "per": null,
+   "psr": 7.95
   },
   {
    "ticker": "RSI",
@@ -10935,8 +11424,9 @@
    "above50": false,
    "above200": false,
    "score": 33.09,
-   "per": 38.4,
-   "rs": 7
+   "per": 37.3,
+   "rs": 7,
+   "psr": 1.02
   },
   {
    "ticker": "VRDN",
@@ -10959,7 +11449,9 @@
    "above50": true,
    "above200": true,
    "score": 32.76,
-   "rs": 96
+   "rs": 96,
+   "per": null,
+   "psr": 166.22
   },
   {
    "ticker": "VCYT",
@@ -10983,7 +11475,8 @@
    "above200": false,
    "score": 32.26,
    "per": 20.7,
-   "rs": 20
+   "rs": 20,
+   "psr": 4.42
   },
   {
    "ticker": "RARE",
@@ -11006,7 +11499,9 @@
    "above50": true,
    "above200": false,
    "score": 32.23,
-   "rs": 52
+   "rs": 52,
+   "per": null,
+   "psr": 2.74
   },
   {
    "ticker": "GRND",
@@ -11029,7 +11524,9 @@
    "above50": true,
    "above200": true,
    "score": 32.15,
-   "rs": 78
+   "rs": 78,
+   "per": 58.8,
+   "psr": 5.24
   },
   {
    "ticker": "NUVB",
@@ -11052,7 +11549,9 @@
    "above50": true,
    "above200": true,
    "score": 32.12,
-   "rs": 36
+   "rs": 36,
+   "per": null,
+   "psr": 9.68
   },
   {
    "ticker": "AGLT",
@@ -11084,7 +11583,9 @@
    "turnover": 27514317,
    "score": 31.81,
    "chart": true,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 5125.44
   },
   {
    "ticker": "TNGX",
@@ -11107,7 +11608,9 @@
    "above50": true,
    "above200": true,
    "score": 31.19,
-   "rs": 94
+   "rs": 94,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "LB",
@@ -11130,7 +11633,9 @@
    "above50": true,
    "above200": true,
    "score": 31.14,
-   "rs": 73
+   "rs": 73,
+   "per": 62.1,
+   "psr": 9.83
   },
   {
    "ticker": "MBGL",
@@ -11153,7 +11658,9 @@
    "above50": true,
    "above200": null,
    "score": 31.13,
-   "rs": null
+   "rs": null,
+   "per": 74.5,
+   "psr": 3.93
   },
   {
    "ticker": "MSGR",
@@ -11176,7 +11683,9 @@
    "above50": null,
    "above200": null,
    "score": 30.93,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "CELH",
@@ -11199,7 +11708,9 @@
    "above50": true,
    "above200": true,
    "score": 30.72,
-   "rs": 70
+   "rs": 70,
+   "per": 40.5,
+   "psr": 2.85
   },
   {
    "ticker": "AMC",
@@ -11222,7 +11733,9 @@
    "above50": true,
    "above200": true,
    "score": 30.6,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 0.56
   },
   {
    "ticker": "ARQT",
@@ -11245,7 +11758,9 @@
    "above50": true,
    "above200": true,
    "score": 29.78,
-   "rs": 85
+   "rs": 85,
+   "per": 136.1,
+   "psr": 7.78
   },
   {
    "ticker": "PSN",
@@ -11269,7 +11784,8 @@
    "above200": true,
    "score": 29.26,
    "per": 42.6,
-   "rs": 72
+   "rs": 72,
+   "psr": 1.0
   },
   {
    "ticker": "MH",
@@ -11292,7 +11808,9 @@
    "above50": false,
    "above200": true,
    "score": 28.74,
-   "rs": 44
+   "rs": 44,
+   "per": 36.5,
+   "psr": 1.17
   },
   {
    "ticker": "XHG",
@@ -11325,7 +11843,8 @@
    "score": 276.23,
    "chart": true,
    "per": 0.1,
-   "rs": 99
+   "rs": 99,
+   "psr": 0.95
   },
   {
    "ticker": "BBCI",
@@ -11348,7 +11867,9 @@
    "above50": null,
    "above200": null,
    "score": 274.1,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "BGIN",
@@ -11371,7 +11892,9 @@
    "above50": true,
    "above200": true,
    "score": 244.19,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 20.08
   },
   {
    "ticker": "XTND",
@@ -11394,7 +11917,9 @@
    "above50": true,
    "above200": null,
    "score": 224.28,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 20.83
   },
   {
    "ticker": "RPGL",
@@ -11417,8 +11942,9 @@
    "above50": true,
    "above200": false,
    "score": 188.97,
-   "per": 0.0,
-   "rs": 3
+   "per": 0.1,
+   "rs": 3,
+   "psr": 27.05
   },
   {
    "ticker": "TTEC",
@@ -11441,7 +11967,9 @@
    "above50": true,
    "above200": true,
    "score": 179.78,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 0.09
   },
   {
    "ticker": "NUAI",
@@ -11464,7 +11992,9 @@
    "above50": true,
    "above200": true,
    "score": 152.21,
-   "rs": 60
+   "rs": 60,
+   "per": null,
+   "psr": 844.2
   },
   {
    "ticker": "ATER",
@@ -11487,7 +12017,9 @@
    "above50": true,
    "above200": true,
    "score": 128.88,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 6.69
   },
   {
    "ticker": "EGG",
@@ -11510,7 +12042,9 @@
    "above50": true,
    "above200": true,
    "score": 123.45,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 52.18
   },
   {
    "ticker": "LAES",
@@ -11533,7 +12067,9 @@
    "above50": true,
    "above200": true,
    "score": 118.5,
-   "rs": 51
+   "rs": 51,
+   "per": null,
+   "psr": 30.79
   },
   {
    "ticker": "GUER",
@@ -11556,7 +12092,9 @@
    "above50": true,
    "above200": true,
    "score": 116.0,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 4.88
   },
   {
    "ticker": "JLHL",
@@ -11579,7 +12117,9 @@
    "above50": true,
    "above200": false,
    "score": 113.52,
-   "rs": 89
+   "rs": 89,
+   "per": 49.5,
+   "psr": 0.47
   },
   {
    "ticker": "VRXA",
@@ -11602,7 +12142,9 @@
    "above50": true,
    "above200": false,
    "score": 106.34,
-   "rs": 9
+   "rs": 9,
+   "per": null,
+   "psr": 12314.18
   },
   {
    "ticker": "BYND",
@@ -11625,7 +12167,9 @@
    "above50": true,
    "above200": false,
    "score": 91.15,
-   "rs": 7
+   "rs": 7,
+   "per": 0.6,
+   "psr": 0.59
   },
   {
    "ticker": "RMTX",
@@ -11648,7 +12192,9 @@
    "above50": true,
    "above200": true,
    "score": 87.48,
-   "rs": 51
+   "rs": 51,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "OKYO",
@@ -11671,7 +12217,9 @@
    "above50": true,
    "above200": true,
    "score": 85.18,
-   "rs": 84
+   "rs": 84,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "PEPG",
@@ -11694,7 +12242,9 @@
    "above50": true,
    "above200": true,
    "score": 84.74,
-   "rs": 93
+   "rs": 93,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "XLAB",
@@ -11726,7 +12276,9 @@
    "turnover": 816744,
    "score": 82.59,
    "chart": true,
-   "rs": 1
+   "rs": 1,
+   "per": null,
+   "psr": 4.34
   },
   {
    "ticker": "SILC",
@@ -11749,7 +12301,9 @@
    "above50": true,
    "above200": true,
    "score": 79.29,
-   "rs": 95
+   "rs": 95,
+   "per": null,
+   "psr": 2.72
   },
   {
    "ticker": "QNC",
@@ -11772,7 +12326,9 @@
    "above50": true,
    "above200": false,
    "score": 78.59,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 15074.87
   },
   {
    "ticker": "RSSS",
@@ -11796,7 +12352,8 @@
    "above200": true,
    "score": 78.56,
    "per": 35.0,
-   "rs": 89
+   "rs": 89,
+   "psr": 2.3
   },
   {
    "ticker": "ETS",
@@ -11819,7 +12376,9 @@
    "above50": true,
    "above200": true,
    "score": 75.88,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 32.88
   },
   {
    "ticker": "IRLA",
@@ -11842,7 +12401,9 @@
    "above50": true,
    "above200": true,
    "score": 75.88,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "TRXB",
@@ -11865,7 +12426,9 @@
    "above50": null,
    "above200": null,
    "score": 75.23,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "USNA",
@@ -11888,7 +12451,9 @@
    "above50": true,
    "above200": true,
    "score": 73.79,
-   "rs": 57
+   "rs": 57,
+   "per": null,
+   "psr": 0.35
   },
   {
    "ticker": "NGEN",
@@ -11911,7 +12476,9 @@
    "above50": true,
    "above200": false,
    "score": 73.23,
-   "rs": 34
+   "rs": 34,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "FIRY",
@@ -11934,7 +12501,9 @@
    "above50": true,
    "above200": true,
    "score": 72.57,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 2.06
   },
   {
    "ticker": "MOBI",
@@ -11957,7 +12526,9 @@
    "above50": true,
    "above200": null,
    "score": 67.37,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 11.48
   },
   {
    "ticker": "GCL",
@@ -11980,7 +12551,9 @@
    "above50": true,
    "above200": true,
    "score": 66.07,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 0.88
   },
   {
    "ticker": "ADTN",
@@ -12012,7 +12585,9 @@
    "turnover": 32342882,
    "score": 65.81,
    "chart": true,
-   "rs": 13
+   "rs": 13,
+   "per": null,
+   "psr": 0.43
   },
   {
    "ticker": "TRVG",
@@ -12036,7 +12611,8 @@
    "above200": true,
    "score": 65.41,
    "per": 45.2,
-   "rs": 90
+   "rs": 90,
+   "psr": 0.2
   },
   {
    "ticker": "KXIN",
@@ -12059,7 +12635,9 @@
    "above50": true,
    "above200": false,
    "score": 64.3,
-   "rs": 95
+   "rs": 95,
+   "per": 0.1,
+   "psr": 206.76
   },
   {
    "ticker": "CARL",
@@ -12082,7 +12660,9 @@
    "above50": true,
    "above200": true,
    "score": 64.0,
-   "rs": 97
+   "rs": 97,
+   "per": null,
+   "psr": 9.81
   },
   {
    "ticker": "CPIX",
@@ -12105,7 +12685,9 @@
    "above50": true,
    "above200": true,
    "score": 63.74,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 2.71
   },
   {
    "ticker": "RXST",
@@ -12128,7 +12710,9 @@
    "above50": true,
    "above200": true,
    "score": 63.36,
-   "rs": 71
+   "rs": 71,
+   "per": null,
+   "psr": 2.51
   },
   {
    "ticker": "HMR",
@@ -12151,7 +12735,9 @@
    "above50": true,
    "above200": true,
    "score": 59.09,
-   "rs": 94
+   "rs": 94,
+   "per": 14.2,
+   "psr": 1.2
   },
   {
    "ticker": "JXG",
@@ -12174,7 +12760,9 @@
    "above50": true,
    "above200": true,
    "score": 58.99,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 2.6
   },
   {
    "ticker": "NUS",
@@ -12211,7 +12799,9 @@
    "turnover": 86382195,
    "score": 58.33,
    "chart": true,
-   "rs": 29
+   "rs": 29,
+   "per": null,
+   "psr": 0.19
   },
   {
    "ticker": "AMBO",
@@ -12234,7 +12824,9 @@
    "above50": true,
    "above200": true,
    "score": 58.3,
-   "rs": 48
+   "rs": 48,
+   "per": null,
+   "psr": 0.61
   },
   {
    "ticker": "SIF",
@@ -12272,7 +12864,8 @@
    "score": 57.37,
    "chart": true,
    "per": 32.6,
-   "rs": 93
+   "rs": 93,
+   "psr": null
   },
   {
    "ticker": "MFI",
@@ -12304,7 +12897,9 @@
    "turnover": 7631,
    "score": 57.35,
    "chart": true,
-   "rs": 20
+   "rs": 20,
+   "per": 3.8,
+   "psr": 12.84
   },
   {
    "ticker": "ZIP",
@@ -12328,7 +12923,8 @@
    "above200": true,
    "score": 53.94,
    "per": 12.4,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.94
   },
   {
    "ticker": "PUSA",
@@ -12360,7 +12956,9 @@
    "turnover": 4493056,
    "score": 51.94,
    "chart": true,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 39.77
   },
   {
    "ticker": "ASPI",
@@ -12383,7 +12981,9 @@
    "above50": true,
    "above200": false,
    "score": 51.87,
-   "rs": 9
+   "rs": 9,
+   "per": null,
+   "psr": 10.51
   },
   {
    "ticker": "MWC",
@@ -12406,7 +13006,9 @@
    "above50": true,
    "above200": null,
    "score": 51.5,
-   "rs": null
+   "rs": null,
+   "per": 10.1,
+   "psr": 0.0
   },
   {
    "ticker": "CIX",
@@ -12429,7 +13031,9 @@
    "above50": true,
    "above200": true,
    "score": 51.35,
-   "rs": 97
+   "rs": 97,
+   "per": 27.8,
+   "psr": 3.88
   },
   {
    "ticker": "AIFU",
@@ -12452,7 +13056,9 @@
    "above50": true,
    "above200": false,
    "score": 49.16,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": 1.48
   },
   {
    "ticker": "ASPE",
@@ -12475,7 +13081,9 @@
    "above50": null,
    "above200": null,
    "score": 48.92,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "TLS",
@@ -12498,7 +13106,9 @@
    "above50": true,
    "above200": true,
    "score": 48.38,
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 3.55
   },
   {
    "ticker": "OCGN",
@@ -12521,7 +13131,9 @@
    "above50": true,
    "above200": false,
    "score": 48.3,
-   "rs": 36
+   "rs": 36,
+   "per": null,
+   "psr": 78.79
   },
   {
    "ticker": "MOG-A",
@@ -12542,7 +13154,10 @@
    "above50": false,
    "above200": false,
    "score": 4.82,
-   "rs": 62
+   "rs": 62,
+   "mcap": 9741620109.34,
+   "per": 26.2,
+   "psr": 2.15
   }
  ],
  "top_n": 50,
