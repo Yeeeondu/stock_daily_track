@@ -397,20 +397,22 @@ async function selectItem(id, i) {
     }
     if (it.ref != null) cs.createPriceLine({ price: it.ref, color: th.muted, lineWidth: 1, lineStyle: 2, axisLabelVisible: true });
     const wk = data.weekly || [];
-    const keys = ['1M', '3M', '6M', '1Y', ...(wk.length > 60 ? ['3Y'] : []), ...(wk.length > 160 ? ['5Y'] : [])];
+    const wkOnly = !!p.opts.weekly && wk.length > 20;  // 주봉 전용 패널
+    const keys = wkOnly ? ['6M', '1Y', ...(wk.length > 60 ? ['3Y'] : []), ...(wk.length > 160 ? ['5Y'] : [])]
+      : ['1M', '3M', '6M', '1Y', ...(wk.length > 60 ? ['3Y'] : []), ...(wk.length > 160 ? ['5Y'] : [])];
     let mode = 'd';
     hoverLegend(ch, box, () => (mode === 'w' ? wk : data.bars), (r, i) => ohlcText(r, i, { extra: mode === 'w' ? '<div class="muted">주봉 (그 주 시가~종가)</div>' : '' }));
     const toC = (b) => ({ time: b[0], open: b[1], high: b[2], low: b[3], close: b[4] });
     const toV = (b) => ({ time: b[0], value: b[5], color: rgba(b[4] >= b[1] ? th.up : th.down, 0.35) });
     const apply = (k) => {
-      const w = k === '3Y' || k === '5Y';
+      const w = wkOnly || k === '3Y' || k === '5Y';
       if (w && mode !== 'w') { cs.setData(wk.map(toC)); vs.setData(wk.map(toV)); mode = 'w'; }
       if (!w && mode !== 'd') { cs.setData(data.bars.map(toC)); vs.setData(data.bars.map(toV)); mode = 'd'; }
       setRange(ch, (w ? wk : data.bars).map((b) => [b[0]]), RANGES[k]);
     };
     if (it.ref != null) maLegend += '<span class="mal"><i class="dash"></i>직전 52주 고가</span>';
-    const rb = $('.ranges', det); const def = p.opts.defRange || '6M';
-    rb.innerHTML = keys.map((k) => `<button data-k="${k}" class="${k === def ? 'on' : ''}">${k}${k === '3Y' || k === '5Y' ? '<span class="small"> 주봉</span>' : ''}</button>`).join('') + (maLegend ? `<span class="malg">${maLegend}</span>` : '');
+    const rb = $('.ranges', det); const def = wkOnly ? '1Y' : (p.opts.defRange || '6M');
+    rb.innerHTML = keys.map((k) => `<button data-k="${k}" class="${k === def ? 'on' : ''}">${k}${wkOnly || k === '3Y' || k === '5Y' ? '<span class="small"> 주봉</span>' : ''}</button>`).join('') + (maLegend ? `<span class="malg">${maLegend}</span>` : '');
     rb.onclick = (e) => { const b = e.target.closest('button'); if (!b) return; rb.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); apply(b.dataset.k); };
     apply(def);
   } catch (e) { console.error(e); box.innerHTML = `<p class="muted small">차트 오류: ${esc(e.message || e)}</p>`; }
@@ -455,7 +457,7 @@ function bindStocks(day, mk) {
   if (day.masig?.length && mk !== 'kr') bindPanel(`${mk}-ma`, day.masig, { metric: 'sig', groups: upOnly(day) ? null : SIG_G, chartMarket: mk, defRange: '6M', showMeta });
   if (day.vsurge?.length) bindPanel(`${mk}-vol`, day.vsurge, { metric: 'vsurge', chartMarket: mk, defRange: '3M', showMeta });
   bindPanel(`${mk}-d1`, day.top_d1, { metric: 'd1', chartMarket: mk, defRange: '6M', showMeta });
-  bindPanel(`${mk}-w1`, day.top_w1, { metric: 'w1', chartMarket: mk, defRange: '6M', showMeta });
+  bindPanel(`${mk}-w1`, day.top_w1, { metric: 'w1', chartMarket: mk, defRange: '6M', showMeta, weekly: mk === 'kr' });
   const btn = document.querySelector(`[data-copy="${mk}-high"]`);
   if (btn) btn.onclick = async () => { try { await navigator.clipboard.writeText(highsText(day)); btn.textContent = '복사됨 ✓'; } catch { btn.textContent = '복사 실패'; } setTimeout(() => (btn.textContent = '텍스트 복사'), 1500); };
 }

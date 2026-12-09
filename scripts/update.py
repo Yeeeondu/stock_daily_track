@@ -526,7 +526,7 @@ def run_stocks(market):
     vsurge = []
     if market == "kr":
         vsurge = sorted([r for r in rows if r.get("vsurge") is not None and r["vsurge"] >= SETTINGS.get("vsurge_min_pct", 30)
-                         and not r.get("low5")],
+                         and not r.get("low5") and (r.get("close") or 0) * (r.get("vol") or 0) >= SETTINGS.get("vsurge_min_value_krw", 3e8)],
                         key=lambda r: -r["vsurge"])
         log(f"거래량 급증 {len(vsurge)}종목")
     rising = []
