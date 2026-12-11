@@ -1,17 +1,17 @@
 {
  "market": "etf",
  "date": "2026-12-10",
- "generated_at": "2026-12-10T22:09:55+00:00",
- "universe": 5892,
- "priced": 661,
+ "generated_at": "2026-12-11T11:36:54+00:00",
+ "universe": 5905,
+ "priced": 660,
  "skipped": {
-  "lev": 803,
-  "young": 410,
-  "small": 3530
+  "lev": 884,
+  "young": 525,
+  "small": 3810
  },
  "w1_week": "2026-11-30~2026-12-04",
- "min_aum_usd": 751987126,
- "krw": 1329.81,
+ "min_aum_usd": 755640859,
+ "krw": 1323.38,
  "strength": [
   {
    "ticker": "WCBR",
@@ -173,7 +173,7 @@
    "ticker": "UFO",
    "label": "우주",
    "trend": "횡보",
-   "rs": 19,
+   "rs": 18,
    "score": 2.08,
    "r1w": -3.36,
    "r1m": -5.58,
@@ -199,7 +199,7 @@
    "ticker": "XLF",
    "label": "금융",
    "trend": "횡보",
-   "rs": 83,
+   "rs": 84,
    "score": 1.4,
    "r1w": -3.41,
    "r1m": -6.21,
@@ -238,7 +238,7 @@
    "ticker": "JETS",
    "label": "항공",
    "trend": "약세",
-   "rs": 72,
+   "rs": 73,
    "score": -4.5,
    "r1w": -5.81,
    "r1m": -9.71,
@@ -277,7 +277,7 @@
    "ticker": "SOXX",
    "label": "반도체",
    "trend": "약세",
-   "rs": 21,
+   "rs": 20,
    "score": -13.76,
    "r1w": -12.6,
    "r1m": -12.18,
@@ -839,62 +839,6 @@
    ]
   },
   {
-   "ticker": "QYLD",
-   "name": "Global X NASDAQ 100 Covered Call ETF",
-   "aum": 7490430500,
-   "close": 16.51,
-   "d1": -1.02,
-   "w1": -0.78,
-   "w1_prev": 0.79,
-   "holdings": [
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 9.33
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 6.64
-    },
-    {
-     "symbol": "MSFT",
-     "name": "Microsoft Corp",
-     "pct": 6.54
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "pct": 5.04
-    },
-    {
-     "symbol": "TSLA",
-     "name": "Tesla Inc",
-     "pct": 3.93
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "pct": 3.89
-    },
-    {
-     "symbol": "AMD",
-     "name": "Advanced Micro Devices Inc",
-     "pct": 3.48
-    },
-    {
-     "symbol": "META",
-     "name": "Meta Platforms Inc Class A",
-     "pct": 3.4
-    },
-    {
-     "symbol": "WMT",
-     "name": "Walmart Inc",
-     "pct": 3.15
-    }
-   ]
-  },
-  {
    "ticker": "MCHI",
    "name": "iShares MSCI China ETF",
    "aum": 5413842900,
@@ -1013,62 +957,6 @@
      "symbol": "PPL.TO",
      "name": "Pembina Pipeline Corp",
      "pct": 4.15
-    }
-   ]
-  },
-  {
-   "ticker": "XYLD",
-   "name": "Global X S&P 500 Covered Call ETF",
-   "aum": 3194870020,
-   "close": 38.6,
-   "d1": -1.15,
-   "w1": -1.05,
-   "w1_prev": 0.46,
-   "holdings": [
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 8.51
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 6.08
-    },
-    {
-     "symbol": "MSFT",
-     "name": "Microsoft Corp",
-     "pct": 5.96
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "pct": 4.17
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "Alphabet Inc Class A",
-     "pct": 2.85
-    },
-    {
-     "symbol": "AVGO",
-     "name": "Broadcom Inc",
-     "pct": 2.56
-    },
-    {
-     "symbol": "META",
-     "name": "Meta Platforms Inc Class A",
-     "pct": 2.31
-    },
-    {
-     "symbol": "GOOG",
-     "name": "Alphabet Inc Class C",
-     "pct": 2.28
-    },
-    {
-     "symbol": "TSLA",
-     "name": "Tesla Inc",
-     "pct": 1.93
     }
    ]
   },
@@ -1805,62 +1693,6 @@
    ]
   },
   {
-   "ticker": "PTLC",
-   "name": "Pacer Trendpilot US Large Cap ETF",
-   "aum": 3128485120,
-   "close": 55.89,
-   "d1": -1.45,
-   "w1": -1.69,
-   "w1_prev": -0.02,
-   "holdings": [
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 4.09
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 2.92
-    },
-    {
-     "symbol": "MSFT",
-     "name": "Microsoft Corp",
-     "pct": 2.87
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "pct": 2.01
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "Alphabet Inc Class A",
-     "pct": 1.37
-    },
-    {
-     "symbol": "AVGO",
-     "name": "Broadcom Inc",
-     "pct": 1.22
-    },
-    {
-     "symbol": "META",
-     "name": "Meta Platforms Inc Class A",
-     "pct": 1.11
-    },
-    {
-     "symbol": "GOOG",
-     "name": "Alphabet Inc Class C",
-     "pct": 1.1
-    },
-    {
-     "symbol": "TSLA",
-     "name": "Tesla Inc",
-     "pct": 0.92
-    }
-   ]
-  },
-  {
    "ticker": "RWR",
    "name": "State Street SPDR Dow Jones REIT ETF",
    "aum": 1868969220,
@@ -2528,62 +2360,6 @@
      "symbol": "ULVR.L",
      "name": "Unilever PLC",
      "pct": 2.36
-    }
-   ]
-  },
-  {
-   "ticker": "PTNQ",
-   "name": "Pacer Trendpilot 100 ETF",
-   "aum": 1070120130,
-   "close": 74.89,
-   "d1": -1.62,
-   "w1": -1.75,
-   "w1_prev": 0.54,
-   "holdings": [
-    {
-     "symbol": "AAPL",
-     "name": "Apple Inc",
-     "pct": 4.57
-    },
-    {
-     "symbol": "NVDA",
-     "name": "NVIDIA Corp",
-     "pct": 3.25
-    },
-    {
-     "symbol": "MSFT",
-     "name": "Microsoft Corp",
-     "pct": 3.2
-    },
-    {
-     "symbol": "AMZN",
-     "name": "Amazon.com Inc",
-     "pct": 2.47
-    },
-    {
-     "symbol": "TSLA",
-     "name": "Tesla Inc",
-     "pct": 1.92
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "pct": 1.9
-    },
-    {
-     "symbol": "AMD",
-     "name": "Advanced Micro Devices Inc",
-     "pct": 1.71
-    },
-    {
-     "symbol": "META",
-     "name": "Meta Platforms Inc Class A",
-     "pct": 1.67
-    },
-    {
-     "symbol": "WMT",
-     "name": "Walmart Inc",
-     "pct": 1.54
     }
    ]
   },
@@ -3316,6 +3092,250 @@
      "symbol": "ALV.DE",
      "name": "Allianz SE",
      "pct": 1.77
+    }
+   ]
+  },
+  {
+   "ticker": "FENY",
+   "name": "Fidelity MSCI Energy Index ETF",
+   "aum": 2092008830,
+   "close": 33.69,
+   "d1": -1.72,
+   "w1": -1.84,
+   "w1_prev": 2.02,
+   "holdings": [
+    {
+     "symbol": "XOM",
+     "name": "ExxonMobil Holdings Corp",
+     "pct": 23.25
+    },
+    {
+     "symbol": "CVX",
+     "name": "Chevron Corp",
+     "pct": 14.73
+    },
+    {
+     "symbol": "COP",
+     "name": "ConocoPhillips",
+     "pct": 6.4
+    },
+    {
+     "symbol": "MPC",
+     "name": "Marathon Petroleum Corp",
+     "pct": 4.45
+    },
+    {
+     "symbol": "VLO",
+     "name": "Valero Energy Corp",
+     "pct": 4.06
+    },
+    {
+     "symbol": "PSX",
+     "name": "Phillips 66",
+     "pct": 3.85
+    },
+    {
+     "symbol": "WMB",
+     "name": "Williams Companies Inc",
+     "pct": 3.05
+    },
+    {
+     "symbol": "EOG",
+     "name": "EOG Resources Inc",
+     "pct": 3.03
+    },
+    {
+     "symbol": "SLB",
+     "name": "SLB Ltd",
+     "pct": 2.71
+    },
+    {
+     "symbol": "LNG",
+     "name": "Cheniere Energy Inc",
+     "pct": 2.34
+    }
+   ]
+  },
+  {
+   "ticker": "DFGR",
+   "name": "Dimensional Global Real Estate ETF",
+   "aum": 3966650370,
+   "close": 27.9,
+   "d1": -1.73,
+   "w1": -2.48,
+   "w1_prev": 0.32,
+   "holdings": [
+    {
+     "symbol": "WELL",
+     "name": "Welltower Inc",
+     "pct": 9.22
+    },
+    {
+     "symbol": "PLD",
+     "name": "Prologis Inc",
+     "pct": 6.16
+    },
+    {
+     "symbol": "EQIX",
+     "name": "Equinix Inc",
+     "pct": 4.98
+    },
+    {
+     "symbol": "AMT",
+     "name": "American Tower Corp",
+     "pct": 4.27
+    },
+    {
+     "symbol": "SPG",
+     "name": "Simon Property Group Inc",
+     "pct": 3.9
+    },
+    {
+     "symbol": "DLR",
+     "name": "Digital Realty Trust Inc",
+     "pct": 3.17
+    },
+    {
+     "symbol": "O",
+     "name": "Realty Income Corp",
+     "pct": 2.94
+    },
+    {
+     "symbol": "PSA",
+     "name": "Public Storage",
+     "pct": 2.91
+    },
+    {
+     "symbol": "VMRK",
+     "name": "Vivmark Residential",
+     "pct": 2.44
+    },
+    {
+     "symbol": "VTR",
+     "name": "Ventas Inc",
+     "pct": 2.33
+    }
+   ]
+  },
+  {
+   "ticker": "RWO",
+   "name": "State Street SPDR Dow Jones Global Real Estate ETF",
+   "aum": 1260090240,
+   "close": 47.9,
+   "d1": -1.74,
+   "w1": -2.0,
+   "w1_prev": 0.14,
+   "holdings": [
+    {
+     "symbol": "WELL",
+     "name": "Welltower Inc",
+     "pct": 10.24
+    },
+    {
+     "symbol": "PLD",
+     "name": "Prologis Inc",
+     "pct": 7.37
+    },
+    {
+     "symbol": "EQIX",
+     "name": "Equinix Inc",
+     "pct": 6.06
+    },
+    {
+     "symbol": "SPG",
+     "name": "Simon Property Group Inc",
+     "pct": 4.27
+    },
+    {
+     "symbol": "DLR",
+     "name": "Digital Realty Trust Inc",
+     "pct": 3.85
+    },
+    {
+     "symbol": "PSA",
+     "name": "Public Storage",
+     "pct": 3.31
+    },
+    {
+     "symbol": "O",
+     "name": "Realty Income Corp",
+     "pct": 3.26
+    },
+    {
+     "symbol": "VMRK",
+     "name": "Vivmark Residential",
+     "pct": 2.7
+    },
+    {
+     "symbol": "VTR",
+     "name": "Ventas Inc",
+     "pct": 2.64
+    },
+    {
+     "symbol": "EXR",
+     "name": "Extra Space Storage Inc",
+     "pct": 1.93
+    }
+   ]
+  },
+  {
+   "ticker": "BUFZ",
+   "name": "FT Vest Laddered Moderate Buffer ETF",
+   "aum": 1087808640,
+   "close": 27.41,
+   "d1": -1.76,
+   "w1": -2.02,
+   "w1_prev": 0.02,
+   "holdings": [
+    {
+     "symbol": "GOCT",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Oct",
+     "pct": 8.39
+    },
+    {
+     "symbol": "GNOV",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Nov",
+     "pct": 8.35
+    },
+    {
+     "symbol": "GSEP",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Sep",
+     "pct": 8.35
+    },
+    {
+     "symbol": "GDEC",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Dec",
+     "pct": 8.34
+    },
+    {
+     "symbol": "GJAN",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Jan",
+     "pct": 8.34
+    },
+    {
+     "symbol": "GFEB",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Feb",
+     "pct": 8.33
+    },
+    {
+     "symbol": "GMAR",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Mar",
+     "pct": 8.32
+    },
+    {
+     "symbol": "GAPR",
+     "name": "FT Vest U.S. Eq Mod Buf ETF - Apr",
+     "pct": 8.31
+    },
+    {
+     "symbol": "GJUN",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - Jun",
+     "pct": 8.3
+    },
+    {
+     "symbol": "GMAY",
+     "name": "FT Vest U.S. Eq Mod Buffr ETF - May",
+     "pct": 8.3
     }
    ]
   }
@@ -6737,7 +6757,7 @@
       ],
       [
        "2026-12-10",
-       87566000
+       90373000
       ]
      ]
     },
@@ -6989,7 +7009,7 @@
       ],
       [
        "2026-12-10",
-       684404000
+       713480000
       ]
      ]
     },
@@ -7112,7 +7132,7 @@
       ],
       [
        "2026-12-10",
-       197692000
+       201827000
       ]
      ]
     },
@@ -7604,7 +7624,7 @@
       ],
       [
        "2026-12-10",
-       257659000
+       263610000
       ]
      ]
     },
@@ -8096,7 +8116,7 @@
       ],
       [
        "2026-12-10",
-       186639000
+       190213000
       ]
      ]
     },
@@ -8219,7 +8239,7 @@
       ],
       [
        "2026-12-10",
-       202098000
+       205494000
       ]
      ]
     }
@@ -8594,7 +8614,7 @@
       ],
       [
        "2026-12-10",
-       168538000
+       173774000
       ]
      ]
     },
@@ -8717,7 +8737,7 @@
       ],
       [
        "2026-12-10",
-       5156000
+       5316000
       ]
      ]
     },
@@ -8840,7 +8860,7 @@
       ],
       [
        "2026-12-10",
-       37667000
+       40157000
       ]
      ]
     },
@@ -9086,7 +9106,7 @@
       ],
       [
        "2026-12-10",
-       1262000
+       1284000
       ]
      ]
     },
@@ -9209,7 +9229,7 @@
       ],
       [
        "2026-12-10",
-       28871000
+       29648000
       ]
      ]
     },
@@ -9332,7 +9352,7 @@
       ],
       [
        "2026-12-10",
-       158007000
+       161519000
       ]
      ]
     },
@@ -9455,7 +9475,7 @@
       ],
       [
        "2026-12-10",
-       10376000
+       10498000
       ]
      ]
     }
@@ -9468,9 +9488,9 @@
     {
      "ticker": "1617.T",
      "label": "식품",
-     "close": 48210.0,
-     "d1": 1.49,
-     "w1": 0.33,
+     "close": 47640.0,
+     "d1": -0.87,
+     "w1": -0.85,
      "w1_prev": 3.22,
      "name": "식품",
      "holdings": [
@@ -9591,9 +9611,9 @@
     {
      "ticker": "1618.T",
      "label": "에너지자원",
-     "close": 31010.0,
-     "d1": -1.99,
-     "w1": -1.9,
+     "close": 30120.0,
+     "d1": -3.59,
+     "w1": -4.71,
      "w1_prev": 1.74,
      "name": "에너지자원",
      "holdings": [
@@ -9714,9 +9734,9 @@
     {
      "ticker": "1619.T",
      "label": "건설·자재",
-     "close": 42570.0,
-     "d1": -0.02,
-     "w1": -0.49,
+     "close": 42280.0,
+     "d1": -2.15,
+     "w1": -1.17,
      "w1_prev": 1.76,
      "name": "건설·자재",
      "holdings": [
@@ -9830,16 +9850,16 @@
       ],
       [
        "2026-12-10",
-       117000
+       116000
       ]
      ]
     },
     {
      "ticker": "1620.T",
      "label": "소재·화학",
-     "close": 37550.0,
-     "d1": -0.19,
-     "w1": -2.09,
+     "close": 36480.0,
+     "d1": -3.62,
+     "w1": -4.88,
      "w1_prev": 4.5,
      "name": "소재·화학",
      "holdings": [
@@ -9960,9 +9980,9 @@
     {
      "ticker": "1621.T",
      "label": "의약품",
-     "close": 35530.0,
-     "d1": -0.06,
-     "w1": 0.2,
+     "close": 34060.0,
+     "d1": -2.69,
+     "w1": -3.95,
      "w1_prev": 0.28,
      "name": "의약품",
      "holdings": [
@@ -10083,9 +10103,9 @@
     {
      "ticker": "1622.T",
      "label": "자동차·수송기",
-     "close": 37010.0,
-     "d1": -0.51,
-     "w1": -0.75,
+     "close": 36740.0,
+     "d1": -0.97,
+     "w1": -1.47,
      "w1_prev": 1.19,
      "name": "자동차·수송기",
      "holdings": [
@@ -10206,9 +10226,9 @@
     {
      "ticker": "1623.T",
      "label": "철강·비철",
-     "close": 43760.0,
-     "d1": -1.42,
-     "w1": -2.04,
+     "close": 42110.0,
+     "d1": -4.77,
+     "w1": -5.73,
      "w1_prev": 6.31,
      "name": "철강·비철",
      "holdings": [
@@ -10322,16 +10342,16 @@
       ],
       [
        "2026-12-10",
-       114000
+       113000
       ]
      ]
     },
     {
      "ticker": "1624.T",
      "label": "기계",
-     "close": 72780.0,
-     "d1": -1.17,
-     "w1": 0.47,
+     "close": 71650.0,
+     "d1": -2.85,
+     "w1": -1.09,
      "w1_prev": 3.66,
      "name": "기계",
      "holdings": [
@@ -10445,16 +10465,16 @@
       ],
       [
        "2026-12-10",
-       49000
+       48000
       ]
      ]
     },
     {
      "ticker": "1625.T",
      "label": "전기·정밀",
-     "close": 56930.0,
-     "d1": -1.62,
-     "w1": -1.84,
+     "close": 54950.0,
+     "d1": -3.8,
+     "w1": -5.26,
      "w1_prev": 5.45,
      "name": "전기·정밀",
      "holdings": [
@@ -10568,16 +10588,16 @@
       ],
       [
        "2026-12-10",
-       236000
+       235000
       ]
      ]
     },
     {
      "ticker": "1626.T",
      "label": "정보통신·서비스",
-     "close": 48500.0,
-     "d1": 2.02,
-     "w1": 2.32,
+     "close": 47300.0,
+     "d1": -3.25,
+     "w1": -0.21,
      "w1_prev": 1.33,
      "name": "정보통신·서비스",
      "holdings": [
@@ -10691,16 +10711,16 @@
       ],
       [
        "2026-12-10",
-       136000
+       135000
       ]
      ]
     },
     {
      "ticker": "1627.T",
      "label": "전력·가스",
-     "close": 12210.0,
-     "d1": 0.08,
-     "w1": -2.12,
+     "close": 12055.0,
+     "d1": -1.39,
+     "w1": -3.37,
      "w1_prev": 4.09,
      "name": "전력·가스",
      "holdings": [
@@ -10821,9 +10841,9 @@
     {
      "ticker": "1628.T",
      "label": "운수·물류",
-     "close": 23050.0,
-     "d1": 1.1,
-     "w1": -0.37,
+     "close": 22995.0,
+     "d1": -0.52,
+     "w1": -0.61,
      "w1_prev": 0.98,
      "name": "운수·물류",
      "holdings": [
@@ -10937,16 +10957,16 @@
       ],
       [
        "2026-12-10",
-       67000
+       66000
       ]
      ]
     },
     {
      "ticker": "1629.T",
      "label": "상사·도매",
-     "close": 271.6,
-     "d1": -0.33,
-     "w1": -1.45,
+     "close": 267.5,
+     "d1": -1.83,
+     "w1": -2.94,
      "w1_prev": 2.07,
      "name": "상사·도매",
      "holdings": [
@@ -11060,16 +11080,16 @@
       ],
       [
        "2026-12-10",
-       109200000
+       108413000
       ]
      ]
     },
     {
      "ticker": "1630.T",
      "label": "소매",
-     "close": 39700.0,
-     "d1": 0.99,
-     "w1": -1.12,
+     "close": 39080.0,
+     "d1": -2.54,
+     "w1": -2.67,
      "w1_prev": -2.78,
      "name": "소매",
      "holdings": [
@@ -11183,16 +11203,16 @@
       ],
       [
        "2026-12-10",
-       50000
+       49000
       ]
      ]
     },
     {
      "ticker": "1631.T",
      "label": "은행",
-     "close": 36160.0,
-     "d1": -2.24,
-     "w1": -3.0,
+     "close": 34690.0,
+     "d1": -4.3,
+     "w1": -6.95,
      "w1_prev": 1.66,
      "name": "은행",
      "holdings": [
@@ -11306,16 +11326,16 @@
       ],
       [
        "2026-12-10",
-       649000
+       645000
       ]
      ]
     },
     {
      "ticker": "1632.T",
      "label": "금융(은행 제외)",
-     "close": 43410.0,
-     "d1": -0.44,
-     "w1": -1.83,
+     "close": 42520.0,
+     "d1": -2.48,
+     "w1": -3.84,
      "w1_prev": 0.8,
      "name": "금융(은행 제외)",
      "holdings": [
@@ -11429,16 +11449,16 @@
       ],
       [
        "2026-12-10",
-       370000
+       368000
       ]
      ]
     },
     {
      "ticker": "1633.T",
      "label": "부동산",
-     "close": 50300.0,
-     "d1": 0.1,
-     "w1": 0.12,
+     "close": 50600.0,
+     "d1": -0.92,
+     "w1": 0.72,
      "w1_prev": -1.72,
      "name": "부동산",
      "holdings": [
@@ -11552,7 +11572,7 @@
       ],
       [
        "2026-12-10",
-       99000
+       97000
       ]
      ]
     }
