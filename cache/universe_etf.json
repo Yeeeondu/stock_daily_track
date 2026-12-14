@@ -967,14 +967,6 @@
 "small": false,
 "market": "ETF"
 },
-"BBYY": {
-"name": "GraniteShares YieldBOOST BABA ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "BCFN": {
 "name": "Baron Financials ETF",
 "name_local": "",
@@ -1529,6 +1521,14 @@
 },
 "BSMA": {
 "name": "Invesco BulletShares 2036 Municipal Bond ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"BSML": {
+"name": "BNY Mellon Small Cap ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -2257,14 +2257,6 @@
 },
 "CWPG": {
 "name": "CWP Premium Growth ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"CWY": {
-"name": "GraniteShares YieldBOOST CRWV ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -3143,14 +3135,6 @@
 "small": false,
 "market": "ETF"
 },
-"FBYY": {
-"name": "GraniteShares YieldBOOST META ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "FCA": {
 "name": "First Trust China AlphaDEX Fund",
 "name_local": "",
@@ -3415,24 +3399,8 @@
 "small": false,
 "market": "ETF"
 },
-"FINY": {
-"name": "GraniteShares YieldBOOST Financials ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "FIXD": {
 "name": "First Trust Smith Opportunistic Fixed Income ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"FIYY": {
-"name": "GraniteShares YieldBOOST 20Y Treasuries ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -4295,14 +4263,6 @@
 "small": false,
 "market": "ETF"
 },
-"HMYY": {
-"name": "GraniteShares YieldBoost HIMS ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "HNDL": {
 "name": "Strategy Shares Nasdaq 7HANDL Index ETF",
 "name_local": "",
@@ -4345,14 +4305,6 @@
 },
 "HQDG": {
 "name": "Raub Brock Dividend Growth ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"HQGO": {
-"name": "Hartford US Quality Growth ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -5833,14 +5785,6 @@
 },
 "MTGG": {
 "name": "MayTech Global Growth ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"MTYY": {
-"name": "GraniteShares YieldBOOST MSTR ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -8695,14 +8639,6 @@
 "small": false,
 "market": "ETF"
 },
-"TECY": {
-"name": "GraniteShares YieldBOOST Technology ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "TEKX": {
 "name": "State Street Galaxy Transformative Tech Accelerators ETF",
 "name_local": "",
@@ -8905,14 +8841,6 @@
 },
 "TMSF": {
 "name": "T. Rowe Price Multi-Sector Income ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"TMYY": {
-"name": "GraniteShares YieldBOOST TSM ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -10231,14 +10159,6 @@
 "small": false,
 "market": "ETF"
 },
-"XEY": {
-"name": "GraniteShares YieldBOOST Ether ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "XMAG": {
 "name": "Defiance Large Cap ex-Mag 7 ETF",
 "name_local": "",
@@ -10353,22 +10273,6 @@
 },
 "XYZG": {
 "name": "Leverage Shares 2X Long XYZ Daily ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"YBST": {
-"name": "GraniteShares YieldBoost Single Stock Universe ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"YBTY": {
-"name": "GraniteShares YieldBoost TopYielders ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
