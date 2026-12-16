@@ -4527,14 +4527,6 @@
 "small": false,
 "market": "ETF"
 },
-"IBTG": {
-"name": "iShares iBonds Dec 2026 Term Treasury ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "IBTH": {
 "name": "iShares iBonds Dec 2027 Term Treasury ETF",
 "name_local": "",
@@ -17927,6 +17919,14 @@
 "small": false,
 "market": "ETF"
 },
+"DI": {
+"name": "Corgi Bloomberg 500 Dividend ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "DIA": {
 "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
 "name_local": "",
@@ -19927,6 +19927,14 @@
 "small": false,
 "market": "ETF"
 },
+"EQW": {
+"name": "Corgi Bloomberg 500 Equal Weight ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "EQWL": {
 "name": "Invesco S&P 100 Equal Weight ETF",
 "name_local": "",
@@ -21511,8 +21519,32 @@
 "small": false,
 "market": "ETF"
 },
+"FIV": {
+"name": "Corgi Bloomberg 500 ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "FIVA": {
 "name": "Fidelity International Value Factor ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"FIVG": {
+"name": "Corgi Bloomberg 500 Growth ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"FIVV": {
+"name": "Corgi Bloomberg 500 Value ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -25575,14 +25607,6 @@
 "small": false,
 "market": "ETF"
 },
-"IBDR": {
-"name": "iShares iBonds Dec 2026 Term Corporate ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "IBDS": {
 "name": "iShares iBonds Dec 2027 Term Corporate ETF",
 "name_local": "",
@@ -25649,14 +25673,6 @@
 },
 "IBFR": {
 "name": "Innovator International Developed Managed 10 Buffer ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"IBHF": {
-"name": "iShares iBonds 2026 Term High Yield and Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -27121,6 +27137,14 @@
 },
 "ISCV": {
 "name": "iShares Morningstar Small-Cap Value ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"ISEM": {
+"name": "IncomeQ Semiconductor Premium Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -28991,6 +29015,14 @@
 "small": false,
 "market": "ETF"
 },
+"KEI": {
+"name": "Kayne Energy Equity ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "KEMQ": {
 "name": "KraneShares Public-Private Emerging Markets Internet and Technology ETF",
 "name_local": "",
@@ -29041,6 +29073,14 @@
 },
 "KGLD": {
 "name": "Kurv Gold Enhanced Income ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"KGRD": {
+"name": "Kayne Power Equity ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -29975,6 +30015,14 @@
 "small": false,
 "market": "ETF"
 },
+"LO": {
+"name": "Corgi Bloomberg U.S. Low Volatility ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "LOCT": {
 "name": "Innovator Premium Income 15 Buffer ETF - October",
 "name_local": "",
@@ -30689,6 +30737,14 @@
 },
 "MBSX": {
 "name": "Regan Fixed Rate MBS ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"MCA": {
+"name": "Corgi Bloomberg U.S. Mid Cap ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -31519,6 +31575,14 @@
 "small": false,
 "market": "ETF"
 },
+"MOME": {
+"name": "Corgi Bloomberg U.S. Momentum ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "MOO": {
 "name": "VanEck Agribusiness ETF",
 "name_local": "",
@@ -31945,6 +32009,14 @@
 },
 "MUIB": {
 "name": "Direxion MU Defined Income Boost ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"MUL": {
+"name": "Corgi Bloomberg U.S. Multifactor ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -33713,6 +33785,14 @@
 },
 "ONX": {
 "name": "Tradr 2X Long ON Daily ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"OOOO": {
+"name": "Corgi Bloomberg 3000 ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -36407,6 +36487,14 @@
 "small": false,
 "market": "ETF"
 },
+"QU": {
+"name": "Corgi Bloomberg U.S. Quality ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "QUA": {
 "name": "Corgi QBTS 2x Daily ETF",
 "name_local": "",
@@ -38673,6 +38761,14 @@
 },
 "SGDM": {
 "name": "Sprott Gold Miners ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"SGIV": {
+"name": "Significance Capital Enhanced Alpha ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -42031,6 +42127,14 @@
 "small": false,
 "market": "ETF"
 },
+"TOOO": {
+"name": "Corgi Bloomberg 2000 ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "TOPC": {
 "name": "iShares S&P 500 3% Capped ETF",
 "name_local": "",
@@ -45033,6 +45137,14 @@
 },
 "WULX": {
 "name": "Tradr 2X Long WULF Daily ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"WUN": {
+"name": "Corgi Bloomberg U.S. 100 ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
