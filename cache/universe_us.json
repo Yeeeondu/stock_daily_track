@@ -2328,7 +2328,7 @@
 "industry": "기타",
 "small": true,
 "market": "US",
-"mcap": 324864714.0
+"mcap": 324054714.0
 },
 "APYX": {
 "name": "Apyx Medical Corporation",
@@ -2832,7 +2832,7 @@
 "industry": "Finance: Consumer Services",
 "small": true,
 "market": "US",
-"mcap": 1052237885.0
+"mcap": 1061220058.0
 },
 "ASTE": {
 "name": "Astec Industries, Inc.",
@@ -8700,7 +8700,7 @@
 "industry": "소비자 서비스",
 "small": false,
 "market": "S&P500",
-"mcap": 73143749052.0
+"mcap": 73148114092.0
 },
 "DAVE": {
 "name": "Dave, Inc.",
@@ -8997,7 +8997,7 @@
 "industry": "통신장비",
 "small": false,
 "market": "S&P600",
-"mcap": 2314183264.0
+"mcap": 2327093479.0
 },
 "DGX": {
 "name": "Quest Diagnostics",
@@ -10212,7 +10212,7 @@
 "industry": "Medical/Dental Instruments",
 "small": true,
 "market": "US",
-"mcap": 428063270.0
+"mcap": 420046335.0
 },
 "EMBJ": {
 "name": "Embraer S.A.",
@@ -10572,7 +10572,7 @@
 "industry": "석유·가스 탐사·생산",
 "small": false,
 "market": "S&P500",
-"mcap": 29012962620.0
+"mcap": 29012982471.0
 },
 "EQX": {
 "name": "Equinox Gold Corp. Common Shares",
@@ -10725,7 +10725,7 @@
 "industry": "Water Sewer Pipeline Comm & Power Line Construction",
 "small": true,
 "market": "US",
-"mcap": 134719287.0
+"mcap": 137158196.0
 },
 "ESP": {
 "name": "Espey Mfg. & Electronics Corp.",
@@ -14580,12 +14580,12 @@
 "mcap": 2935097840.0
 },
 "HHH": {
-"name": "Howard Hughes Holdings Inc.",
+"name": "Howard Hughes Holdings",
 "name_local": "",
 "sector": "부동산",
-"industry": "Real Estate Investment Trusts",
+"industry": "부동산 개발",
 "small": false,
-"market": "US",
+"market": "S&P600",
 "mcap": 4087560679.0
 },
 "HIFS": {
@@ -14946,7 +14946,7 @@
 "industry": "하드웨어·저장장치",
 "small": false,
 "market": "S&P500",
-"mcap": 56616372824.0
+"mcap": 56024052269.0
 },
 "HPK": {
 "name": "HighPeak Energy Inc.",
@@ -15578,15 +15578,6 @@
 "market": "US",
 "mcap": 1252817436.0
 },
-"IBTG": {
-"name": "iShares iBonds Dec 2026 Term Treasury ETF",
-"name_local": "",
-"sector": "기타",
-"industry": "기타",
-"small": true,
-"market": "US",
-"mcap": 1446064393.0
-},
 "ICCC": {
 "name": "ImmuCell Corporation",
 "name_local": "",
@@ -15776,15 +15767,6 @@
 "market": "US",
 "mcap": 5106997833.0
 },
-"IGC": {
-"name": "IGC Pharma Inc.",
-"name_local": "",
-"sector": "헬스케어",
-"industry": "Biotechnology: Pharmaceutical Preparations",
-"small": true,
-"market": "US",
-"mcap": 155205603.0
-},
 "IGIC": {
 "name": "International General Insurance Holdings Ltd. Ordinary Share",
 "name_local": "",
@@ -15936,7 +15918,7 @@
 "industry": "Computer peripheral equipment",
 "small": true,
 "market": "US",
-"mcap": 256682697.0
+"mcap": 257596684.0
 },
 "IMMX": {
 "name": "Immix Biopharma Inc.",
@@ -17178,7 +17160,7 @@
 "industry": "EDP Services",
 "small": true,
 "market": "US",
-"mcap": 312247913.0
+"mcap": 310000335.0
 },
 "KDP": {
 "name": "Keurig Dr Pepper",
@@ -17475,7 +17457,7 @@
 "industry": "Medical/Dental Instruments",
 "small": true,
 "market": "US",
-"mcap": 1459859595.0
+"mcap": 1475246630.0
 },
 "KMX": {
 "name": "CarMax, Inc.",
@@ -23577,7 +23559,7 @@
 "industry": "Computer Manufacturing",
 "small": true,
 "market": "US",
-"mcap": 149723921.0
+"mcap": 165271921.0
 },
 "OSUR": {
 "name": "OraSure Technologies Inc.",
@@ -24738,7 +24720,7 @@
 "industry": "Restaurants",
 "small": true,
 "market": "US",
-"mcap": 211073703.0
+"mcap": 211379430.0
 },
 "PLBC": {
 "name": "Plumas Bancorp",
@@ -25053,7 +25035,7 @@
 "industry": "가공식품",
 "small": false,
 "market": "S&P400",
-"mcap": 3208459497.0
+"mcap": 3203824586.0
 },
 "POWI": {
 "name": "Power Integrations",
@@ -28779,7 +28761,7 @@
 "industry": "하드웨어·저장장치",
 "small": false,
 "market": "S&P500",
-"mcap": 13896512896.0
+"mcap": 13943748623.0
 },
 "SMFG": {
 "name": "Sumitomo Mitsui Financial Group Inc Unsponsored",
@@ -31220,6 +31202,15 @@
 "market": "S&P600",
 "mcap": 847761329.0
 },
+"TRLN": {
+"name": "Treeline Biosciences Inc.",
+"name_local": "",
+"sector": "산업재",
+"industry": "Biotechnology: Laboratory Analytical Instruments",
+"small": false,
+"market": "US",
+"mcap": 2034964000.0
+},
 "TRLV": {
 "name": "Trulieve Cannabis Corp. Subordinate Voting Shares",
 "name_local": "",
@@ -32325,7 +32316,7 @@
 "industry": "Metal Mining",
 "small": true,
 "market": "US",
-"mcap": 123138539.0
+"mcap": 123216146.0
 },
 "USB": {
 "name": "U.S. Bancorp",
@@ -34935,15 +34926,6 @@
 "industry": "지역 은행",
 "small": false,
 "market": "S&P400",
-"mcap": null
-},
-"ACA": {
-"name": "Arcosa, Inc.",
-"name_local": "",
-"sector": "산업재",
-"industry": "건설·엔지니어링",
-"small": true,
-"market": "S&P600",
 "mcap": null
 },
 "DV": {
