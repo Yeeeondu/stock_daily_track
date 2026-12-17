@@ -1351,14 +1351,6 @@
 "small": false,
 "market": "ETF"
 },
-"BSCQ": {
-"name": "Invesco BulletShares 2026 Corporate Bond ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "BSCR": {
 "name": "Invesco BulletShares 2027 Corporate Bond ETF",
 "name_local": "",
@@ -1447,14 +1439,6 @@
 "small": false,
 "market": "ETF"
 },
-"BSJQ": {
-"name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "BSJR": {
 "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF",
 "name_local": "",
@@ -1529,14 +1513,6 @@
 },
 "BSML": {
 "name": "BNY Mellon Small Cap ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"BSMQ": {
-"name": "Invesco BulletShares 2026 Municipal Bond ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -12671,14 +12647,6 @@
 "small": false,
 "market": "ETF"
 },
-"BABW": {
-"name": "Roundhill BABA WeeklyPay ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "BAGX": {
 "name": "EA Bridgeway Aggressive Investors ETF",
 "name_local": "",
@@ -14247,14 +14215,6 @@
 "small": false,
 "market": "ETF"
 },
-"BRKW": {
-"name": "Roundhill BRKB WeeklyPay ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "BRLN": {
 "name": "iShares Floating Rate Loan Active ETF",
 "name_local": "",
@@ -14761,14 +14721,6 @@
 },
 "CAAA": {
 "name": "First Trust AAA CMBS ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"CABZ": {
-"name": "Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -15840,7 +15792,7 @@
 "market": "ETF"
 },
 "CMDY": {
-"name": "iShares Bloomberg Roll Select Commodity Strategy ETF",
+"name": "iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -16057,14 +16009,6 @@
 },
 "CORP": {
 "name": "PIMCO Investment Grade Corporate Bond Exchange-Traded Fund",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"COSW": {
-"name": "Roundhill COST WeeklyPay ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -22983,6 +22927,14 @@
 "small": false,
 "market": "ETF"
 },
+"FYEG": {
+"name": "Fidelity Yield Enhanced Gold ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "FYLD": {
 "name": "Cambria Foreign Shareholder Yield ETF",
 "name_local": "",
@@ -23625,14 +23577,6 @@
 },
 "GLDU": {
 "name": "3x Gold ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"GLDW": {
-"name": "Roundhill Gold WeeklyPay ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -24721,14 +24665,6 @@
 },
 "HDGE": {
 "name": "Ranger Equity Bear Bear ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"HDLB": {
-"name": "ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -28079,6 +28015,14 @@
 "small": false,
 "market": "ETF"
 },
+"JEMP": {
+"name": "JOHCM Emerging Markets ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "JEPI": {
 "name": "JPMorgan Equity Premium Income ETF",
 "name_local": "",
@@ -28457,6 +28401,14 @@
 },
 "JOET": {
 "name": "Virtus NYSE Terranova U.S. Quality Momentum ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"JOHI": {
+"name": "JOHCM International Opportunities ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -30497,14 +30449,6 @@
 },
 "MAGA": {
 "name": "Truth Social America First ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"MAGC": {
-"name": "Roundhill China Magnificent Seven ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -32567,14 +32511,6 @@
 "small": false,
 "market": "ETF"
 },
-"NERD": {
-"name": "Roundhill Video Games ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "NETL": {
 "name": "Colterpoint Net Lease Real Estate ETF",
 "name_local": "",
@@ -32609,14 +32545,6 @@
 },
 "NFLU": {
 "name": "T-Rex 2X Long NFLX Daily Target ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"NFLW": {
-"name": "Roundhill NFLX WeeklyPay ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -42671,14 +42599,6 @@
 "small": false,
 "market": "ETF"
 },
-"TSYW": {
-"name": "Roundhill Treasury Bond WeeklyPay ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "TTDU": {
 "name": "T-REX 2X Long TTD Daily Target ETF",
 "name_local": "",
@@ -42889,14 +42809,6 @@
 },
 "UB": {
 "name": "Corgi FTSE U.S. Treasury Bond ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"UBEW": {
-"name": "Roundhill UBER WeeklyPay ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -43185,14 +43097,6 @@
 },
 "UNHU": {
 "name": "Direxion Daily UNH Bull 2X ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"UNHW": {
-"name": "Roundhill UNH WeeklyPay ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -43681,14 +43585,6 @@
 },
 "UWTU": {
 "name": "Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"UX": {
-"name": "Roundhill Uranium ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -44687,6 +44583,14 @@
 "small": false,
 "market": "ETF"
 },
+"WAGI": {
+"name": "WisdomTree AI Infrastructure Fund",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "WAGN": {
 "name": "Pabrai Wagons ETF",
 "name_local": "",
@@ -44929,14 +44833,6 @@
 },
 "WEBX": {
 "name": "Corgi Chinese Internet 2x Daily ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"WEED": {
-"name": "Roundhill Cannabis ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -45361,14 +45257,6 @@
 },
 "XBOC": {
 "name": "Innovator U.S. Equity Accelerated 9 Buffer ETF - October",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"XBOX": {
-"name": "Roundhill Ultra Short Duration No Dividend Target ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
