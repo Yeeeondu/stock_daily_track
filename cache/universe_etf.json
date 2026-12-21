@@ -575,6 +575,14 @@
 "small": false,
 "market": "ETF"
 },
+"ANGG": {
+"name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "ANGL": {
 "name": "VanEck Fallen Angel High Yield Bond ETF",
 "name_local": "",
@@ -585,6 +593,14 @@
 },
 "ANGU": {
 "name": "SEI Ang Research Enhanced U.S. Large Cap ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"ANGV": {
+"name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -3881,14 +3897,6 @@
 },
 "GKAT": {
 "name": "Scharf Global Opportunity ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"GLCR": {
-"name": "GlacierShares Nasdaq Iceland ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -7959,14 +7967,6 @@
 "small": false,
 "market": "ETF"
 },
-"SEPQ": {
-"name": "STF Tactical Growth & Income ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "SETM": {
 "name": "Sprott Critical Materials ETF",
 "name_local": "",
@@ -9129,14 +9129,6 @@
 },
 "TTEQ": {
 "name": "T. Rowe Price Technology ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"TUG": {
-"name": "STF Tactical Growth ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -18112,7 +18104,7 @@
 "market": "ETF"
 },
 "DIVZ": {
-"name": "Polen Dividend Income ETF",
+"name": "Pathfinder Quality Dividend ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -18361,6 +18353,14 @@
 },
 "DPST": {
 "name": "Direxion Daily Regional Banks Bull 3X ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"DQDE": {
+"name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -26136,7 +26136,7 @@
 "market": "ETF"
 },
 "IDVZ": {
-"name": "Polen International Dividend Income Fund",
+"name": "Pathfinder International Quality Dividend ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -38585,6 +38585,14 @@
 },
 "SEPP": {
 "name": "PGIM S&P 500 Buffer 12 ETF - September",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"SEPQ": {
+"name": "Shelton Tactical Growth & Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
