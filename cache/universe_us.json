@@ -8180,15 +8180,6 @@
 "market": "S&P600",
 "mcap": null
 },
-"ABR": {
-"name": "Arbor Realty Trust",
-"name_local": "",
-"sector": "금융",
-"industry": "모기지 리츠",
-"small": true,
-"market": "S&P600",
-"mcap": null
-},
 "ACAD": {
 "name": "Acadia Pharmaceuticals",
 "name_local": "",
@@ -8653,6 +8644,15 @@
 "name_local": "",
 "sector": "유틸리티",
 "industry": "복합 유틸리티",
+"small": true,
+"market": "S&P600",
+"mcap": null
+},
+"AVPT": {
+"name": "AvePoint",
+"name_local": "",
+"sector": "IT",
+"industry": "시스템 소프트웨어",
 "small": true,
 "market": "S&P600",
 "mcap": null
@@ -10403,6 +10403,15 @@
 "market": "S&P600",
 "mcap": null
 },
+"HURN": {
+"name": "Huron Consulting Group",
+"name_local": "",
+"sector": "산업재",
+"industry": "리서치·컨설팅",
+"small": true,
+"market": "S&P600",
+"mcap": null
+},
 "HWKN": {
 "name": "Hawkins, Inc.",
 "name_local": "",
@@ -10471,15 +10480,6 @@
 "name_local": "",
 "sector": "금융",
 "industry": "지역 은행",
-"small": true,
-"market": "S&P600",
-"mcap": null
-},
-"INDV": {
-"name": "Indivior",
-"name_local": "",
-"sector": "헬스케어",
-"industry": "제약",
 "small": true,
 "market": "S&P600",
 "mcap": null
@@ -10898,6 +10898,15 @@
 "market": "S&P600",
 "mcap": null
 },
+"LOAR": {
+"name": "Loar Holdings, Inc.",
+"name_local": "",
+"sector": "산업재",
+"industry": "항공우주·방산",
+"small": true,
+"market": "S&P600",
+"mcap": null
+},
 "LPG": {
 "name": "Dorian LPG Ltd.",
 "name_local": "",
@@ -10966,15 +10975,6 @@
 "name_local": "",
 "sector": "필수소비재",
 "industry": "가공식품",
-"small": true,
-"market": "S&P600",
-"mcap": null
-},
-"LXP": {
-"name": "Lexington Realty Trust",
-"name_local": "",
-"sector": "부동산",
-"industry": "복합 리츠",
 "small": true,
 "market": "S&P600",
 "mcap": null
@@ -11141,6 +11141,15 @@
 "market": "S&P600",
 "mcap": null
 },
+"MGRC": {
+"name": "McGrath RentCorp",
+"name_local": "",
+"sector": "산업재",
+"industry": "환경·시설 서비스",
+"small": true,
+"market": "S&P600",
+"mcap": null
+},
 "MGY": {
 "name": "Magnolia Oil & Gas, Corp.",
 "name_local": "",
@@ -11260,6 +11269,15 @@
 },
 "MSGK": {
 "name": "MSG Knickerbockers Corp.",
+"name_local": "",
+"sector": "커뮤니케이션",
+"industry": "영화·엔터",
+"small": true,
+"market": "S&P600",
+"mcap": null
+},
+"MSGR": {
+"name": "MSG Rangers Corp.",
 "name_local": "",
 "sector": "커뮤니케이션",
 "industry": "영화·엔터",
@@ -12095,15 +12113,6 @@
 "market": "S&P600",
 "mcap": null
 },
-"RAMP": {
-"name": "LiveRamp Holdings, Inc.",
-"name_local": "",
-"sector": "IT",
-"industry": "응용 소프트웨어",
-"small": true,
-"market": "S&P600",
-"mcap": null
-},
 "RAL": {
 "name": "Ralliant Corp",
 "name_local": "",
@@ -12681,7 +12690,7 @@
 "mcap": null
 },
 "SUPN": {
-"name": "Supernus, Inc.",
+"name": "Supernus, Inc",
 "name_local": "",
 "sector": "헬스케어",
 "industry": "제약",
