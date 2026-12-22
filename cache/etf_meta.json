@@ -4165,7 +4165,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-14"
+  "at": "2026-12-22"
  },
  "KNCT": {
   "holdings": [
@@ -10994,7 +10994,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-14"
+  "at": "2026-12-22"
  },
  "AVSC": {
   "holdings": [
@@ -16778,7 +16778,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-04"
+  "at": "2026-12-22"
  },
  "DIVB": {
   "holdings": [
@@ -18495,7 +18495,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "EFG": {
   "holdings": [
@@ -18719,7 +18719,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-10"
+  "at": "2026-12-22"
  },
  "EIS": {
   "holdings": [
@@ -20466,56 +20466,56 @@
    {
     "symbol": "ROP.SW",
     "name": "Roche Holding AG Ordinary Shares new",
-    "pct": 14.96
+    "pct": 14.93
    },
    {
     "symbol": "NOVN.SW",
     "name": "Novartis AG Registered Shares",
-    "pct": 12.86
+    "pct": 12.06
    },
    {
     "symbol": "NESN.SW",
     "name": "Nestle SA",
-    "pct": 11.41
+    "pct": 11.65
    },
    {
     "symbol": "UBSG.SW",
     "name": "UBS Group AG Registered Shares",
-    "pct": 5.82
+    "pct": 5.47
    },
    {
     "symbol": "ZURN.SW",
     "name": "Zurich Insurance Group AG",
-    "pct": 4.59
+    "pct": 4.55
    },
    {
     "symbol": "CFR.SW",
     "name": "Compagnie Financiere Richemont SA Class A",
-    "pct": 3.85
+    "pct": 4.48
    },
    {
     "symbol": "ABBN.SW",
     "name": "ABB Ltd",
-    "pct": 3.78
+    "pct": 4.45
    },
    {
     "symbol": "LONN.SW",
     "name": "Lonza Group Ltd",
-    "pct": 2.94
+    "pct": 3.04
    },
    {
     "symbol": "SREN.SW",
     "name": "Swiss Re AG",
-    "pct": 2.82
+    "pct": 2.73
    },
    {
-    "symbol": "GIVN.SW",
-    "name": "Givaudan SA",
-    "pct": 2.49
+    "symbol": "HOLN.SW",
+    "name": "Holcim Ltd",
+    "pct": 2.51
    }
   ],
   "count": 10,
-  "at": "2026-12-02"
+  "at": "2026-12-22"
  },
  "EWP": {
   "holdings": [
@@ -20690,7 +20690,7 @@
    {
     "symbol": "GMEXICOB.MX",
     "name": "Grupo Mexico SAB de CV Class B",
-    "pct": 14.89
+    "pct": 12.96
    },
    {
     "symbol": "GFNORTEO.MX",
@@ -20700,46 +20700,46 @@
    {
     "symbol": "FEMSAUBD.MX",
     "name": "Fomento Economico Mexicano SAB de CV Units Cons. Of 1 Shs-B- And 4 Shs-D-",
-    "pct": 8.9
+    "pct": 9.31
    },
    {
     "symbol": "AMXB.MX",
     "name": "America Movil SAB de CV Ordinary Shares - Class B",
-    "pct": 7.92
+    "pct": 8.12
    },
    {
     "symbol": "CEMEXCPO.MX",
     "name": "Cemex SAB de CV Cert Part Ord Repr 2 Shs-A- & 1 Shs-B-",
-    "pct": 4.56
+    "pct": 4.67
    },
    {
     "symbol": "WALMEX.MX",
     "name": "Wal - Mart de Mexico SAB de CV",
-    "pct": 4.37
+    "pct": 4.24
    },
    {
     "symbol": "GAPB.MX",
     "name": "Grupo Aeroportuario del Pacifico SAB de CV Class B",
-    "pct": 3.84
+    "pct": 3.81
    },
    {
     "symbol": "PE&OLES.MX",
     "name": "Industrias Penoles SAB de CV",
-    "pct": 3.4
+    "pct": 3.2
    },
    {
     "symbol": "AC.MX",
     "name": "Arca Continental SAB de CV Class B Ordinary Shares",
-    "pct": 2.83
+    "pct": 3.04
    },
    {
-    "symbol": "FUNO11.MX",
-    "name": "Fibra Uno Administracion SA de CV Certificados Bursatiles Fiduciarios Inmob",
-    "pct": 2.5
+    "symbol": "GCARSOA1.MX",
+    "name": "Grupo Carso SAB de CV Class A1",
+    "pct": 2.78
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-22"
  },
  "EWY": {
   "holdings": [
@@ -21286,22 +21286,27 @@
    {
     "symbol": "CVX",
     "name": "Chevron Corp",
-    "pct": 9.3
-   },
-   {
-    "symbol": "PM",
-    "name": "Philip Morris International Inc",
-    "pct": 6.59
-   },
-   {
-    "symbol": "PFE",
-    "name": "Pfizer Inc",
-    "pct": 6.51
+    "pct": 8.55
    },
    {
     "symbol": "VZ",
     "name": "Verizon Communications Inc",
-    "pct": 6.46
+    "pct": 7.01
+   },
+   {
+    "symbol": "PFE",
+    "name": "Pfizer Inc",
+    "pct": 6.24
+   },
+   {
+    "symbol": "PM",
+    "name": "Philip Morris International Inc",
+    "pct": 5.8
+   },
+   {
+    "symbol": "PEP",
+    "name": "PepsiCo Inc",
+    "pct": 5.28
    },
    {
     "symbol": "MO",
@@ -21309,33 +21314,28 @@
     "pct": 4.97
    },
    {
-    "symbol": "PEP",
-    "name": "PepsiCo Inc",
-    "pct": 4.95
+    "symbol": "UPS",
+    "name": "United Parcel Service Inc Class B",
+    "pct": 3.44
    },
    {
     "symbol": "ACN",
     "name": "Accenture PLC Class A",
-    "pct": 3.33
-   },
-   {
-    "symbol": "UPS",
-    "name": "United Parcel Service Inc Class B",
-    "pct": 3.24
+    "pct": 3.22
    },
    {
     "symbol": "BMY",
     "name": "Bristol-Myers Squibb Co",
-    "pct": 2.98
+    "pct": 3.03
    },
    {
     "symbol": "CMCSA",
     "name": "Comcast Corp Class A",
-    "pct": 2.48
+    "pct": 2.86
    }
   ],
   "count": 10,
-  "at": "2026-12-02"
+  "at": "2026-12-22"
  },
  "FDLO": {
   "holdings": [
@@ -22384,7 +22384,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "FHEQ": {
   "holdings": [
@@ -23924,58 +23924,58 @@
  "FTA": {
   "holdings": [
    {
-    "symbol": "OVV",
-    "name": "Ovintiv Inc",
+    "symbol": "CHTR",
+    "name": "Charter Communications Inc Class A",
+    "pct": 1.12
+   },
+   {
+    "symbol": "FISV",
+    "name": "Fiserv Inc",
+    "pct": 1.08
+   },
+   {
+    "symbol": "STZ",
+    "name": "Constellation Brands Inc Class A",
     "pct": 1.02
    },
    {
-    "symbol": "PR",
-    "name": "Permian Resources Corp Class A",
-    "pct": 1.0
-   },
-   {
-    "symbol": "COP",
-    "name": "ConocoPhillips",
+    "symbol": "ALL",
+    "name": "Allstate Corp",
     "pct": 0.99
    },
    {
-    "symbol": "EOG",
-    "name": "EOG Resources Inc",
+    "symbol": "CINF",
+    "name": "Cincinnati Financial Corp",
+    "pct": 0.99
+   },
+   {
+    "symbol": "ACGL",
+    "name": "Arch Capital Group Ltd",
+    "pct": 0.98
+   },
+   {
+    "symbol": "CMCSA",
+    "name": "Comcast Corp Class A",
+    "pct": 0.98
+   },
+   {
+    "symbol": "PCG",
+    "name": "PG&E Corp",
+    "pct": 0.97
+   },
+   {
+    "symbol": "EIX",
+    "name": "Edison International",
     "pct": 0.97
    },
    {
     "symbol": "CCL",
     "name": "Carnival Corporation Ltd",
     "pct": 0.97
-   },
-   {
-    "symbol": "ALL",
-    "name": "Allstate Corp",
-    "pct": 0.95
-   },
-   {
-    "symbol": "STZ",
-    "name": "Constellation Brands Inc Class A",
-    "pct": 0.95
-   },
-   {
-    "symbol": "CINF",
-    "name": "Cincinnati Financial Corp",
-    "pct": 0.94
-   },
-   {
-    "symbol": "OXY",
-    "name": "Occidental Petroleum Corp",
-    "pct": 0.94
-   },
-   {
-    "symbol": "FIS",
-    "name": "Fidelity National Information Services Inc",
-    "pct": 0.94
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-22"
  },
  "FTC": {
   "holdings": [
@@ -25180,7 +25180,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "GDX": {
   "holdings": [
@@ -26351,7 +26351,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-11"
+  "at": "2026-12-22"
  },
  "HDEF": {
   "holdings": [
@@ -26407,7 +26407,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "HDV": {
   "holdings": [
@@ -26463,7 +26463,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-10"
+  "at": "2026-12-22"
  },
  "HEDJ": {
   "holdings": [
@@ -27594,7 +27594,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "IDVO": {
   "holdings": [
@@ -27945,58 +27945,58 @@
  "IGE": {
   "holdings": [
    {
-    "symbol": "XOM",
-    "name": "ExxonMobil Holdings Corp",
-    "pct": 11.35
-   },
-   {
     "symbol": "CVX",
     "name": "Chevron Corp",
-    "pct": 10.96
+    "pct": 10.9
+   },
+   {
+    "symbol": "XOM",
+    "name": "ExxonMobil Holdings Corp",
+    "pct": 10.7
    },
    {
     "symbol": "COP",
     "name": "ConocoPhillips",
-    "pct": 4.4
-   },
-   {
-    "symbol": "MPC",
-    "name": "Marathon Petroleum Corp",
-    "pct": 2.97
-   },
-   {
-    "symbol": "CNQ.TO",
-    "name": "Canadian Natural Resources Ltd",
-    "pct": 2.75
-   },
-   {
-    "symbol": "VLO",
-    "name": "Valero Energy Corp",
-    "pct": 2.74
-   },
-   {
-    "symbol": "PSX",
-    "name": "Phillips 66",
-    "pct": 2.69
+    "pct": 4.31
    },
    {
     "symbol": "NEM",
     "name": "Newmont Corp",
-    "pct": 2.67
+    "pct": 2.95
    },
    {
     "symbol": "ENB.TO",
     "name": "Enbridge Inc",
-    "pct": 2.61
+    "pct": 2.74
    },
    {
-    "symbol": "SU.TO",
-    "name": "Suncor Energy Inc",
-    "pct": 2.21
+    "symbol": "MPC",
+    "name": "Marathon Petroleum Corp",
+    "pct": 2.65
+   },
+   {
+    "symbol": "PSX",
+    "name": "Phillips 66",
+    "pct": 2.53
+   },
+   {
+    "symbol": "CNQ.TO",
+    "name": "Canadian Natural Resources Ltd",
+    "pct": 2.5
+   },
+   {
+    "symbol": "VLO",
+    "name": "Valero Energy Corp",
+    "pct": 2.49
+   },
+   {
+    "symbol": "AEM.TO",
+    "name": "Agnico Eagle Mines Ltd",
+    "pct": 2.3
    }
   ],
   "count": 10,
-  "at": "2026-11-27"
+  "at": "2026-12-22"
  },
  "IGEB": {
   "holdings": [
@@ -34567,56 +34567,56 @@
    {
     "symbol": "SHEL.L",
     "name": "Shell PLC",
-    "pct": 2.61
+    "pct": 2.59
    },
    {
     "symbol": "CNQ.TO",
     "name": "Canadian Natural Resources Ltd",
-    "pct": 2.3
+    "pct": 2.31
    },
    {
     "symbol": "SU.TO",
     "name": "Suncor Energy Inc",
-    "pct": 2.27
+    "pct": 2.28
    },
    {
     "symbol": "ULVR.L",
     "name": "Unilever PLC",
-    "pct": 2.25
+    "pct": 2.24
    },
    {
     "symbol": "BNS.TO",
     "name": "Bank of Nova Scotia",
-    "pct": 2.07
+    "pct": 2.08
    },
    {
     "symbol": "NOVN.SW",
     "name": "Novartis AG Registered Shares",
-    "pct": 1.96
+    "pct": 1.97
    },
    {
     "symbol": "BHP.AX",
     "name": "BHP Group Ltd",
-    "pct": 1.92
+    "pct": 1.93
    },
    {
     "symbol": "8058.T",
     "name": "Mitsubishi Corp",
-    "pct": 1.9
+    "pct": 1.89
    },
    {
     "symbol": "ROP.SW",
     "name": "Roche Holding AG Ordinary Shares new",
-    "pct": 1.81
+    "pct": 1.82
    },
    {
     "symbol": "ALV.DE",
     "name": "Allianz SE",
-    "pct": 1.77
+    "pct": 1.78
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "MAGS": {
   "holdings": [
@@ -40281,7 +40281,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-09"
+  "at": "2026-12-22"
  },
  "REZ": {
   "holdings": [
@@ -40337,7 +40337,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-14"
+  "at": "2026-12-22"
  },
  "RGEF": {
   "holdings": [
@@ -41402,7 +41402,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-11"
+  "at": "2026-12-22"
  },
  "RWR": {
   "holdings": [
@@ -42283,7 +42283,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-07"
+  "at": "2026-12-22"
  },
  "SCHZ": {
   "holdings": [],
@@ -44266,7 +44266,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-05"
+  "at": "2026-12-22"
  },
  "SPHQ": {
   "holdings": [
@@ -46934,7 +46934,7 @@
    }
   ],
   "count": 10,
-  "at": "2026-12-14"
+  "at": "2026-12-22"
  },
  "USTB": {
   "holdings": [],
