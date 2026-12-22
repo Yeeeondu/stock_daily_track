@@ -24599,14 +24599,6 @@
 "small": false,
 "market": "ETF"
 },
-"HBIT": {
-"name": "Hedgeye Hedged Bitcoin ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "HBMX": {
 "name": "Tuttle Capital Concentrated Memory Stack ETF",
 "name_local": "",
@@ -34311,14 +34303,6 @@
 "small": false,
 "market": "ETF"
 },
-"PCHI": {
-"name": "Polen High Income ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "PCI": {
 "name": "PGIM Corporate Bond 5-10 Year ETF",
 "name_local": "",
@@ -41983,8 +41967,24 @@
 "small": false,
 "market": "ETF"
 },
+"TMSD": {
+"name": "Thornburg Short Municipal Income ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "TMSL": {
 "name": "T. Rowe Price Small-Mid Cap ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"TMUN": {
+"name": "Thornburg Municipal Income ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
