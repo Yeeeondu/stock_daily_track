@@ -15663,14 +15663,6 @@
 "small": false,
 "market": "ETF"
 },
-"CLIM": {
-"name": "Climate Global - Climate Resilient REIT Index ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "CLIP": {
 "name": "Global X 1-3 Month T-Bill ETF",
 "name_local": "",
@@ -35047,6 +35039,14 @@
 "small": false,
 "market": "ETF"
 },
+"POLS": {
+"name": "Quantify Quiver Political Capital ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "POMG": {
 "name": "PRIMECAP Odyssey Discovery ETF",
 "name_local": "",
@@ -40311,6 +40311,14 @@
 "small": false,
 "market": "ETF"
 },
+"SPYB": {
+"name": "State Street S&P 500 Laddered 10% Buffer ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "SPYC": {
 "name": "Simplify US Equity PLUS Convexity ETF",
 "name_local": "",
@@ -40353,6 +40361,14 @@
 },
 "SPYM": {
 "name": "State Street SPDR Portfolio S&P 500 ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"SPYP": {
+"name": "State Street US Equity Premium Yield ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -41967,8 +41983,24 @@
 "small": false,
 "market": "ETF"
 },
+"TMKR": {
+"name": "TIME Korea Active ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "TMLP": {
 "name": "Tortoise MLP ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"TMQQ": {
+"name": "TIME Nasdaq Active ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
