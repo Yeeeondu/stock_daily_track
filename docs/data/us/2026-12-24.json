@@ -29,7 +29,9 @@
    "ath": true,
    "since": "2024-02-07",
    "per": 135.3,
-   "rs": 92
+   "rs": 92,
+   "mcap": 15388457725.92,
+   "psr": 5.76
   },
   {
    "ticker": "MA",
@@ -53,7 +55,9 @@
    "ath": true,
    "since": "2006-05-25",
    "per": 35.9,
-   "rs": 88
+   "rs": 88,
+   "mcap": 592713801648.41,
+   "psr": 16.33
   },
   {
    "ticker": "TRGP",
@@ -77,7 +81,9 @@
    "ath": true,
    "since": "2010-12-07",
    "per": 28.0,
-   "rs": 89
+   "rs": 89,
+   "mcap": 67882276319.28,
+   "psr": 3.73
   },
   {
    "ticker": "CSCO",
@@ -101,7 +107,9 @@
    "ath": true,
    "since": "1990-02-16",
    "per": 35.4,
-   "rs": 94
+   "rs": 94,
+   "mcap": 525252371554.31995,
+   "psr": 7.84
   },
   {
    "ticker": "AMT",
@@ -125,7 +133,9 @@
    "ath": false,
    "since": "1998-02-27",
    "per": 28.8,
-   "rs": 81
+   "rs": 81,
+   "mcap": 94742256650.95,
+   "psr": 8.61
   },
   {
    "ticker": "WELL",
@@ -149,7 +159,9 @@
    "ath": true,
    "since": "1980-03-19",
    "per": 113.1,
-   "rs": 87
+   "rs": 87,
+   "mcap": 195734447547.03,
+   "psr": 14.19
   },
   {
    "ticker": "V",
@@ -173,7 +185,9 @@
    "ath": true,
    "since": "2008-03-19",
    "per": 35.9,
-   "rs": 90
+   "rs": 90,
+   "mcap": 770875061350.55,
+   "psr": 16.79
   },
   {
    "ticker": "CVLT",
@@ -197,7 +211,9 @@
    "ath": false,
    "since": "2006-09-22",
    "per": 95.7,
-   "rs": 97
+   "rs": 97,
+   "mcap": 7560237690.889999,
+   "psr": 6.04
   },
   {
    "ticker": "TKO",
@@ -221,7 +237,9 @@
    "ath": true,
    "since": "1999-10-19",
    "per": 60.7,
-   "rs": 76
+   "rs": 76,
+   "mcap": 16447554448.550001,
+   "psr": 2.97
   },
   {
    "ticker": "FTNT",
@@ -245,7 +263,9 @@
    "ath": true,
    "since": "2009-11-18",
    "per": 66.1,
-   "rs": 98
+   "rs": 98,
+   "mcap": 148514227045.74,
+   "psr": 18.84
   },
   {
    "ticker": "TMO",
@@ -269,7 +289,9 @@
    "ath": true,
    "since": "1980-03-17",
    "per": 38.4,
-   "rs": 87
+   "rs": 87,
+   "mcap": 269835591188.36,
+   "psr": 5.7
   },
   {
    "ticker": "ANET",
@@ -292,8 +314,10 @@
    "ref": 232.39,
    "ath": true,
    "since": "2014-06-06",
-   "per": 62.9,
-   "rs": 96
+   "per": 60.6,
+   "rs": 96,
+   "mcap": 285781608177.0,
+   "psr": 24.04
   },
   {
    "ticker": "PLMR",
@@ -317,7 +341,9 @@
    "ath": false,
    "since": "2019-04-17",
    "per": 22.0,
-   "rs": 94
+   "rs": 94,
+   "mcap": 4608452761.74,
+   "psr": 3.74
   },
   {
    "ticker": "DIS",
@@ -341,7 +367,9 @@
    "ath": false,
    "since": "1962-01-02",
    "per": 24.2,
-   "rs": 92
+   "rs": 92,
+   "mcap": 232753202858.36002,
+   "psr": 2.27
   },
   {
    "ticker": "PANW",
@@ -365,7 +393,9 @@
    "ath": true,
    "since": "2012-07-20",
    "per": 878.9,
-   "rs": 99
+   "rs": 99,
+   "mcap": 411279950000.0,
+   "psr": 33.03
   },
   {
    "ticker": "LYV",
@@ -388,7 +418,10 @@
    "ref": 197.56,
    "ath": true,
    "since": "2005-12-21",
-   "rs": 84
+   "rs": 84,
+   "mcap": 46550067242.5,
+   "per": null,
+   "psr": 1.67
   },
   {
    "ticker": "NATL",
@@ -412,7 +445,9 @@
    "ath": true,
    "since": "2023-10-11",
    "per": 14.4,
-   "rs": 78
+   "rs": 78,
+   "mcap": 3738400484.48,
+   "psr": 0.85
   },
   {
    "ticker": "CR",
@@ -436,7 +471,9 @@
    "ath": true,
    "since": "2023-03-29",
    "per": 40.0,
-   "rs": 80
+   "rs": 80,
+   "mcap": 13462980850.82,
+   "psr": 4.88
   },
   {
    "ticker": "ADT",
@@ -460,7 +497,9 @@
    "ath": false,
    "since": "2018-01-19",
    "per": 13.2,
-   "rs": 96
+   "rs": 96,
+   "mcap": 6767106360.0,
+   "psr": 1.3
   }
  ],
  "top_d1": [
@@ -482,7 +521,10 @@
    "rel1m": -18.64,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "mcap": 898411700.1600001,
+   "per": null,
+   "psr": 0.05
   },
   {
    "ticker": "OI",
@@ -511,7 +553,10 @@
    ],
    "turnover": 9596358,
    "chart": true,
-   "rs": 1
+   "rs": 1,
+   "mcap": 672730206.4300001,
+   "per": null,
+   "psr": 0.11
   },
   {
    "ticker": "ADIG",
@@ -532,7 +577,10 @@
    "above50": false,
    "above200": null,
    "score": 12.99,
-   "rs": null
+   "rs": null,
+   "mcap": 759261528.45,
+   "per": null,
+   "psr": 0.15
   },
   {
    "ticker": "FUN",
@@ -552,7 +600,10 @@
    "rel1m": -19.08,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "mcap": 980128085.1800001,
+   "per": null,
+   "psr": 0.34
   },
   {
    "ticker": "CLSK",
@@ -581,7 +632,10 @@
    ],
    "turnover": 57243550,
    "chart": true,
-   "rs": 1
+   "rs": 1,
+   "mcap": 1432803597.5,
+   "per": null,
+   "psr": 2.49
   },
   {
    "ticker": "GNRC",
@@ -603,7 +657,9 @@
    "above200": true,
    "score": 19.58,
    "per": 46.2,
-   "rs": 83
+   "rs": 83,
+   "mcap": 14130810638.1,
+   "psr": 3.06
   },
   {
    "ticker": "CCOI",
@@ -624,7 +680,10 @@
    "above50": false,
    "above200": false,
    "score": 39.07,
-   "rs": 1
+   "rs": 1,
+   "mcap": 216592425.09000003,
+   "per": null,
+   "psr": 0.25
   },
   {
    "ticker": "TPR",
@@ -659,7 +718,9 @@
    "turnover": 307742148,
    "chart": true,
    "per": 16.7,
-   "rs": 49
+   "rs": 49,
+   "mcap": 25521597335.52,
+   "psr": 3.11
   },
   {
    "ticker": "CXM",
@@ -680,7 +741,9 @@
    "above50": false,
    "above200": false,
    "per": 58.3,
-   "rs": 52
+   "rs": 52,
+   "mcap": 768160951.58,
+   "psr": 0.88
   },
   {
    "ticker": "SAFE",
@@ -701,7 +764,9 @@
    "above50": false,
    "above200": false,
    "per": 5.4,
-   "rs": 3
+   "rs": 3,
+   "mcap": 603283233.4799999,
+   "psr": 1.32
   },
   {
    "ticker": "SMPL",
@@ -722,7 +787,10 @@
    "above50": true,
    "above200": true,
    "score": 18.54,
-   "rs": 64
+   "rs": 64,
+   "mcap": 1171916482.02,
+   "per": null,
+   "psr": 0.86
   },
   {
    "ticker": "FLO",
@@ -742,8 +810,10 @@
    "rel1m": -2.22,
    "above50": false,
    "above200": false,
-   "per": 28.9,
-   "rs": 6
+   "per": 34.7,
+   "rs": 6,
+   "mcap": 1102823462.0,
+   "psr": 0.21
   },
   {
    "ticker": "MFP",
@@ -765,7 +835,9 @@
    "above200": null,
    "score": 19.4,
    "per": 100.9,
-   "rs": null
+   "rs": null,
+   "mcap": 2369684037.3,
+   "psr": 2.46
   },
   {
    "ticker": "LVS",
@@ -786,7 +858,9 @@
    "above50": false,
    "above200": false,
    "per": 15.0,
-   "rs": 10
+   "rs": 10,
+   "mcap": 22954108769.13,
+   "psr": 1.69
   },
   {
    "ticker": "LYFT",
@@ -815,8 +889,10 @@
    ],
    "turnover": 101267425,
    "chart": true,
-   "per": 2.4,
-   "rs": 62
+   "per": 2.6,
+   "rs": 62,
+   "mcap": 6129477515.62,
+   "psr": 0.89
   },
   {
    "ticker": "AXON",
@@ -838,7 +914,9 @@
    "above200": false,
    "score": 37.77,
    "per": 146.4,
-   "rs": 34
+   "rs": 34,
+   "mcap": 35873552617.36,
+   "psr": 10.5
   },
   {
    "ticker": "GME",
@@ -858,8 +936,10 @@
    "rel1m": -22.33,
    "above50": false,
    "above200": false,
-   "per": 16.0,
-   "rs": 44
+   "per": 15.2,
+   "rs": 44,
+   "mcap": 11218547877.46,
+   "psr": 3.23
   },
   {
    "ticker": "VSNT",
@@ -880,8 +960,10 @@
    "above50": true,
    "above200": true,
    "score": 32.9,
-   "per": 8.4,
-   "rs": 80
+   "per": 8.2,
+   "rs": 80,
+   "mcap": 5826099082.440001,
+   "psr": 0.89
   },
   {
    "ticker": "CRI",
@@ -916,7 +998,9 @@
    "turnover": 17774381,
    "chart": true,
    "per": 5.8,
-   "rs": 50
+   "rs": 50,
+   "mcap": 1273229750.0,
+   "psr": 0.43
   },
   {
    "ticker": "MP",
@@ -937,7 +1021,10 @@
    "above50": true,
    "above200": false,
    "score": 34.46,
-   "rs": 12
+   "rs": 12,
+   "mcap": 7408817082.56,
+   "per": null,
+   "psr": 14.29
   },
   {
    "ticker": "COIN",
@@ -966,7 +1053,10 @@
    ],
    "turnover": 584713218,
    "chart": true,
-   "rs": 1
+   "rs": 1,
+   "mcap": 22757767486.44,
+   "per": null,
+   "psr": 4.18
   },
   {
    "ticker": "NXRT",
@@ -987,7 +1077,10 @@
    "above50": true,
    "above200": false,
    "score": 15.9,
-   "rs": 5
+   "rs": 5,
+   "mcap": 430003352.78999996,
+   "per": null,
+   "psr": 1.69
   },
   {
    "ticker": "CWEN",
@@ -1008,7 +1101,10 @@
    "above50": true,
    "above200": false,
    "score": 11.59,
-   "rs": 46
+   "rs": 46,
+   "mcap": 4052090662.3999996,
+   "per": null,
+   "psr": 2.43
   },
   {
    "ticker": "CRBG",
@@ -1038,7 +1134,9 @@
    "turnover": 102037091,
    "chart": true,
    "per": 7.4,
-   "rs": 64
+   "rs": 64,
+   "mcap": 14447781267.45,
+   "psr": 0.71
   },
   {
    "ticker": "SKYD",
@@ -1059,7 +1157,10 @@
    "above50": true,
    "above200": false,
    "score": 32.26,
-   "rs": 20
+   "rs": 20,
+   "mcap": 41856231046.35,
+   "per": null,
+   "psr": 1.42
   },
   {
    "ticker": "SPHR",
@@ -1088,7 +1189,10 @@
    ],
    "turnover": 35375687,
    "chart": true,
-   "rs": 67
+   "rs": 67,
+   "mcap": 4079220722.4999995,
+   "per": null,
+   "psr": 2.98
   },
   {
    "ticker": "TSCO",
@@ -1123,7 +1227,9 @@
    "turnover": 137977422,
    "chart": true,
    "per": 19.6,
-   "rs": 44
+   "rs": 44,
+   "mcap": 18943496895.7,
+   "psr": 1.19
   },
   {
    "ticker": "TRMB",
@@ -1153,7 +1259,10 @@
    "turnover": 61017856,
    "score": 3.66,
    "chart": true,
-   "rs": 37
+   "rs": 37,
+   "mcap": 13362574528.289999,
+   "per": null,
+   "psr": 3.47
   },
   {
    "ticker": "RUN",
@@ -1174,8 +1283,10 @@
    "above50": true,
    "above200": false,
    "score": 21.85,
-   "per": 4.2,
-   "rs": 8
+   "per": 4.1,
+   "rs": 8,
+   "mcap": 1986497026.8100002,
+   "psr": 0.52
   },
   {
    "ticker": "PZZA",
@@ -1196,7 +1307,9 @@
    "above50": false,
    "above200": false,
    "per": 22.2,
-   "rs": 3
+   "rs": 3,
+   "mcap": 555424746.12,
+   "psr": 0.29
   },
   {
    "ticker": "PATH",
@@ -1217,7 +1330,9 @@
    "above50": false,
    "above200": false,
    "per": 18.9,
-   "rs": 9
+   "rs": 9,
+   "mcap": 4312510488.96,
+   "psr": 2.43
   },
   {
    "ticker": "CHDN",
@@ -1247,7 +1362,9 @@
    "turnover": 55495762,
    "chart": true,
    "per": 14.9,
-   "rs": 63
+   "rs": 63,
+   "mcap": 6590923083.3,
+   "psr": 2.19
   },
   {
    "ticker": "HUBG",
@@ -1268,7 +1385,9 @@
    "above50": false,
    "above200": false,
    "per": 10.6,
-   "rs": 1
+   "rs": 1,
+   "mcap": 1135243095.1799998,
+   "psr": 0.3
   },
   {
    "ticker": "QDEL",
@@ -1297,7 +1416,10 @@
    ],
    "turnover": 16647957,
    "chart": true,
-   "rs": 2
+   "rs": 2,
+   "mcap": 577717990.96,
+   "per": null,
+   "psr": 0.22
   },
   {
    "ticker": "EQH",
@@ -1327,7 +1449,9 @@
    "turnover": 56177637,
    "chart": true,
    "per": 10.1,
-   "rs": 63
+   "rs": 63,
+   "mcap": 13640544559.949999,
+   "psr": 1.04
   },
   {
    "ticker": "VRRM",
@@ -1348,7 +1472,9 @@
    "above50": false,
    "above200": false,
    "per": 6.9,
-   "rs": 1
+   "rs": 1,
+   "mcap": 252335509.38,
+   "psr": 0.25
   },
   {
    "ticker": "GPK",
@@ -1369,7 +1495,9 @@
    "above50": true,
    "above200": true,
    "per": 42.8,
-   "rs": 50
+   "rs": 50,
+   "mcap": 3171124371.2400002,
+   "psr": 0.37
   },
   {
    "ticker": "FMC",
@@ -1389,7 +1517,10 @@
    "rel1m": -21.9,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "mcap": 527342972.61,
+   "per": null,
+   "psr": 0.19
   },
   {
    "ticker": "YOU",
@@ -1411,7 +1542,9 @@
    "above200": true,
    "score": 4.5,
    "per": 32.1,
-   "rs": 86
+   "rs": 86,
+   "mcap": 5434168173.25,
+   "psr": 5.11
   },
   {
    "ticker": "NSP",
@@ -1441,7 +1574,9 @@
    "turnover": 5375524,
    "chart": true,
    "per": 615.3,
-   "rs": 70
+   "rs": 70,
+   "mcap": 1640799285.42,
+   "psr": 0.24
   },
   {
    "ticker": "WGO",
@@ -1461,8 +1596,10 @@
    "rel1m": -29.93,
    "above50": false,
    "above200": false,
-   "per": 29.9,
-   "rs": 8
+   "per": 20.4,
+   "rs": 8,
+   "mcap": 663212141.98,
+   "psr": 0.25
   },
   {
    "ticker": "CHTR",
@@ -1484,7 +1621,9 @@
    "above200": true,
    "score": 35.87,
    "per": 17.3,
-   "rs": 88
+   "rs": 88,
+   "mcap": 21113369963.4,
+   "psr": 0.38
   },
   {
    "ticker": "MOH",
@@ -1505,7 +1644,10 @@
    "above50": true,
    "above200": true,
    "score": 11.6,
-   "rs": 89
+   "rs": 89,
+   "mcap": 11947014000.0,
+   "per": null,
+   "psr": 0.28
   },
   {
    "ticker": "HPQ",
@@ -1526,8 +1668,10 @@
    "above50": true,
    "above200": true,
    "score": 25.11,
-   "per": 12.3,
-   "rs": 92
+   "per": 12.2,
+   "rs": 92,
+   "mcap": 29178699885.179996,
+   "psr": 0.48
   },
   {
    "ticker": "WDFC",
@@ -1557,7 +1701,9 @@
    "turnover": 12628061,
    "chart": true,
    "per": 37.8,
-   "rs": 65
+   "rs": 65,
+   "mcap": 3080137165.17,
+   "psr": 4.48
   },
   {
    "ticker": "APPF",
@@ -1578,7 +1724,9 @@
    "above50": false,
    "above200": true,
    "per": 42.7,
-   "rs": 69
+   "rs": 69,
+   "mcap": 5015826792.900001,
+   "psr": 4.61
   },
   {
    "ticker": "KHC",
@@ -1607,7 +1755,10 @@
    ],
    "turnover": 132289989,
    "chart": true,
-   "rs": 58
+   "rs": 58,
+   "mcap": 29086677203.22,
+   "per": null,
+   "psr": 1.17
   },
   {
    "ticker": "NOW",
@@ -1628,7 +1779,9 @@
    "above50": false,
    "above200": false,
    "per": 57.7,
-   "rs": 4
+   "rs": 4,
+   "mcap": 83303218420.0,
+   "psr": 5.4
   },
   {
    "ticker": "MARA",
@@ -1648,7 +1801,10 @@
    "rel1m": -12.62,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "mcap": 1898291374.7,
+   "per": null,
+   "psr": 2.65
   },
   {
    "ticker": "VC",
@@ -1679,7 +1835,9 @@
    "score": 8.83,
    "chart": true,
    "per": 23.5,
-   "rs": 31
+   "rs": 31,
+   "mcap": 2135012749.76,
+   "psr": 0.56
   }
  ],
  "top_w1": [
@@ -1726,7 +1884,7 @@
    "above50": true,
    "above200": true,
    "score": 57.78,
-   "per": 24.5,
+   "per": 25.5,
    "rs": 52,
    "mcap": 32122763644.8,
    "psr": 0.8
@@ -1774,7 +1932,7 @@
    "above50": true,
    "above200": true,
    "score": 56.67,
-   "per": 163.6,
+   "per": 153.6,
    "rs": 98,
    "mcap": 44724664156.84,
    "psr": 9.4
@@ -1798,7 +1956,7 @@
    "above50": true,
    "above200": false,
    "score": 40.89,
-   "per": 30.7,
+   "per": 31.9,
    "rs": 35,
    "mcap": 32811814003.24,
    "psr": 1.06
@@ -1846,7 +2004,7 @@
    "above50": true,
    "above200": true,
    "score": 87.01,
-   "per": 598.1,
+   "per": 578.4,
    "rs": 98,
    "mcap": 26324553147.19,
    "psr": 32.55
@@ -1893,7 +2051,7 @@
    "rel1m": -5.82,
    "above50": false,
    "above200": false,
-   "per": 404.7,
+   "per": 455.4,
    "rs": 4,
    "mcap": 1197932635.28,
    "psr": 1.09
@@ -1917,7 +2075,7 @@
    "above50": false,
    "above200": false,
    "score": 28.89,
-   "per": 27.5,
+   "per": 30.2,
    "rs": 3,
    "mcap": 7953744249.6,
    "psr": 2.08
@@ -1941,7 +2099,7 @@
    "above50": false,
    "above200": false,
    "score": 41.36,
-   "per": 269.6,
+   "per": 278.2,
    "rs": 57,
    "mcap": 68513804542.96,
    "psr": 16.01
@@ -1988,7 +2146,7 @@
    "rel1m": -2.96,
    "above50": true,
    "above200": true,
-   "per": 102.8,
+   "per": 109.6,
    "rs": 95,
    "mcap": 848783828457.3201,
    "psr": 18.68
@@ -2012,7 +2170,7 @@
    "above50": true,
    "above200": false,
    "score": 40.0,
-   "per": 42.7,
+   "per": 41.8,
    "rs": 43,
    "mcap": 1472239909.28,
    "psr": 1.64
@@ -2036,7 +2194,7 @@
    "above50": false,
    "above200": false,
    "score": 50.35,
-   "per": 5.0,
+   "per": 4.7,
    "rs": 1,
    "mcap": 1266135000.0,
    "psr": 1.16
@@ -2069,7 +2227,7 @@
    "turnover": 2597502534,
    "score": 22.26,
    "chart": true,
-   "per": 22.6,
+   "per": 22.0,
    "rs": 43,
    "mcap": 96224699289.68001,
    "psr": 2.81
@@ -2093,7 +2251,7 @@
    "above50": false,
    "above200": false,
    "score": 18.54,
-   "per": 15.3,
+   "per": 16.7,
    "rs": 87,
    "mcap": 2631974552.2200003,
    "psr": 1.52
@@ -2117,7 +2275,7 @@
    "above50": true,
    "above200": false,
    "score": 42.46,
-   "per": 131.1,
+   "per": 128.2,
    "rs": 86,
    "mcap": 62936439387.43,
    "psr": 16.43
@@ -2141,7 +2299,7 @@
    "above50": false,
    "above200": false,
    "score": 24.67,
-   "per": 5.8,
+   "per": 5.7,
    "rs": 21,
    "mcap": 17179465184.019999,
    "psr": 0.32
@@ -2165,7 +2323,7 @@
    "above50": false,
    "above200": false,
    "score": 27.71,
-   "per": 46.0,
+   "per": 50.5,
    "rs": 10,
    "mcap": 41577021007.2,
    "psr": 6.43
@@ -2189,7 +2347,7 @@
    "above50": true,
    "above200": true,
    "score": 32.68,
-   "per": 26.3,
+   "per": 24.3,
    "rs": 96,
    "mcap": 38712257406.78,
    "psr": 4.85
@@ -2213,7 +2371,7 @@
    "above50": true,
    "above200": false,
    "score": 36.33,
-   "per": 31.5,
+   "per": 32.2,
    "rs": 73,
    "mcap": 140851809649.13,
    "psr": 10.21
@@ -2261,7 +2419,7 @@
    "above50": true,
    "above200": false,
    "score": 37.26,
-   "per": 43.0,
+   "per": 47.8,
    "rs": 45,
    "mcap": 11741974066.32,
    "psr": 8.83
@@ -2285,7 +2443,7 @@
    "above50": true,
    "above200": false,
    "score": 43.8,
-   "per": 12.7,
+   "per": 12.8,
    "rs": 67,
    "mcap": 136665425511.90001,
    "psr": 9.44
@@ -2341,7 +2499,7 @@
    "turnover": 3311685606,
    "score": 22.24,
    "chart": true,
-   "per": 21.4,
+   "per": 21.5,
    "rs": 31,
    "mcap": 216415849785.56,
    "psr": 4.91
@@ -2365,7 +2523,7 @@
    "above50": true,
    "above200": true,
    "score": 32.94,
-   "per": 62.9,
+   "per": 60.6,
    "rs": 96,
    "mcap": 285781608177.0,
    "psr": 24.04
@@ -2389,7 +2547,7 @@
    "above50": true,
    "above200": true,
    "score": 31.42,
-   "per": 18.4,
+   "per": 18.5,
    "rs": 79,
    "mcap": 3293996807.7000003,
    "psr": 2.23
@@ -2413,7 +2571,7 @@
    "above50": true,
    "above200": false,
    "score": 38.88,
-   "per": 55.8,
+   "per": 63.1,
    "rs": 40,
    "mcap": 20871627227.22,
    "psr": 15.72
@@ -2437,7 +2595,7 @@
    "above50": true,
    "above200": false,
    "score": 41.01,
-   "per": 480.0,
+   "per": 530.7,
    "rs": 38,
    "mcap": 15872796862.019999,
    "psr": 23.24
@@ -2460,7 +2618,7 @@
    "rel1m": -6.49,
    "above50": false,
    "above200": false,
-   "per": 62.1,
+   "per": 71.0,
    "rs": 3,
    "mcap": 1974519746.03,
    "psr": 0.81
@@ -2508,7 +2666,7 @@
    "above50": true,
    "above200": false,
    "score": 38.41,
-   "per": 39.0,
+   "per": 40.3,
    "rs": 32,
    "mcap": 10438645657.95,
    "psr": 13.11
@@ -2532,7 +2690,7 @@
    "above50": false,
    "above200": false,
    "score": 27.88,
-   "per": 15.4,
+   "per": 14.7,
    "rs": 95,
    "mcap": 108250282413.0,
    "psr": 0.6
@@ -2556,7 +2714,7 @@
    "above50": false,
    "above200": false,
    "score": 35.05,
-   "per": 100.4,
+   "per": 110.2,
    "rs": 58,
    "mcap": 153860640000.0,
    "psr": 14.6
@@ -2589,7 +2747,7 @@
    "turnover": 528205799,
    "score": 25.68,
    "chart": true,
-   "per": 40.1,
+   "per": 40.2,
    "rs": 92,
    "mcap": 35300664000.0,
    "psr": 7.78
@@ -2613,7 +2771,7 @@
    "above50": false,
    "above200": false,
    "score": 22.18,
-   "per": 285.6,
+   "per": 299.7,
    "rs": 24,
    "mcap": 10253923223.5,
    "psr": 9.3
@@ -2637,7 +2795,7 @@
    "above50": true,
    "above200": true,
    "score": 38.99,
-   "per": 76.7,
+   "per": 83.7,
    "rs": 97,
    "mcap": 4392271198.08,
    "psr": 3.34
@@ -2661,7 +2819,7 @@
    "above50": true,
    "above200": false,
    "score": 31.45,
-   "per": 25.7,
+   "per": 25.1,
    "rs": 32,
    "mcap": 4947110952.18,
    "psr": 3.66
@@ -2685,7 +2843,7 @@
    "above50": true,
    "above200": false,
    "score": 34.38,
-   "per": 26.3,
+   "per": 29.2,
    "rs": 7,
    "mcap": 13836965698.4,
    "psr": 2.69
@@ -2709,7 +2867,7 @@
    "above50": true,
    "above200": true,
    "score": 49.88,
-   "per": 72.0,
+   "per": 63.1,
    "rs": 99,
    "mcap": 3534012261.18,
    "psr": 10.81
@@ -2733,7 +2891,7 @@
    "above50": true,
    "above200": true,
    "score": 31.36,
-   "per": 28.1,
+   "per": 27.9,
    "rs": 87,
    "mcap": 8552054121.75,
    "psr": 0.28
@@ -2757,7 +2915,7 @@
    "above50": true,
    "above200": true,
    "score": 25.56,
-   "per": 74.8,
+   "per": 76.9,
    "rs": 73,
    "mcap": 4914376134.839999,
    "psr": 5.25
@@ -2781,7 +2939,7 @@
    "above50": true,
    "above200": true,
    "score": 33.08,
-   "per": 13.7,
+   "per": 13.2,
    "rs": 75,
    "mcap": 2339532248.1600003,
    "psr": 2.36
@@ -2805,7 +2963,7 @@
    "above50": true,
    "above200": false,
    "score": 29.36,
-   "per": 25.5,
+   "per": 27.0,
    "rs": 37,
    "mcap": 9707794551.84,
    "psr": 0.67
@@ -2862,7 +3020,7 @@
    "above50": true,
    "above200": false,
    "score": 33.68,
-   "per": 128.7,
+   "per": 150.8,
    "rs": 52,
    "mcap": 8897462373.96,
    "psr": 5.27
@@ -2886,7 +3044,7 @@
    "above50": true,
    "above200": false,
    "score": 31.73,
-   "per": 205.9,
+   "per": 214.4,
    "rs": 30,
    "mcap": 6396378973.599999,
    "psr": 6.34
@@ -2938,7 +3096,9 @@
    "above200": true,
    "score": 58.74,
    "per": 66.1,
-   "rs": 98
+   "rs": 98,
+   "mcap": 148514227045.74,
+   "psr": 18.84
   },
   {
    "ticker": "P",
@@ -2959,8 +3119,10 @@
    "above50": true,
    "above200": true,
    "score": 56.91,
-   "per": 163.6,
-   "rs": 98
+   "per": 153.6,
+   "rs": 98,
+   "mcap": 44724664156.84,
+   "psr": 9.4
   },
   {
    "ticker": "ATEN",
@@ -2981,8 +3143,10 @@
    "above50": true,
    "above200": true,
    "score": 56.06,
-   "per": 72.0,
-   "rs": 99
+   "per": 63.1,
+   "rs": 99,
+   "mcap": 3534012261.18,
+   "psr": 10.81
   },
   {
    "ticker": "AGX",
@@ -3003,8 +3167,10 @@
    "above50": true,
    "above200": false,
    "score": 43.24,
-   "per": 25.7,
-   "rs": 32
+   "per": 25.1,
+   "rs": 32,
+   "mcap": 4947110952.18,
+   "psr": 3.66
   },
   {
    "ticker": "PANW",
@@ -3026,7 +3192,9 @@
    "above200": true,
    "score": 42.97,
    "per": 878.9,
-   "rs": 99
+   "rs": 99,
+   "mcap": 411279950000.0,
+   "psr": 33.03
   },
   {
    "ticker": "CLF",
@@ -3047,7 +3215,10 @@
    "above50": true,
    "above200": true,
    "score": 42.87,
-   "rs": 86
+   "rs": 86,
+   "mcap": 7788484785.900001,
+   "per": null,
+   "psr": 0.39
   },
   {
    "ticker": "LUMN",
@@ -3068,7 +3239,10 @@
    "above50": true,
    "above200": false,
    "score": 42.19,
-   "rs": 10
+   "rs": 10,
+   "mcap": 5464526188.099999,
+   "per": null,
+   "psr": 0.48
   },
   {
    "ticker": "CSCO",
@@ -3090,7 +3264,9 @@
    "above200": true,
    "score": 41.7,
    "per": 35.4,
-   "rs": 94
+   "rs": 94,
+   "mcap": 525252371554.31995,
+   "psr": 7.84
   },
   {
    "ticker": "ANET",
@@ -3111,8 +3287,10 @@
    "above50": true,
    "above200": true,
    "score": 39.46,
-   "per": 62.9,
-   "rs": 96
+   "per": 60.6,
+   "rs": 96,
+   "mcap": 285781608177.0,
+   "psr": 24.04
   },
   {
    "ticker": "CCOI",
@@ -3133,7 +3311,10 @@
    "above50": false,
    "above200": false,
    "score": 39.07,
-   "rs": 1
+   "rs": 1,
+   "mcap": 216592425.09000003,
+   "per": null,
+   "psr": 0.25
   },
   {
    "ticker": "APP",
@@ -3155,7 +3336,9 @@
    "above200": true,
    "score": 38.58,
    "per": 34.1,
-   "rs": 87
+   "rs": 87,
+   "mcap": 152331278609.69998,
+   "psr": 20.02
   },
   {
    "ticker": "PRIM",
@@ -3176,8 +3359,10 @@
    "above50": true,
    "above200": false,
    "score": 38.55,
-   "per": 42.7,
-   "rs": 12
+   "per": 41.1,
+   "rs": 12,
+   "mcap": 3969068723.12,
+   "psr": 0.56
   },
   {
    "ticker": "AXON",
@@ -3199,7 +3384,9 @@
    "above200": false,
    "score": 37.77,
    "per": 146.4,
-   "rs": 34
+   "rs": 34,
+   "mcap": 35873552617.36,
+   "psr": 10.5
   },
   {
    "ticker": "NOVT",
@@ -3221,7 +3408,9 @@
    "above200": true,
    "score": 36.4,
    "per": 107.7,
-   "rs": 55
+   "rs": 55,
+   "mcap": 5377890131.21,
+   "psr": 4.95
   },
   {
    "ticker": "CHTR",
@@ -3243,7 +3432,9 @@
    "above200": true,
    "score": 35.87,
    "per": 17.3,
-   "rs": 88
+   "rs": 88,
+   "mcap": 21113369963.4,
+   "psr": 0.38
   },
   {
    "ticker": "UTI",
@@ -3264,8 +3455,10 @@
    "above50": true,
    "above200": false,
    "score": 35.85,
-   "per": 42.7,
-   "rs": 43
+   "per": 41.8,
+   "rs": 43,
+   "mcap": 1472239909.28,
+   "psr": 1.64
   },
   {
    "ticker": "RDDT",
@@ -3287,7 +3480,9 @@
    "above200": false,
    "score": 35.81,
    "per": 23.5,
-   "rs": 6
+   "rs": 6,
+   "mcap": 16938018979.289999,
+   "psr": 5.48
   },
   {
    "ticker": "CHWY",
@@ -3309,7 +3504,9 @@
    "above200": true,
    "score": 35.71,
    "per": 37.8,
-   "rs": 86
+   "rs": 86,
+   "mcap": 5811178244.12,
+   "psr": 0.44
   },
   {
    "ticker": "MP",
@@ -3330,7 +3527,10 @@
    "above50": true,
    "above200": false,
    "score": 34.46,
-   "rs": 12
+   "rs": 12,
+   "mcap": 7408817082.56,
+   "per": null,
+   "psr": 14.29
   },
   {
    "ticker": "ATI",
@@ -3352,7 +3552,9 @@
    "above200": true,
    "score": 33.28,
    "per": 56.1,
-   "rs": 95
+   "rs": 95,
+   "mcap": 30467747391.04,
+   "psr": 6.08
   },
   {
    "ticker": "VSNT",
@@ -3373,8 +3575,10 @@
    "above50": true,
    "above200": true,
    "score": 32.9,
-   "per": 8.4,
-   "rs": 80
+   "per": 8.2,
+   "rs": 80,
+   "mcap": 5826099082.440001,
+   "psr": 0.89
   },
   {
    "ticker": "TLN",
@@ -3395,7 +3599,10 @@
    "above50": true,
    "above200": true,
    "score": 32.68,
-   "rs": 90
+   "rs": 90,
+   "mcap": 19112753667.84,
+   "per": null,
+   "psr": 4.27
   },
   {
    "ticker": "SKYD",
@@ -3416,7 +3623,10 @@
    "above50": true,
    "above200": false,
    "score": 32.26,
-   "rs": 20
+   "rs": 20,
+   "mcap": 41856231046.35,
+   "per": null,
+   "psr": 1.42
   },
   {
    "ticker": "AKAM",
@@ -3438,7 +3648,9 @@
    "above200": true,
    "score": 31.81,
    "per": 46.1,
-   "rs": 64
+   "rs": 64,
+   "mcap": 17104137863.25,
+   "psr": 3.9
   },
   {
    "ticker": "KRMN",
@@ -3460,7 +3672,9 @@
    "above200": false,
    "score": 30.46,
    "per": 86.3,
-   "rs": 10
+   "rs": 10,
+   "mcap": 5034955566.92,
+   "psr": 7.52
   },
   {
    "ticker": "PLTR",
@@ -3482,7 +3696,9 @@
    "above200": true,
    "score": 29.56,
    "per": 139.7,
-   "rs": 91
+   "rs": 91,
+   "mcap": 480163783782.56,
+   "psr": 65.88
   },
   {
    "ticker": "PRLB",
@@ -3503,8 +3719,10 @@
    "above50": true,
    "above200": true,
    "score": 28.64,
-   "per": 52.8,
-   "rs": 59
+   "per": 53.6,
+   "rs": 59,
+   "mcap": 1841953875.0,
+   "psr": 3.18
   },
   {
    "ticker": "HPE",
@@ -3526,7 +3744,9 @@
    "above200": true,
    "score": 28.25,
    "per": 16.6,
-   "rs": 93
+   "rs": 93,
+   "mcap": 66887332743.72,
+   "psr": 1.43
   },
   {
    "ticker": "RELY",
@@ -3548,7 +3768,9 @@
    "above200": true,
    "score": 28.2,
    "per": 16.6,
-   "rs": 96
+   "rs": 96,
+   "mcap": 5861804292.3,
+   "psr": 3.09
   },
   {
    "ticker": "NTAP",
@@ -3569,8 +3791,10 @@
    "above50": true,
    "above200": true,
    "score": 28.14,
-   "per": 26.3,
-   "rs": 96
+   "per": 24.3,
+   "rs": 96,
+   "mcap": 38712257406.78,
+   "psr": 4.85
   },
   {
    "ticker": "VCYT",
@@ -3592,7 +3816,9 @@
    "above200": false,
    "score": 27.57,
    "per": 22.6,
-   "rs": 11
+   "rs": 11,
+   "mcap": 2804974884.7999997,
+   "psr": 4.82
   },
   {
    "ticker": "RAL",
@@ -3613,7 +3839,10 @@
    "above50": true,
    "above200": true,
    "score": 27.4,
-   "rs": 94
+   "rs": 94,
+   "mcap": 8936949923.199999,
+   "per": null,
+   "psr": 3.93
   },
   {
    "ticker": "VST",
@@ -3634,8 +3863,10 @@
    "above50": true,
    "above200": true,
    "score": 26.54,
-   "per": 20.1,
-   "rs": 44
+   "per": 19.5,
+   "rs": 44,
+   "mcap": 50481565149.420006,
+   "psr": 2.45
   },
   {
    "ticker": "LBRT",
@@ -3666,7 +3897,9 @@
    "score": 25.66,
    "chart": true,
    "per": 56.4,
-   "rs": 3
+   "rs": 3,
+   "mcap": 2209611772.64,
+   "psr": 0.5
   },
   {
    "ticker": "TENB",
@@ -3688,7 +3921,9 @@
    "above200": true,
    "score": 25.5,
    "per": 435.5,
-   "rs": 99
+   "rs": 99,
+   "mcap": 5917221614.259999,
+   "psr": 5.54
   },
   {
    "ticker": "BAH",
@@ -3710,7 +3945,9 @@
    "above200": true,
    "score": 25.49,
    "per": 16.6,
-   "rs": 96
+   "rs": 96,
+   "mcap": 12710644714.460001,
+   "psr": 1.16
   },
   {
    "ticker": "HPQ",
@@ -3731,8 +3968,10 @@
    "above50": true,
    "above200": true,
    "score": 25.11,
-   "per": 12.3,
-   "rs": 92
+   "per": 12.2,
+   "rs": 92,
+   "mcap": 29178699885.179996,
+   "psr": 0.48
   },
   {
    "ticker": "MYRG",
@@ -3753,8 +3992,10 @@
    "above50": true,
    "above200": false,
    "score": 25.09,
-   "per": 26.1,
-   "rs": 65
+   "per": 26.6,
+   "rs": 65,
+   "mcap": 5002332170.24,
+   "psr": 1.16
   },
   {
    "ticker": "SMCI",
@@ -3784,8 +4025,10 @@
    "turnover": 400913388,
    "score": 24.73,
    "chart": true,
-   "per": 5.8,
-   "rs": 21
+   "per": 5.7,
+   "rs": 21,
+   "mcap": 17179465184.019999,
+   "psr": 0.32
   },
   {
    "ticker": "DELL",
@@ -3815,8 +4058,10 @@
    "turnover": 1061498388,
    "score": 24.46,
    "chart": true,
-   "per": 15.4,
-   "rs": 95
+   "per": 14.7,
+   "rs": 95,
+   "mcap": 108250282413.0,
+   "psr": 0.6
   },
   {
    "ticker": "CRWD",
@@ -3838,7 +4083,9 @@
    "above200": true,
    "score": 24.37,
    "per": 2163.7,
-   "rs": 98
+   "rs": 98,
+   "mcap": 267584080712.43997,
+   "psr": 46.57
   },
   {
    "ticker": "BWXT",
@@ -3860,7 +4107,9 @@
    "above200": false,
    "score": 24.2,
    "per": 34.7,
-   "rs": 18
+   "rs": 18,
+   "mcap": 12923734036.85,
+   "psr": 3.59
   },
   {
    "ticker": "LOAR",
@@ -3882,7 +4131,9 @@
    "above200": true,
    "score": 23.62,
    "per": 127.1,
-   "rs": 83
+   "rs": 83,
+   "mcap": 7504606727.099999,
+   "psr": 11.81
   },
   {
    "ticker": "CALX",
@@ -3903,8 +4154,10 @@
    "above50": true,
    "above200": false,
    "score": 23.56,
-   "per": 56.4,
-   "rs": 36
+   "per": 54.8,
+   "rs": 36,
+   "mcap": 2334888740.54,
+   "psr": 2.03
   },
   {
    "ticker": "META",
@@ -3926,7 +4179,9 @@
    "above200": true,
    "score": 23.19,
    "per": 25.1,
-   "rs": 76
+   "rs": 76,
+   "mcap": 1631822542518.63,
+   "psr": 6.75
   },
   {
    "ticker": "SEI",
@@ -3947,8 +4202,10 @@
    "above50": true,
    "above200": true,
    "score": 22.71,
-   "per": 74.8,
-   "rs": 73
+   "per": 76.9,
+   "rs": 73,
+   "mcap": 4914376134.839999,
+   "psr": 5.25
   },
   {
    "ticker": "QLYS",
@@ -3970,7 +4227,9 @@
    "above200": true,
    "score": 22.69,
    "per": 39.6,
-   "rs": 98
+   "rs": 98,
+   "mcap": 8303902783.92,
+   "psr": 11.51
   },
   {
    "ticker": "HRMY",
@@ -3991,8 +4250,10 @@
    "above50": true,
    "above200": true,
    "score": 22.45,
-   "per": 13.7,
-   "rs": 75
+   "per": 13.2,
+   "rs": 75,
+   "mcap": 2339532248.1600003,
+   "psr": 2.36
   },
   {
    "ticker": "AMR",
@@ -4013,7 +4274,10 @@
    "above50": true,
    "above200": false,
    "score": 21.96,
-   "rs": 13
+   "rs": 13,
+   "mcap": 1916020800.72,
+   "per": null,
+   "psr": 0.91
   },
   {
    "ticker": "RUN",
@@ -4034,8 +4298,10 @@
    "above50": true,
    "above200": false,
    "score": 21.85,
-   "per": 4.2,
-   "rs": 8
+   "per": 4.1,
+   "rs": 8,
+   "mcap": 1986497026.8100002,
+   "psr": 0.52
   }
  ],
  "top_n": 50,
