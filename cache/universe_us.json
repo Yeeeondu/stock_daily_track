@@ -116,15 +116,6 @@
 "market": "S&P500",
 "mcap": null
 },
-"ARE": {
-"name": "Alexandria Real Estate Equities",
-"name_local": "",
-"sector": "부동산",
-"industry": "오피스 리츠",
-"small": false,
-"market": "S&P500",
-"mcap": null
-},
 "ALGN": {
 "name": "Align Technology",
 "name_local": "",
@@ -868,6 +859,15 @@
 "name_local": "",
 "sector": "커뮤니케이션",
 "industry": "케이블·위성",
+"small": false,
+"market": "S&P500",
+"mcap": null
+},
+"LNG": {
+"name": "Cheniere Energy",
+"name_local": "",
+"sector": "에너지",
+"industry": "석유·가스 저장·운송",
 "small": false,
 "market": "S&P500",
 "mcap": null
@@ -2879,15 +2879,6 @@
 "market": "S&P500",
 "mcap": null
 },
-"MOS": {
-"name": "Mosaic Company (The)",
-"name_local": "",
-"sector": "소재",
-"industry": "비료·농화학",
-"small": false,
-"market": "S&P500",
-"mcap": null
-},
 "MSI": {
 "name": "Motorola Solutions",
 "name_local": "",
@@ -3541,6 +3532,15 @@
 "name_local": "",
 "sector": "산업재",
 "industry": "전기장비",
+"small": false,
+"market": "S&P500",
+"mcap": null
+},
+"ROIV": {
+"name": "Roivant Sciences",
+"name_local": "",
+"sector": "헬스케어",
+"industry": "바이오",
 "small": false,
 "market": "S&P500",
 "mcap": null
@@ -7258,15 +7258,6 @@
 "name_local": "",
 "sector": "금융",
 "industry": "재보험",
-"small": false,
-"market": "S&P400",
-"mcap": null
-},
-"ROIV": {
-"name": "Roivant Sciences",
-"name_local": "",
-"sector": "헬스케어",
-"industry": "바이오",
 "small": false,
 "market": "S&P400",
 "mcap": null

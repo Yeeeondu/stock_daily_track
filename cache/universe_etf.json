@@ -7271,6 +7271,22 @@
 "small": false,
 "market": "ETF"
 },
+"QNDB": {
+"name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
+"QNDP": {
+"name": "State Street Nasdaq Equity Premium Yield ETF",
+"name_local": "",
+"sector": "ETF",
+"industry": "ETF",
+"small": false,
+"market": "ETF"
+},
 "QNDX": {
 "name": "State Street SPDR Portfolio Nasdaq 100 ETF",
 "name_local": "",
@@ -11471,14 +11487,6 @@
 "small": false,
 "market": "ETF"
 },
-"AMKL": {
-"name": "Defiance Daily Target 2X Long AMKR ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "AMKX": {
 "name": "Corgi AMKR 2x Daily ETF",
 "name_local": "",
@@ -11497,14 +11505,6 @@
 },
 "AMMO": {
 "name": "VistaShares Defense Supercycle ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"AMPU": {
-"name": "Defiance Daily Target 2X Long AMPX ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -12177,14 +12177,6 @@
 },
 "ASTX": {
 "name": "Tradr 2X Long ASTS Daily ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"ASTY": {
-"name": "Defiance Daily Target 2X Long ASTS ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
@@ -33847,14 +33839,6 @@
 "small": false,
 "market": "ETF"
 },
-"OSSL": {
-"name": "Defiance Daily Target 2X Long OSS ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "OTAX": {
 "name": "Optimal Tax Managed Equity ETF",
 "name_local": "",
@@ -43895,14 +43879,6 @@
 "small": false,
 "market": "ETF"
 },
-"VELL": {
-"name": "Defiance Daily Target 2X Long VELO ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
 "VEM": {
 "name": "Virtus Emerging Markets Dividend ETF",
 "name_local": "",
@@ -45145,14 +45121,6 @@
 },
 "WXET": {
 "name": "Teucrium 2x Daily Wheat ETF",
-"name_local": "",
-"sector": "ETF",
-"industry": "ETF",
-"small": false,
-"market": "ETF"
-},
-"WYFL": {
-"name": "Defiance Daily Target 2X Long WYFI ETF",
 "name_local": "",
 "sector": "ETF",
 "industry": "ETF",
