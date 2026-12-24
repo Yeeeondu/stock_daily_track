@@ -23,6 +23,8 @@ async function getJSON(path) {
   jcache.set(path, j);
   return j;
 }
+const fmtGen = (iso) => { if (!iso) return ''; const d = new Date(iso); return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+const partialNote = (day, ok) => (day?.coverage != null && day.coverage < ok ? `<div class="warnbox">⚠️ 데이터 제공처(Yahoo)에서 이날 시세를 일부만 받아서 전체의 ${Math.round(day.coverage * 100)}% 종목만 집계됐습니다. 다음 갱신 때 다시 받습니다.</div>` : '');
 const fmtDate = (d) => { const [y, m, dd] = d.split('-'); return `${y}.${m}.${dd}(${WD[new Date(d + 'T00:00:00').getDay()]})`; };
 const fp = (v, d = 2) => (v == null ? '–' : `${v > 0 ? '+' : ''}${v.toFixed(d)}%`);
 const fpp = (v, d = 1) => (v == null ? '–' : `${v > 0 ? '+' : ''}${v.toFixed(d)}%p`);
@@ -441,7 +443,7 @@ function highsText(day) {
 // ------------------------------------------------------------ 페이지
 function stockSections(day, mk) {
   if (!day) return '<div class="empty">아직 종목 데이터가 없습니다.</div>';
-  return `<p class="muted small" style="margin:18px 0 -14px">${fmtDate(day.date)} 기준 · 집계 ${day.priced?.toLocaleString()}종목 · 신고가: ${esc(day.criteria)} · 오른쪽 차트는 왼쪽에서 종목을 누르면 바뀝니다</p>`
+  return partialNote(day, 0.85) + `<p class="muted small" style="margin:18px 0 -14px">${fmtDate(day.date)} 기준 · ${fmtGen(day.generated_at)} 갱신 · 집계 ${day.priced?.toLocaleString()}종목 · 신고가: ${esc(day.criteria)} · 오른쪽 차트는 왼쪽에서 종목을 누르면 바뀝니다</p>`
     + panelHTML(`${mk}-high`, '신고가', day.newhigh, { metric: 'd1', copy: true, fx: mk !== 'us' })
     + (day.rising?.length ? panelHTML(`${mk}-rise`, `최근 시장 대비 강세 <span class="small muted">(1주·1달 모두 ${BENCH[mk] || '지수'}보다 강한 종목 · 시장 대비 강한 순 · 숫자는 최근 1달 수익률)</span>`, day.rising, { metric: 'score', fx: mk !== 'us' }) : '')
     + (day.masig?.length && mk !== 'kr' ? panelHTML(`${mk}-ma`, `${upOnly(day) ? '이평선 상향돌파' : '이평선 신호'} <span class="small muted">(${maNote(day)})</span>`, day.masig, { metric: 'sig', groups: upOnly(day) ? null : SIG_G }) : '')
@@ -543,7 +545,7 @@ function holdsHTML(it) {
 async function pageETF(day) {
   if (!day) { $('#main').innerHTML = '<div class="empty">아직 ETF 데이터가 없습니다.</div>'; return; }
   const sk = day.skipped || {};
-  const tool = `<p class="muted small" style="margin:-4px 0 8px">미국 상장 ETF 중 순자산 1조원(${day.min_aum_usd ? '$' + (day.min_aum_usd / 1e8).toFixed(1) + '억' : '환산'}) 이상 · 상장 6개월 이상 · 구성종목 10개 이상 · 레버리지·인버스 제외 ${day.priced?.toLocaleString()}개 기준 · ${fmtDate(day.date)} · ▶ 누르면 상위 구성종목 10개</p>`;
+  const tool = partialNote(day, 0.75) + `<p class="muted small" style="margin:-4px 0 8px">미국 상장 ETF 중 순자산 1조원(${day.min_aum_usd ? '$' + (day.min_aum_usd / 1e8).toFixed(1) + '억' : '환산'}) 이상 · 상장 6개월 이상 · 구성종목 10개 이상 · 레버리지·인버스 제외 ${day.priced?.toLocaleString()}개 기준 · ${fmtDate(day.date)} (${fmtGen(day.generated_at)} 갱신) · ▶ 누르면 상위 구성종목 10개</p>`;
   const tops = (v) => (Array.isArray(v) ? v : v?.unlev || []).map((x) => ({ ...x, holdings: x.holdings || [] }));
   const d1 = tops(day.top_d1), w1 = tops(day.top_w1);
   const REG = { us: '🇺🇸 미국', jp: '🇯🇵 일본' };

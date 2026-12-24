@@ -141,3 +141,4 @@ h2.sec .n{color:var(--muted);font-weight:500;font-size:14px}
 .malg{display:inline-flex;gap:10px;align-items:center;margin-left:14px;font-size:12px;color:var(--muted)}
 .mal i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:4px;vertical-align:middle}
 .mal i.dash{height:0;border-top:2px dashed var(--muted);background:none!important;width:16px}
+.warnbox{background:color-mix(in srgb,#e8a400 14%,var(--card));border:1px solid color-mix(in srgb,#e8a400 40%,transparent);border-radius:10px;padding:8px 12px;font-size:13px;margin:12px 0 0}

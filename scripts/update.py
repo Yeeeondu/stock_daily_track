@@ -125,6 +125,33 @@ def download(tickers, period, interval="1d", threads=True, size=None):
     return out
 
 
+
+def ensure_fresh(hist, tickers, bench, period, label, ok=0.85):
+    """Yahoo가 일부 종목만 주거나 최신 날짜를 빠뜨리는 경우: 지수의 최신 날짜를 기준으로
+    빠진 종목을 병렬 없이 다시 받고, 그래도 부족하면 10분씩 쉬며 최대 2번 더 시도한다.
+    반환: (기준일, 커버리지)"""
+    b0 = download([bench], "1mo").get(bench)
+    target = b0.index[-1] if b0 is not None and len(b0) else None
+    n = len(tickers)
+    def cov():
+        if target is None:
+            return len(hist) / max(n, 1)
+        return sum(1 for d in hist.values() if d.index[-1] == target) / max(n, 1)
+    for attempt in range(3):
+        c = cov()
+        log(f"  [{label}] 기준일 {target:%Y-%m-%d} 시세 있는 종목 {c:.0%} (시도 {attempt + 1})" if target is not None else f"  [{label}] 수신 {c:.0%}")
+        if c >= ok:
+            break
+        if attempt:
+            log("  10분 쉬고 다시 받기")
+            time.sleep(600)
+        todo = [t for t in tickers if t not in hist or (target is not None and hist[t].index[-1] < target)]
+        hist.update(download(todo, period, threads=False, size=100))
+    c = cov()
+    if target is not None and c >= 0.3:
+        return target, c
+    return trade_date_of(hist), c
+
 # ---------------------------------------------------------------- 계산
 def returns(df):
     """d1 = 전일 대비, w1 = 이번 주 수익률 (지난주 마지막 종가 대비)."""
@@ -453,20 +480,8 @@ def run_stocks(market):
     bench = {"us": "^GSPC", "jp": "^N225", "tw": "^TWII", "kr": "^KS11"}[market]
     bdf = download([bench], "13mo").get(bench)
     bclose = bdf["Close"].dropna() if bdf is not None else None
-    trade_date = trade_date_of(hist)
     bench0 = {"us": "^GSPC", "jp": "^N225", "tw": "^TWII", "kr": "^KS11"}[market]
-    b0 = download([bench0], "1mo").get(bench0)
-    if b0 is not None and len(b0) and b0.index[-1] > trade_date:
-        cov = sum(1 for d in hist.values() if d.index[-1] == b0.index[-1]) / len(hist)
-        log(f"  지수 기준일 {b0.index[-1]:%Y-%m-%d} (해당일 시세 있는 종목 {cov:.0%})")
-        if cov < 0.9:  # 최신 날짜가 빠진 종목은 병렬 없이 다시 받는다
-            stale = [t for t, d in hist.items() if d.index[-1] < b0.index[-1]]
-            log(f"  최신 날짜 없는 {len(stale)}종목 다시 받기")
-            hist.update(download(stale, "18mo", threads=False, size=100))
-            cov = sum(1 for d in hist.values() if d.index[-1] == b0.index[-1]) / len(hist)
-            log(f"  재수신 후 해당일 시세 있는 종목 {cov:.0%}")
-        if cov >= 0.3:
-            trade_date = b0.index[-1]
+    trade_date, coverage = ensure_fresh(hist, list(uni), bench0, "18mo", market.upper())
     ds = trade_date.strftime("%Y-%m-%d")
     log(f"기준일 {ds} / 시세 {len(hist)}종목")
     latest = (read_json(DATA / "index.json", {}).get(market) or [None])[0]
@@ -574,7 +589,7 @@ def run_stocks(market):
     write_json(DATA / market / f"{ds}.json", {
         "market": market, "date": ds, "generated_at": now_iso(),
         "universe": len(uni), "priced": len(rows), "criteria": criteria_text(),
-        "newhigh": highs, "top_d1": top_d1, "top_w1": top_w1, "w1_week": w1_week, "rising": rising, "top_n": n, "vsurge": vsurge, "masig": masig,
+        "coverage": round(coverage, 3), "newhigh": highs, "top_d1": top_d1, "top_w1": top_w1, "w1_week": w1_week, "rising": rising, "top_n": n, "vsurge": vsurge, "masig": masig,
         "masig_cfg": SETTINGS.get("ma_signals", {}).get(market),
         "bench": bench,
     })
@@ -718,7 +733,7 @@ def run_etf():
     for e in watch:
         uni.setdefault(e["ticker"], {"name": e["label"], "sector": "ETF", "industry": "ETF"})
     full = download(list(uni), "13mo")
-    trade_date = trade_date_of(full)
+    trade_date, coverage = ensure_fresh(full, list(uni), "SPY", "13mo", "ETF", ok=0.75)
     ds = trade_date.strftime("%Y-%m-%d")
     log(f"기준일 {ds} / 시세 {len(full)}개")
 
@@ -774,7 +789,7 @@ def run_etf():
     strength = sector_strength([e for g in ETFS["groups"] if g.get("region", "us") == "us" and g["name"] != "지수" for e in g["items"]], full)
 
     write_json(DATA / "etf" / f"{ds}.json", {"market": "etf", "date": ds, "generated_at": now_iso(),
-                                             "universe": len(uni), "priced": len(rows), "skipped": skipped, "w1_week": w1_week,
+                                             "universe": len(uni), "priced": len(rows), "skipped": skipped, "w1_week": w1_week, "coverage": round(coverage, 3),
                                              "min_aum_usd": round(min_usd), "krw": krw, "strength": strength, "w1_crit": ETF_CRIT,
                                              **tops, "groups": groups})
     add_index("etf", ds)
