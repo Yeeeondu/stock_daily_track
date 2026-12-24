@@ -7,6 +7,7 @@
 import io
 import json
 import re
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -14,6 +15,7 @@ import requests
 
 from industry_map import NASDAQ_SECTOR, jp_category, tw_category, us_category
 
+CACHE_DIR = Path(__file__).resolve().parents[1] / "cache"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"}
 NASDAQ_SCREENER = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25000&download=true"
 KIND_URL = "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13"
@@ -114,9 +116,26 @@ def _us(min_mcap=3e8):
         print("S&P1500 목록 실패:", e, flush=True)
         sp = {}
     out = {}
+    rows = None
+    hdr = {**UA, "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9",
+           "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/market-activity/stocks/screener"}
+    for attempt in range(3):
+        try:
+            rows = requests.get(NASDAQ_SCREENER, headers=hdr, timeout=(15, 120)).json()["data"]["rows"]
+            if rows:
+                CACHE_DIR.joinpath("us_screener.json").write_text(json.dumps(rows), "utf-8")
+                break
+        except Exception as e:  # noqa: BLE001
+            print(f"나스닥 스크리너 실패 ({attempt + 1}/3):", repr(e)[:120], flush=True)
+            time.sleep(20)
+    if not rows and CACHE_DIR.joinpath("us_screener.json").exists():
+        rows = json.loads(CACHE_DIR.joinpath("us_screener.json").read_text("utf-8"))
+        print(f"나스닥 스크리너 캐시 사용 {len(rows)}종목", flush=True)
+    if not rows:
+        rows = _us_from_symdir()
+        print(f"나스닥 상장목록+Yahoo 시총으로 대체 {len(rows)}종목", flush=True)
     try:
-        j = requests.get(NASDAQ_SCREENER, headers=UA, timeout=90).json()
-        for r in j["data"]["rows"]:
+        for r in rows:
             sym = str(r.get("symbol", "")).strip().replace("/", "-")
             if not sym or "^" in sym or " " in sym:
                 continue
@@ -136,11 +155,40 @@ def _us(min_mcap=3e8):
             out[sym] = {"name": name.strip(), "name_local": "", "sector": sec, "industry": ind,
                         "small": mcap < 2e9, "market": "US", "mcap": mcap}
     except Exception as e:  # noqa: BLE001
-        print("나스닥 스크리너 실패:", e, flush=True)
+        print("미국 종목목록 처리 실패:", e, flush=True)
     for t, m in sp.items():
         base = out.get(t, {})
         out[t] = {**base, **m, "small": base.get("small", m["small"]), "mcap": base.get("mcap")}
     return out
+
+
+def _us_from_symdir():
+    """스크리너가 막혔을 때: 나스닥트레이더 상장목록(ETF 제외) + Yahoo 일괄 시세의 시가총액."""
+    syms = {}
+    for f in ("nasdaqlisted", "otherlisted"):
+        df = pd.read_csv(io.StringIO(requests.get(NASDAQ_SYMDIR.format(f), headers=UA, timeout=60).text), sep="|")
+        col = "Symbol" if "Symbol" in df.columns else "ACT Symbol"
+        df = df[(df["ETF"] != "Y")]
+        if "Test Issue" in df.columns:
+            df = df[df["Test Issue"] != "Y"]
+        for _, x in df.iterrows():
+            t = str(x[col]).strip().replace(".", "-")
+            if t and t != "nan" and "$" not in t:
+                syms[t] = str(x["Security Name"])
+    from yfinance.data import YfData
+    yd, rows = YfData(), []
+    lst = list(syms)
+    for i in range(0, len(lst), 100):
+        try:
+            r = yd.get_raw_json("https://query1.finance.yahoo.com/v7/finance/quote",
+                                params={"symbols": ",".join(lst[i:i + 100]), "fields": "marketCap,shortName"})
+            for x in r["quoteResponse"]["result"]:
+                rows.append({"symbol": x["symbol"], "name": x.get("shortName") or syms.get(x["symbol"], x["symbol"]),
+                             "marketCap": x.get("marketCap") or 0, "sector": "", "industry": ""})
+        except Exception:  # noqa: BLE001
+            pass
+        time.sleep(0.4)
+    return rows
 
 
 def _kr():
