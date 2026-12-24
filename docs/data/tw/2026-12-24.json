@@ -20,7 +20,7 @@
    "cap": "S",
    "mcap": 7223332352,
    "mcap_usd": 219114614,
-   "per": 23.2,
+   "per": 20.4,
    "r1w": 13.68,
    "r1m": 52.44,
    "rel1w": 14.27,
@@ -30,7 +30,8 @@
    "ref": 260.0,
    "ath": true,
    "since": "2023-02-24",
-   "rs": 96
+   "rs": 96,
+   "psr": 2.94
   },
   {
    "ticker": "5388.TW",
@@ -56,7 +57,8 @@
    "ref": 102.5,
    "ath": false,
    "since": "2000-01-04",
-   "rs": 96
+   "rs": 96,
+   "psr": 0.44
   },
   {
    "ticker": "8234.TWO",
@@ -72,7 +74,7 @@
    "cap": "S",
    "mcap": 11721796608,
    "mcap_usd": 355572305,
-   "per": 127.7,
+   "per": 126.5,
    "r1w": 16.41,
    "r1m": 90.8,
    "rel1w": 17.0,
@@ -82,7 +84,8 @@
    "ref": 83.8,
    "ath": false,
    "since": "2007-12-31",
-   "rs": 94
+   "rs": 94,
+   "psr": 1.78
   },
   {
    "ticker": "6416.TW",
@@ -98,7 +101,7 @@
    "cap": "S",
    "mcap": 12982595584,
    "mcap_usd": 393817739,
-   "per": 26.1,
+   "per": 22.1,
    "r1w": 13.83,
    "r1m": 70.19,
    "rel1w": 14.42,
@@ -108,7 +111,8 @@
    "ref": 180.0,
    "ath": false,
    "since": "2013-04-18",
-   "rs": 98
+   "rs": 98,
+   "psr": 2.22
   },
   {
    "ticker": "2254.TW",
@@ -133,7 +137,9 @@
    "ref": 137.0,
    "ath": false,
    "since": "2021-11-26",
-   "rs": 98
+   "rs": 98,
+   "per": null,
+   "psr": 73.22
   },
   {
    "ticker": "6199.TWO",
@@ -159,7 +165,8 @@
    "ref": 188.5,
    "ath": true,
    "since": "2007-12-31",
-   "rs": 98
+   "rs": 98,
+   "psr": 13.7
   },
   {
    "ticker": "6782.TW",
@@ -185,7 +192,8 @@
    "ref": 363.5,
    "ath": false,
    "since": "2020-08-14",
-   "rs": 97
+   "rs": 97,
+   "psr": 4.53
   },
   {
    "ticker": "6214.TW",
@@ -201,7 +209,7 @@
    "cap": "M",
    "mcap": 64113242112,
    "mcap_usd": 1944829282,
-   "per": 23.9,
+   "per": 19.2,
    "r1w": 23.3,
    "r1m": 39.35,
    "rel1w": 23.89,
@@ -211,7 +219,8 @@
    "ref": 235.0,
    "ath": true,
    "since": "2007-12-31",
-   "rs": 97
+   "rs": 97,
+   "psr": 0.91
   }
  ],
  "top_d1": [
@@ -229,14 +238,15 @@
    "cap": "L",
    "mcap": 917162491904,
    "mcap_usd": 27821467327,
-   "per": 26.0,
+   "per": 28.0,
    "r1w": -9.88,
    "r1m": -8.64,
    "rel1w": -9.29,
    "rel1m": -8.24,
    "above50": false,
    "above200": false,
-   "rs": 81
+   "rs": 81,
+   "psr": 4.82
   },
   {
    "ticker": "3653.TW",
@@ -252,14 +262,15 @@
    "cap": "L",
    "mcap": 724977516544,
    "mcap_usd": 21991673741,
-   "per": 90.0,
+   "per": 103.0,
    "r1w": -10.54,
    "r1m": 18.11,
    "rel1w": -9.94,
    "rel1m": 18.51,
    "above50": false,
    "above200": true,
-   "rs": 92
+   "rs": 92,
+   "psr": 29.2
   },
   {
    "ticker": "6669.TW",
@@ -275,7 +286,7 @@
    "cap": "L",
    "mcap": 978243420160,
    "mcap_usd": 29674313540,
-   "per": 14.9,
+   "per": 13.6,
    "r1w": 7.03,
    "r1m": 17.13,
    "rel1w": 7.62,
@@ -283,7 +294,8 @@
    "above50": true,
    "above200": false,
    "score": 25.16,
-   "rs": 82
+   "rs": 82,
+   "psr": 0.73
   },
   {
    "ticker": "2301.TW",
@@ -299,7 +311,7 @@
    "cap": "L",
    "mcap": 487857291264,
    "mcap_usd": 14798801531,
-   "per": 22.1,
+   "per": 21.7,
    "r1w": 0.7,
    "r1m": 13.76,
    "rel1w": 1.3,
@@ -307,7 +319,8 @@
    "above50": false,
    "above200": false,
    "score": 15.46,
-   "rs": 84
+   "rs": 84,
+   "psr": 2.42
   },
   {
    "ticker": "3443.TW",
@@ -323,14 +336,15 @@
    "cap": "L",
    "mcap": 863700910080,
    "mcap_usd": 26199748531,
-   "per": 130.4,
+   "per": 136.8,
    "r1w": -6.53,
    "r1m": 27.12,
    "rel1w": -5.93,
    "rel1m": 27.53,
    "above50": false,
    "above200": true,
-   "rs": 97
+   "rs": 97,
+   "psr": 16.03
   },
   {
    "ticker": "2345.TW",
@@ -346,14 +360,15 @@
    "cap": "L",
    "mcap": 892104802304,
    "mcap_usd": 27061360259,
-   "per": 22.0,
+   "per": 25.5,
    "r1w": -13.11,
    "r1m": 8.21,
    "rel1w": -12.52,
    "rel1m": 8.62,
    "above50": false,
    "above200": false,
-   "rs": 72
+   "rs": 72,
+   "psr": 2.88
   },
   {
    "ticker": "2059.TW",
@@ -369,14 +384,15 @@
    "cap": "L",
    "mcap": 526515929088,
    "mcap_usd": 15971483622,
-   "per": 21.2,
+   "per": 22.5,
    "r1w": -7.76,
    "r1m": -15.07,
    "rel1w": -7.17,
    "rel1m": -14.66,
    "above50": false,
    "above200": false,
-   "rs": 70
+   "rs": 70,
+   "psr": 14.48
   },
   {
    "ticker": "3037.TW",
@@ -392,14 +408,15 @@
    "cap": "L",
    "mcap": 920529862656,
    "mcap_usd": 27923614107,
-   "per": 28.1,
+   "per": 30.8,
    "r1w": -14.48,
    "r1m": -4.1,
    "rel1w": -13.89,
    "rel1m": -3.7,
    "above50": false,
    "above200": false,
-   "rs": 83
+   "rs": 83,
+   "psr": 6.2
   },
   {
    "ticker": "2383.TW",
@@ -415,14 +432,15 @@
    "cap": "L",
    "mcap": 1164543262720,
    "mcap_usd": 35325585838,
-   "per": 34.8,
+   "per": 40.5,
    "r1w": -18.95,
    "r1m": -3.13,
    "rel1w": -18.36,
    "rel1m": -2.72,
    "above50": false,
    "above200": false,
-   "rs": 82
+   "rs": 82,
+   "psr": 8.15
   },
   {
    "ticker": "2308.TW",
@@ -438,14 +456,15 @@
    "cap": "L",
    "mcap": 2688457375744,
    "mcap_usd": 81552429040,
-   "per": 31.1,
+   "per": 29.9,
    "r1w": 0.0,
    "r1m": -1.9,
    "rel1w": 0.59,
    "rel1m": -1.49,
    "above50": false,
    "above200": false,
-   "rs": 13
+   "rs": 13,
+   "psr": 3.89
   },
   {
    "ticker": "2880.TW",
@@ -461,14 +480,15 @@
    "cap": "L",
    "mcap": 513482031104,
    "mcap_usd": 15576109662,
-   "per": 15.6,
+   "per": 16.1,
    "r1w": -4.31,
    "r1m": -14.27,
    "rel1w": -3.71,
    "rel1m": -13.86,
    "above50": false,
    "above200": false,
-   "rs": 76
+   "rs": 76,
+   "psr": 6.48
   },
   {
    "ticker": "8299.TWO",
@@ -492,7 +512,8 @@
    "above50": false,
    "above200": false,
    "score": 12.62,
-   "rs": 54
+   "rs": 54,
+   "psr": 1.62
   },
   {
    "ticker": "2360.TW",
@@ -508,14 +529,15 @@
    "cap": "L",
    "mcap": 378690502656,
    "mcap_usd": 11487305183,
-   "per": 22.1,
+   "per": 24.4,
    "r1w": -12.35,
    "r1m": -11.49,
    "rel1w": -11.76,
    "rel1m": -11.08,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "psr": 8.06
   },
   {
    "ticker": "2330.TW",
@@ -531,14 +553,15 @@
    "cap": "L",
    "mcap": 54976617381888,
    "mcap_usd": 1667676314442,
-   "per": 21.8,
+   "per": 21.1,
    "r1w": 1.44,
    "r1m": -1.4,
    "rel1w": 2.03,
    "rel1m": -0.99,
    "above50": false,
    "above200": false,
-   "rs": 83
+   "rs": 83,
+   "psr": 11.14
   },
   {
    "ticker": "2317.TW",
@@ -554,7 +577,7 @@
    "cap": "L",
    "mcap": 3166709219328,
    "mcap_usd": 96059856195,
-   "per": 13.7,
+   "per": 13.6,
    "r1w": 4.17,
    "r1m": 8.96,
    "rel1w": 4.76,
@@ -562,7 +585,8 @@
    "above50": false,
    "above200": false,
    "score": 14.13,
-   "rs": 70
+   "rs": 70,
+   "psr": 0.3
   },
   {
    "ticker": "3231.TW",
@@ -578,14 +602,15 @@
    "cap": "L",
    "mcap": 504180932608,
    "mcap_usd": 15293967500,
-   "per": 10.4,
+   "per": 10.2,
    "r1w": 2.08,
    "r1m": -3.29,
    "rel1w": 2.68,
    "rel1m": -2.88,
    "above50": false,
    "above200": false,
-   "rs": 68
+   "rs": 68,
+   "psr": 0.14
   },
   {
    "ticker": "3711.TW",
@@ -601,14 +626,15 @@
    "cap": "L",
    "mcap": 2242894888960,
    "mcap_usd": 68036610112,
-   "per": 30.9,
+   "per": 32.0,
    "r1w": -4.87,
    "r1m": 4.1,
    "rel1w": -4.28,
    "rel1m": 4.51,
    "above50": false,
    "above200": false,
-   "rs": 91
+   "rs": 91,
+   "psr": 2.95
   },
   {
    "ticker": "2382.TW",
@@ -624,7 +650,7 @@
    "cap": "L",
    "mcap": 1213457498112,
    "mcap_usd": 36809364136,
-   "per": 13.4,
+   "per": 12.5,
    "r1w": 9.43,
    "r1m": 13.41,
    "rel1w": 10.02,
@@ -632,7 +658,8 @@
    "above50": true,
    "above200": false,
    "score": 23.84,
-   "rs": 61
+   "rs": 61,
+   "psr": 0.32
   },
   {
    "ticker": "2890.TW",
@@ -648,14 +675,15 @@
    "cap": "L",
    "mcap": 503533830144,
    "mcap_usd": 15274338110,
-   "per": 11.4,
+   "per": 12.1,
    "r1w": -8.8,
    "r1m": -10.18,
    "rel1w": -8.21,
    "rel1m": -9.77,
    "above50": false,
    "above200": false,
-   "rs": 60
+   "rs": 60,
+   "psr": 5.41
   },
   {
    "ticker": "2891.TW",
@@ -678,7 +706,8 @@
    "rel1m": -14.01,
    "above50": false,
    "above200": false,
-   "rs": 70
+   "rs": 70,
+   "psr": 1.96
   },
   {
    "ticker": "2883.TW",
@@ -694,14 +723,15 @@
    "cap": "L",
    "mcap": 486322634752,
    "mcap_usd": 14752248825,
-   "per": 9.8,
+   "per": 9.6,
    "r1w": 5.14,
    "r1m": -4.66,
    "rel1w": 5.73,
    "rel1m": -4.25,
    "above50": false,
    "above200": false,
-   "rs": 89
+   "rs": 89,
+   "psr": 1.4
   },
   {
    "ticker": "6505.TW",
@@ -717,14 +747,15 @@
    "cap": "L",
    "mcap": 729688506368,
    "mcap_usd": 22134578243,
-   "per": 10.1,
+   "per": 10.0,
    "r1w": 3.1,
    "r1m": -4.96,
    "rel1w": 3.69,
    "rel1m": -4.56,
    "above50": false,
    "above200": true,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.0
   },
   {
    "ticker": "2887.TW",
@@ -740,14 +771,15 @@
    "cap": "L",
    "mcap": 806189531136,
    "mcap_usd": 24455182040,
-   "per": 10.5,
+   "per": 10.0,
    "r1w": 7.36,
    "r1m": -5.59,
    "rel1w": 7.95,
    "rel1m": -5.18,
    "above50": false,
    "above200": false,
-   "rs": 88
+   "rs": 88,
+   "psr": 5.87
   },
   {
    "ticker": "2882.TW",
@@ -763,14 +795,15 @@
    "cap": "L",
    "mcap": 1400909463552,
    "mcap_usd": 42495585256,
-   "per": 10.7,
+   "per": 10.6,
    "r1w": 1.06,
    "r1m": -4.98,
    "rel1w": 1.65,
    "rel1m": -4.57,
    "above50": false,
    "above200": false,
-   "rs": 85
+   "rs": 85,
+   "psr": 1.49
   },
   {
    "ticker": "1301.TW",
@@ -786,7 +819,7 @@
    "cap": "L",
    "mcap": 375578722304,
    "mcap_usd": 11392911554,
-   "per": 22.3,
+   "per": 20.6,
    "r1w": 2.43,
    "r1m": 3.87,
    "rel1w": 3.02,
@@ -794,7 +827,8 @@
    "above50": false,
    "above200": true,
    "score": 7.3,
-   "rs": 90
+   "rs": 90,
+   "psr": 2.1
   },
   {
    "ticker": "2327.TW",
@@ -810,14 +844,15 @@
    "cap": "L",
    "mcap": 665152258048,
    "mcap_usd": 20176917371,
-   "per": 18.4,
+   "per": 19.7,
    "r1w": -7.98,
    "r1m": 4.53,
    "rel1w": -7.38,
    "rel1m": 4.94,
    "above50": false,
    "above200": false,
-   "rs": 34
+   "rs": 34,
+   "psr": 4.24
   },
   {
    "ticker": "1326.TW",
@@ -833,7 +868,7 @@
    "cap": "L",
    "mcap": 351525863424,
    "mcap_usd": 10663285307,
-   "per": 20.2,
+   "per": 18.7,
    "r1w": 3.98,
    "r1m": 1.69,
    "rel1w": 4.57,
@@ -841,7 +876,8 @@
    "above50": false,
    "above200": true,
    "score": 6.67,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.03
   },
   {
    "ticker": "2885.TW",
@@ -857,14 +893,15 @@
    "cap": "L",
    "mcap": 805521391616,
    "mcap_usd": 24434914506,
-   "per": 22.1,
+   "per": 22.2,
    "r1w": 1.4,
    "r1m": -5.53,
    "rel1w": 1.99,
    "rel1m": -5.12,
    "above50": false,
    "above200": false,
-   "rs": 88
+   "rs": 88,
+   "psr": 4.11
   },
   {
    "ticker": "3008.TW",
@@ -880,14 +917,15 @@
    "cap": "L",
    "mcap": 506189021184,
    "mcap_usd": 15354881429,
-   "per": 22.7,
+   "per": 23.6,
    "r1w": -9.58,
    "r1m": -3.85,
    "rel1w": -8.99,
    "rel1m": -3.44,
    "above50": false,
    "above200": false,
-   "rs": 89
+   "rs": 89,
+   "psr": 8.49
   },
   {
    "ticker": "2357.TW",
@@ -903,7 +941,7 @@
    "cap": "L",
    "mcap": 583066779648,
    "mcap_usd": 17686913173,
-   "per": 9.5,
+   "per": 9.3,
    "r1w": 3.43,
    "r1m": 2.08,
    "rel1w": 4.02,
@@ -911,7 +949,8 @@
    "above50": false,
    "above200": true,
    "score": 6.51,
-   "rs": 87
+   "rs": 87,
+   "psr": 0.6
   },
   {
    "ticker": "2412.TW",
@@ -927,7 +966,7 @@
    "cap": "L",
    "mcap": 1318765985792,
    "mcap_usd": 40003821689,
-   "per": 31.2,
+   "per": 31.7,
    "r1w": -0.58,
    "r1m": 3.98,
    "rel1w": 0.01,
@@ -935,7 +974,8 @@
    "above50": true,
    "above200": true,
    "score": 4.39,
-   "rs": 93
+   "rs": 93,
+   "psr": 5.26
   },
   {
    "ticker": "2303.TW",
@@ -951,14 +991,15 @@
    "cap": "L",
    "mcap": 1034186850304,
    "mcap_usd": 31371317427,
-   "per": 12.3,
+   "per": 12.8,
    "r1w": -4.41,
    "r1m": -5.84,
    "rel1w": -3.82,
    "rel1m": -5.43,
    "above50": false,
    "above200": false,
-   "rs": 62
+   "rs": 62,
+   "psr": 4.07
   },
   {
    "ticker": "7769.TW",
@@ -974,14 +1015,15 @@
    "cap": "L",
    "mcap": 439730896896,
    "mcap_usd": 13338921825,
-   "per": 21.2,
+   "per": 23.2,
    "r1w": -13.73,
    "r1m": -20.07,
    "rel1w": -13.14,
    "rel1m": -19.66,
    "above50": false,
    "above200": false,
-   "rs": 2
+   "rs": 2,
+   "psr": 9.89
   },
   {
    "ticker": "2454.TW",
@@ -997,14 +1039,15 @@
    "cap": "L",
    "mcap": 5613911277568,
    "mcap_usd": 170293977964,
-   "per": 56.5,
+   "per": 58.4,
    "r1w": -2.63,
    "r1m": -3.57,
    "rel1w": -2.04,
    "rel1m": -3.16,
    "above50": false,
    "above200": false,
-   "rs": 95
+   "rs": 95,
+   "psr": 9.36
   },
   {
    "ticker": "1216.TW",
@@ -1027,7 +1070,8 @@
    "rel1m": -1.75,
    "above50": false,
    "above200": true,
-   "rs": 84
+   "rs": 84,
+   "psr": 0.63
   },
   {
    "ticker": "1303.TW",
@@ -1050,7 +1094,8 @@
    "rel1m": -18.58,
    "above50": false,
    "above200": true,
-   "rs": 97
+   "rs": 97,
+   "psr": 4.66
   },
   {
    "ticker": "2886.TW",
@@ -1066,14 +1111,15 @@
    "cap": "L",
    "mcap": 633385254912,
    "mcap_usd": 19213288082,
-   "per": 16.6,
+   "per": 17.5,
    "r1w": -7.58,
    "r1m": -14.08,
    "rel1w": -6.98,
    "rel1m": -13.68,
    "above50": false,
    "above200": false,
-   "rs": 72
+   "rs": 72,
+   "psr": 7.73
   },
   {
    "ticker": "3045.TW",
@@ -1089,14 +1135,15 @@
    "cap": "L",
    "mcap": 380369305600,
    "mcap_usd": 11538230468,
-   "per": 23.2,
+   "per": 23.9,
    "r1w": -1.18,
    "r1m": 2.03,
    "rel1w": -0.59,
    "rel1m": 2.44,
    "above50": false,
    "above200": true,
-   "rs": 87
+   "rs": 87,
+   "psr": 1.89
   },
   {
    "ticker": "5880.TW",
@@ -1112,14 +1159,15 @@
    "cap": "L",
    "mcap": 393787506688,
    "mcap_usd": 11945261988,
-   "per": 15.9,
+   "per": 18.7,
    "r1w": 0.2,
    "r1m": -7.2,
    "rel1w": 0.8,
    "rel1m": -6.79,
    "above50": false,
    "above200": false,
-   "rs": 78
+   "rs": 78,
+   "psr": 5.3
   },
   {
    "ticker": "2603.TW",
@@ -1135,7 +1183,7 @@
    "cap": "L",
    "mcap": 554250993664,
    "mcap_usd": 16812806942,
-   "per": 7.0,
+   "per": 6.9,
    "r1w": 1.59,
    "r1m": 1.39,
    "rel1w": 2.18,
@@ -1143,7 +1191,8 @@
    "above50": false,
    "above200": true,
    "score": 3.97,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.28
   },
   {
    "ticker": "2892.TW",
@@ -1159,14 +1208,15 @@
    "cap": "L",
    "mcap": 468051656704,
    "mcap_usd": 14198011791,
-   "per": 14.9,
+   "per": 15.7,
    "r1w": -4.96,
    "r1m": -11.91,
    "rel1w": -4.37,
    "rel1m": -11.5,
    "above50": false,
    "above200": false,
-   "rs": 77
+   "rs": 77,
+   "psr": 6.16
   },
   {
    "ticker": "6446.TW",
@@ -1182,7 +1232,7 @@
    "cap": "L",
    "mcap": 597360967680,
    "mcap_usd": 18120517129,
-   "per": 65.5,
+   "per": 55.8,
    "r1w": 14.29,
    "r1m": 33.95,
    "rel1w": 14.88,
@@ -1190,7 +1240,8 @@
    "above50": true,
    "above200": true,
    "score": 49.24,
-   "rs": 98
+   "rs": 98,
+   "psr": 20.64
   },
   {
    "ticker": "2395.TW",
@@ -1206,7 +1257,7 @@
    "cap": "L",
    "mcap": 703769804800,
    "mcap_usd": 21348352994,
-   "per": 41.1,
+   "per": 39.5,
    "r1w": 14.31,
    "r1m": 45.41,
    "rel1w": 14.9,
@@ -1214,7 +1265,8 @@
    "above50": true,
    "above200": true,
    "score": 60.71,
-   "rs": 98
+   "rs": 98,
+   "psr": 6.99
   },
   {
    "ticker": "2881.TW",
@@ -1230,14 +1282,15 @@
    "cap": "L",
    "mcap": 1701382455296,
    "mcap_usd": 51610218264,
-   "per": 11.6,
+   "per": 11.9,
    "r1w": -4.6,
    "r1m": -6.04,
    "rel1w": -4.0,
    "rel1m": -5.63,
    "above50": false,
    "above200": false,
-   "rs": 85
+   "rs": 85,
+   "psr": 1.89
   },
   {
    "ticker": "2884.TW",
@@ -1253,14 +1306,15 @@
    "cap": "L",
    "mcap": 650452860928,
    "mcap_usd": 19731021687,
-   "per": 14.7,
+   "per": 15.3,
    "r1w": -3.29,
    "r1m": -5.78,
    "rel1w": -2.7,
    "rel1m": -5.37,
    "above50": false,
    "above200": false,
-   "rs": 77
+   "rs": 77,
+   "psr": 6.83
   },
   {
    "ticker": "4904.TW",
@@ -1276,14 +1330,15 @@
    "cap": "L",
    "mcap": 364378226688,
    "mcap_usd": 11053152542,
-   "per": 24.2,
+   "per": 24.8,
    "r1w": -1.94,
    "r1m": -2.42,
    "rel1w": -1.35,
    "rel1m": -2.01,
    "above50": false,
    "above200": false,
-   "rs": 82
+   "rs": 82,
+   "psr": 3.21
   },
   {
    "ticker": "3661.TW",
@@ -1299,14 +1354,15 @@
    "cap": "L",
    "mcap": 356193763328,
    "mcap_usd": 10804882707,
-   "per": 45.9,
+   "per": 51.0,
    "r1w": -7.92,
    "r1m": 14.42,
    "rel1w": -7.33,
    "rel1m": 14.83,
    "above50": true,
    "above200": true,
-   "rs": 90
+   "rs": 90,
+   "psr": 9.29
   },
   {
    "ticker": "2344.TW",
@@ -1322,14 +1378,15 @@
    "cap": "L",
    "mcap": 441450004480,
    "mcap_usd": 13391069723,
-   "per": 6.1,
+   "per": 6.2,
    "r1w": -12.8,
    "r1m": 3.81,
    "rel1w": -12.21,
    "rel1m": 4.22,
    "above50": false,
    "above200": false,
-   "rs": 33
+   "rs": 33,
+   "psr": 2.21
   },
   {
    "ticker": "2408.TW",
@@ -1345,14 +1402,15 @@
    "cap": "L",
    "mcap": 931555639296,
    "mcap_usd": 28258073145,
-   "per": 5.3,
+   "per": 5.5,
    "r1w": -14.96,
    "r1m": -3.05,
    "rel1w": -14.37,
    "rel1m": -2.65,
    "above50": false,
    "above200": false,
-   "rs": 64
+   "rs": 64,
+   "psr": 3.38
   },
   {
    "ticker": "3018.TW",
@@ -1374,7 +1432,9 @@
    "rel1m": -10.69,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "per": null,
+   "psr": 1.87
   },
   {
    "ticker": "3036.TW",
@@ -1390,7 +1450,7 @@
    "cap": "M",
    "mcap": 288834289664,
    "mcap_usd": 8761581316,
-   "per": 9.2,
+   "per": 8.3,
    "r1w": 15.32,
    "r1m": 34.91,
    "rel1w": 15.92,
@@ -1398,7 +1458,8 @@
    "above50": true,
    "above200": true,
    "score": 51.23,
-   "rs": 87
+   "rs": 87,
+   "psr": 0.13
   },
   {
    "ticker": "3702.TW",
@@ -1414,7 +1475,7 @@
    "cap": "M",
    "mcap": 165855100928,
    "mcap_usd": 5031095702,
-   "per": 6.0,
+   "per": 5.9,
    "r1w": 11.81,
    "r1m": 28.15,
    "rel1w": 12.4,
@@ -1422,7 +1483,8 @@
    "above50": true,
    "above200": false,
    "score": 40.95,
-   "rs": 81
+   "rs": 81,
+   "psr": 0.11
   },
   {
    "ticker": "2105.TW",
@@ -1446,7 +1508,8 @@
    "above50": true,
    "above200": false,
    "score": 12.66,
-   "rs": 78
+   "rs": 78,
+   "psr": 1.02
   },
   {
    "ticker": "2464.TW",
@@ -1462,7 +1525,7 @@
    "cap": "M",
    "mcap": 42859032576,
    "mcap_usd": 1300098058,
-   "per": 58.5,
+   "per": 61.6,
    "r1w": 4.43,
    "r1m": 42.26,
    "rel1w": 5.03,
@@ -1470,7 +1533,8 @@
    "above50": true,
    "above200": true,
    "score": 47.7,
-   "rs": 97
+   "rs": 97,
+   "psr": 5.3
   },
   {
    "ticker": "8996.TW",
@@ -1486,14 +1550,15 @@
    "cap": "M",
    "mcap": 113149304832,
    "mcap_usd": 3432303125,
-   "per": 68.5,
+   "per": 85.1,
    "r1w": -2.41,
    "r1m": 39.66,
    "rel1w": -1.82,
    "rel1m": 40.06,
    "above50": false,
    "above200": true,
-   "rs": 93
+   "rs": 93,
+   "psr": 10.77
   },
   {
    "ticker": "6805.TW",
@@ -1516,7 +1581,8 @@
    "rel1m": -21.42,
    "above50": false,
    "above200": false,
-   "rs": 6
+   "rs": 6,
+   "psr": 5.02
   },
   {
    "ticker": "7856.TWO",
@@ -1538,7 +1604,9 @@
    "rel1m": -4.7,
    "above50": false,
    "above200": null,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 10.79
   },
   {
    "ticker": "2474.TW",
@@ -1561,7 +1629,8 @@
    "rel1m": 0.41,
    "above50": true,
    "above200": true,
-   "rs": 78
+   "rs": 78,
+   "psr": 7.02
   },
   {
    "ticker": "2466.TW",
@@ -1583,7 +1652,9 @@
    "rel1m": 6.2,
    "above50": true,
    "above200": true,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 66.87
   },
   {
    "ticker": "3715.TW",
@@ -1605,7 +1676,9 @@
    "rel1m": 21.24,
    "above50": true,
    "above200": true,
-   "rs": 90
+   "rs": 90,
+   "per": null,
+   "psr": 1.7
   },
   {
    "ticker": "3680.TWO",
@@ -1629,7 +1702,8 @@
    "above50": false,
    "above200": false,
    "score": 15.06,
-   "rs": 43
+   "rs": 43,
+   "psr": 3.99
   },
   {
    "ticker": "7828.TWO",
@@ -1652,7 +1726,8 @@
    "rel1m": -7.44,
    "above50": false,
    "above200": false,
-   "rs": 87
+   "rs": 87,
+   "psr": 35.31
   },
   {
    "ticker": "2851.TW",
@@ -1676,7 +1751,8 @@
    "above50": true,
    "above200": true,
    "score": 21.41,
-   "rs": 94
+   "rs": 94,
+   "psr": 1.3
   },
   {
    "ticker": "3324.TWO",
@@ -1692,14 +1768,15 @@
    "cap": "M",
    "mcap": 74460815360,
    "mcap_usd": 2258715506,
-   "per": 18.5,
+   "per": 20.6,
    "r1w": -7.88,
    "r1m": -0.38,
    "rel1w": -7.29,
    "rel1m": 0.03,
    "above50": false,
    "above200": false,
-   "rs": 13
+   "rs": 13,
+   "psr": 2.4
   },
   {
    "ticker": "3030.TW",
@@ -1723,7 +1800,8 @@
    "above50": false,
    "above200": false,
    "score": 4.34,
-   "rs": 53
+   "rs": 53,
+   "psr": 4.88
   },
   {
    "ticker": "4763.TW",
@@ -1747,7 +1825,8 @@
    "above50": false,
    "above200": false,
    "score": 19.23,
-   "rs": 22
+   "rs": 22,
+   "psr": 3.02
   },
   {
    "ticker": "3090.TW",
@@ -1771,7 +1850,8 @@
    "above50": false,
    "above200": false,
    "score": 20.81,
-   "rs": 47
+   "rs": 47,
+   "psr": 1.76
   },
   {
    "ticker": "2313.TW",
@@ -1794,7 +1874,8 @@
    "rel1m": 17.07,
    "above50": false,
    "above200": false,
-   "rs": 86
+   "rs": 86,
+   "psr": 2.65
   },
   {
    "ticker": "2597.TW",
@@ -1818,7 +1899,8 @@
    "above50": true,
    "above200": true,
    "score": 10.6,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.82
   },
   {
    "ticker": "2368.TW",
@@ -1834,14 +1916,15 @@
    "cap": "M",
    "mcap": 318018453504,
    "mcap_usd": 9646862025,
-   "per": 18.1,
+   "per": 22.2,
    "r1w": -14.76,
    "r1m": -32.38,
    "rel1w": -14.17,
    "rel1m": -31.97,
    "above50": false,
    "above200": false,
-   "rs": 10
+   "rs": 10,
+   "psr": 3.95
   },
   {
    "ticker": "2049.TW",
@@ -1857,7 +1940,7 @@
    "cap": "M",
    "mcap": 139571052544,
    "mcap_usd": 4233787919,
-   "per": 44.9,
+   "per": 36.9,
    "r1w": 23.09,
    "r1m": 49.72,
    "rel1w": 23.68,
@@ -1865,7 +1948,8 @@
    "above50": true,
    "above200": true,
    "score": 73.8,
-   "rs": 96
+   "rs": 96,
+   "psr": 4.32
   },
   {
    "ticker": "6213.TW",
@@ -1888,7 +1972,8 @@
    "rel1m": 4.89,
    "above50": false,
    "above200": true,
-   "rs": 98
+   "rs": 98,
+   "psr": 3.28
   },
   {
    "ticker": "3026.TW",
@@ -1904,14 +1989,15 @@
    "cap": "M",
    "mcap": 52393168896,
    "mcap_usd": 1589309255,
-   "per": 24.8,
+   "per": 24.4,
    "r1w": -15.06,
    "r1m": -5.44,
    "rel1w": -14.47,
    "rel1m": -5.03,
    "above50": false,
    "above200": false,
-   "rs": 95
+   "rs": 95,
+   "psr": 3.33
   },
   {
    "ticker": "6944.TW",
@@ -1927,7 +2013,7 @@
    "cap": "M",
    "mcap": 59018846208,
    "mcap_usd": 1790294431,
-   "per": 18.4,
+   "per": 18.2,
    "r1w": 4.78,
    "r1m": 25.42,
    "rel1w": 5.37,
@@ -1935,7 +2021,8 @@
    "above50": false,
    "above200": false,
    "score": 31.2,
-   "rs": 61
+   "rs": 61,
+   "psr": 2.71
   },
   {
    "ticker": "3105.TWO",
@@ -1951,14 +2038,15 @@
    "cap": "M",
    "mcap": 227655991296,
    "mcap_usd": 6905781450,
-   "per": 51.0,
+   "per": 55.7,
    "r1w": -8.21,
    "r1m": 32.76,
    "rel1w": -7.61,
    "rel1m": 33.16,
    "above50": true,
    "above200": true,
-   "rs": 97
+   "rs": 97,
+   "psr": 12.12
   },
   {
    "ticker": "3264.TWO",
@@ -1981,7 +2069,8 @@
    "rel1m": 0.06,
    "above50": false,
    "above200": false,
-   "rs": 43
+   "rs": 43,
+   "psr": 4.02
   },
   {
    "ticker": "1519.TW",
@@ -1997,7 +2086,7 @@
    "cap": "M",
    "mcap": 212303609856,
    "mcap_usd": 6440077955,
-   "per": 40.0,
+   "per": 41.5,
    "r1w": 4.62,
    "r1m": 41.11,
    "rel1w": 5.22,
@@ -2005,7 +2094,8 @@
    "above50": true,
    "above200": false,
    "score": 46.74,
-   "rs": 40
+   "rs": 40,
+   "psr": 8.82
   },
   {
    "ticker": "3374.TWO",
@@ -2028,7 +2118,8 @@
    "rel1m": -25.63,
    "above50": false,
    "above200": false,
-   "rs": 82
+   "rs": 82,
+   "psr": 7.61
   },
   {
    "ticker": "1101.TW",
@@ -2051,7 +2142,8 @@
    "rel1m": -0.21,
    "above50": false,
    "above200": false,
-   "rs": 81
+   "rs": 81,
+   "psr": 1.19
   },
   {
    "ticker": "4919.TW",
@@ -2074,7 +2166,9 @@
    "above50": true,
    "above200": false,
    "score": 65.28,
-   "rs": 92
+   "rs": 92,
+   "per": null,
+   "psr": 1.5
   },
   {
    "ticker": "8046.TW",
@@ -2097,7 +2191,8 @@
    "rel1m": -30.5,
    "above50": false,
    "above200": false,
-   "rs": 24
+   "rs": 24,
+   "psr": 5.68
   },
   {
    "ticker": "6196.TW",
@@ -2113,14 +2208,15 @@
    "cap": "M",
    "mcap": 64887050240,
    "mcap_usd": 1968302197,
-   "per": 14.4,
+   "per": 13.5,
    "r1w": -2.81,
    "r1m": -5.46,
    "rel1w": -2.21,
    "rel1m": -5.05,
    "above50": false,
    "above200": false,
-   "rs": 32
+   "rs": 32,
+   "psr": 0.9
   },
   {
    "ticker": "8358.TWO",
@@ -2143,7 +2239,8 @@
    "rel1m": -7.57,
    "above50": false,
    "above200": false,
-   "rs": 6
+   "rs": 6,
+   "psr": 5.33
   },
   {
    "ticker": "3706.TW",
@@ -2159,7 +2256,7 @@
    "cap": "M",
    "mcap": 110560411648,
    "mcap_usd": 3353770905,
-   "per": 15.1,
+   "per": 12.6,
    "r1w": 17.34,
    "r1m": 30.57,
    "rel1w": 17.94,
@@ -2167,7 +2264,8 @@
    "above50": true,
    "above200": false,
    "score": 48.92,
-   "rs": 73
+   "rs": 73,
+   "psr": 0.65
   },
   {
    "ticker": "3532.TW",
@@ -2183,14 +2281,15 @@
    "cap": "M",
    "mcap": 72139784192,
    "mcap_usd": 2188308687,
-   "per": 155.0,
+   "per": 156.7,
    "r1w": -1.59,
    "r1m": 5.68,
    "rel1w": -0.99,
    "rel1m": 6.09,
    "above50": false,
    "above200": false,
-   "rs": 65
+   "rs": 65,
+   "psr": 5.15
   },
   {
    "ticker": "2855.TW",
@@ -2214,7 +2313,8 @@
    "above50": false,
    "above200": true,
    "score": 12.31,
-   "rs": 93
+   "rs": 93,
+   "psr": 2.77
   },
   {
    "ticker": "5536.TWO",
@@ -2238,7 +2338,8 @@
    "above50": true,
    "above200": false,
    "score": 23.07,
-   "rs": 34
+   "rs": 34,
+   "psr": 1.75
   },
   {
    "ticker": "6147.TWO",
@@ -2254,14 +2355,15 @@
    "cap": "M",
    "mcap": 98284232704,
    "mcap_usd": 2981381809,
-   "per": 23.7,
+   "per": 24.6,
    "r1w": -2.94,
    "r1m": 6.45,
    "rel1w": -2.35,
    "rel1m": 6.86,
    "above50": false,
    "above200": false,
-   "rs": 94
+   "rs": 94,
+   "psr": 3.87
   },
   {
    "ticker": "2492.TW",
@@ -2284,7 +2386,8 @@
    "rel1m": 10.88,
    "above50": false,
    "above200": false,
-   "rs": 80
+   "rs": 80,
+   "psr": 2.36
   },
   {
    "ticker": "3042.TW",
@@ -2307,7 +2410,8 @@
    "rel1m": 7.01,
    "above50": false,
    "above200": false,
-   "rs": 67
+   "rs": 67,
+   "psr": 2.83
   },
   {
    "ticker": "1590.TW",
@@ -2323,7 +2427,7 @@
    "cap": "M",
    "mcap": 205999996928,
    "mcap_usd": 6248862371,
-   "per": 18.5,
+   "per": 18.1,
    "r1w": 6.4,
    "r1m": 6.3,
    "rel1w": 7.0,
@@ -2331,7 +2435,8 @@
    "above50": false,
    "above200": false,
    "score": 13.7,
-   "rs": 61
+   "rs": 61,
+   "psr": 4.73
   },
   {
    "ticker": "8464.TW",
@@ -2355,7 +2460,8 @@
    "above50": false,
    "above200": false,
    "score": 7.53,
-   "rs": 70
+   "rs": 70,
+   "psr": 3.32
   },
   {
    "ticker": "6139.TW",
@@ -2371,7 +2477,7 @@
    "cap": "M",
    "mcap": 139460984832,
    "mcap_usd": 4230449094,
-   "per": 10.9,
+   "per": 10.6,
    "r1w": 3.68,
    "r1m": 6.67,
    "rel1w": 4.27,
@@ -2379,7 +2485,8 @@
    "above50": false,
    "above200": false,
    "score": 11.34,
-   "rs": 59
+   "rs": 59,
+   "psr": 1.3
   },
   {
    "ticker": "1503.TW",
@@ -2403,7 +2510,8 @@
    "above50": true,
    "above200": false,
    "score": 18.3,
-   "rs": 49
+   "rs": 49,
+   "psr": 2.25
   },
   {
    "ticker": "8926.TW",
@@ -2419,7 +2527,7 @@
    "cap": "M",
    "mcap": 47824240640,
    "mcap_usd": 1450714088,
-   "per": 13.7,
+   "per": 12.3,
    "r1w": 4.92,
    "r1m": 32.87,
    "rel1w": 5.51,
@@ -2427,7 +2535,8 @@
    "above50": true,
    "above200": true,
    "score": 38.79,
-   "rs": 86
+   "rs": 86,
+   "psr": 0.82
   },
   {
    "ticker": "6472.TW",
@@ -2443,7 +2552,7 @@
    "cap": "M",
    "mcap": 48536313856,
    "mcap_usd": 1472314319,
-   "per": 30.4,
+   "per": 26.6,
    "r1w": 12.24,
    "r1m": 40.67,
    "rel1w": 12.84,
@@ -2451,7 +2560,8 @@
    "above50": true,
    "above200": false,
    "score": 53.91,
-   "rs": 45
+   "rs": 45,
+   "psr": 2.0
   },
   {
    "ticker": "2548.TW",
@@ -2467,7 +2577,7 @@
    "cap": "M",
    "mcap": 39421673472,
    "mcap_usd": 1195828231,
-   "per": 11.5,
+   "per": 10.4,
    "r1w": 16.34,
    "r1m": 30.85,
    "rel1w": 16.93,
@@ -2475,7 +2585,8 @@
    "above50": true,
    "above200": true,
    "score": 48.18,
-   "rs": 92
+   "rs": 92,
+   "psr": 1.69
   },
   {
    "ticker": "6274.TWO",
@@ -2498,7 +2609,8 @@
    "rel1m": -29.23,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "psr": 3.03
   },
   {
    "ticker": "2421.TW",
@@ -2522,7 +2634,8 @@
    "above50": false,
    "above200": false,
    "score": 3.99,
-   "rs": 31
+   "rs": 31,
+   "psr": 1.62
   },
   {
    "ticker": "4749.TWO",
@@ -2546,7 +2659,8 @@
    "above50": false,
    "above200": false,
    "score": 16.36,
-   "rs": 32
+   "rs": 32,
+   "psr": 12.31
   },
   {
    "ticker": "6108.TW",
@@ -2570,7 +2684,8 @@
    "above50": true,
    "above200": true,
    "score": 11.93,
-   "rs": 98
+   "rs": 98,
+   "psr": 0.72
   },
   {
    "ticker": "6785.TWO",
@@ -2593,7 +2708,9 @@
    "above50": true,
    "above200": false,
    "score": 30.67,
-   "rs": 9
+   "rs": 9,
+   "per": null,
+   "psr": 1863.72
   },
   {
    "ticker": "4174.TWO",
@@ -2616,7 +2733,9 @@
    "above50": true,
    "above200": true,
    "score": 186.84,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 441.83
   },
   {
    "ticker": "6541.TW",
@@ -2639,7 +2758,9 @@
    "above50": true,
    "above200": false,
    "score": 59.6,
-   "rs": 28
+   "rs": 28,
+   "per": null,
+   "psr": 11.65
   },
   {
    "ticker": "6588.TWO",
@@ -2663,7 +2784,8 @@
    "above50": true,
    "above200": false,
    "score": 105.44,
-   "rs": 93
+   "rs": 93,
+   "psr": 10.54
   },
   {
    "ticker": "3564.TWO",
@@ -2679,7 +2801,7 @@
    "cap": "S",
    "mcap": 4245031680,
    "mcap_usd": 128769996,
-   "per": 107.2,
+   "per": 99.7,
    "r1w": 7.49,
    "r1m": 76.41,
    "rel1w": 8.08,
@@ -2687,7 +2809,8 @@
    "above50": true,
    "above200": true,
    "score": 84.9,
-   "rs": 97
+   "rs": 97,
+   "psr": 1.4
   },
   {
    "ticker": "7805.TWO",
@@ -2711,7 +2834,8 @@
    "above50": true,
    "above200": false,
    "score": 60.83,
-   "rs": 39
+   "rs": 39,
+   "psr": 2.62
   },
   {
    "ticker": "4590.TW",
@@ -2735,7 +2859,8 @@
    "above50": true,
    "above200": true,
    "score": 50.11,
-   "rs": 70
+   "rs": 70,
+   "psr": 3.51
   },
   {
    "ticker": "6922.TWO",
@@ -2751,7 +2876,7 @@
    "cap": "S",
    "mcap": 7223332352,
    "mcap_usd": 219114614,
-   "per": 23.2,
+   "per": 20.4,
    "r1w": 13.68,
    "r1m": 52.44,
    "rel1w": 14.27,
@@ -2759,7 +2884,8 @@
    "above50": true,
    "above200": true,
    "score": 67.11,
-   "rs": 96
+   "rs": 96,
+   "psr": 2.94
   },
   {
    "ticker": "1536.TW",
@@ -2782,7 +2908,9 @@
    "above50": true,
    "above200": false,
    "score": 53.16,
-   "rs": 44
+   "rs": 44,
+   "per": null,
+   "psr": 2.28
   },
   {
    "ticker": "2359.TW",
@@ -2806,7 +2934,8 @@
    "above50": true,
    "above200": false,
    "score": 86.32,
-   "rs": 71
+   "rs": 71,
+   "psr": 4.72
   },
   {
    "ticker": "4510.TWO",
@@ -2822,7 +2951,7 @@
    "cap": "S",
    "mcap": 4473565696,
    "mcap_usd": 135702411,
-   "per": 38.4,
+   "per": 42.8,
    "r1w": 6.07,
    "r1m": 48.73,
    "rel1w": 6.67,
@@ -2830,7 +2959,8 @@
    "above50": true,
    "above200": false,
    "score": 55.81,
-   "rs": 68
+   "rs": 68,
+   "psr": 2.29
   },
   {
    "ticker": "6763.TWO",
@@ -2846,7 +2976,7 @@
    "cap": "S",
    "mcap": 6965880832,
    "mcap_usd": 211305006,
-   "per": 18.0,
+   "per": 17.9,
    "r1w": 14.87,
    "r1m": 23.69,
    "rel1w": 15.46,
@@ -2854,7 +2984,8 @@
    "above50": true,
    "above200": false,
    "score": 39.56,
-   "rs": 37
+   "rs": 37,
+   "psr": 3.69
   },
   {
    "ticker": "2365.TW",
@@ -2870,7 +3001,7 @@
    "cap": "S",
    "mcap": 5693282304,
    "mcap_usd": 172701641,
-   "per": 50.4,
+   "per": 49.8,
    "r1w": 11.26,
    "r1m": 34.91,
    "rel1w": 11.85,
@@ -2878,7 +3009,8 @@
    "above50": true,
    "above200": false,
    "score": 47.17,
-   "rs": 35
+   "rs": 35,
+   "psr": 5.32
   },
   {
    "ticker": "1604.TW",
@@ -2902,7 +3034,8 @@
    "above50": true,
    "above200": false,
    "score": 20.63,
-   "rs": 71
+   "rs": 71,
+   "psr": 0.94
   },
   {
    "ticker": "2316.TW",
@@ -2926,7 +3059,8 @@
    "above50": true,
    "above200": true,
    "score": 78.55,
-   "rs": 90
+   "rs": 90,
+   "psr": 6.05
   },
   {
    "ticker": "7823.TW",
@@ -2949,7 +3083,9 @@
    "above50": true,
    "above200": true,
    "score": 182.43,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 12.32
   },
   {
    "ticker": "1760.TW",
@@ -2973,7 +3109,8 @@
    "above50": true,
    "above200": false,
    "score": 43.74,
-   "rs": 56
+   "rs": 56,
+   "psr": 2.2
   },
   {
    "ticker": "8249.TW",
@@ -2996,7 +3133,9 @@
    "above50": false,
    "above200": false,
    "score": 27.73,
-   "rs": 19
+   "rs": 19,
+   "per": null,
+   "psr": 1.12
   },
   {
    "ticker": "4178.TW",
@@ -3019,7 +3158,9 @@
    "above50": true,
    "above200": false,
    "score": 55.51,
-   "rs": 44
+   "rs": 44,
+   "per": null,
+   "psr": 9.47
   },
   {
    "ticker": "5388.TW",
@@ -3043,7 +3184,8 @@
    "above50": true,
    "above200": true,
    "score": 110.93,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.44
   },
   {
    "ticker": "2388.TW",
@@ -3067,7 +3209,8 @@
    "above50": false,
    "above200": false,
    "score": 27.74,
-   "rs": 31
+   "rs": 31,
+   "psr": 2.6
   },
   {
    "ticker": "3221.TWO",
@@ -3091,7 +3234,8 @@
    "above50": false,
    "above200": false,
    "score": 36.25,
-   "rs": 87
+   "rs": 87,
+   "psr": 1.67
   },
   {
    "ticker": "6890.TW",
@@ -3114,7 +3258,8 @@
    "rel1m": -13.26,
    "above50": false,
    "above200": false,
-   "rs": 8
+   "rs": 8,
+   "psr": 0.81
   },
   {
    "ticker": "9802.TW",
@@ -3130,7 +3275,7 @@
    "cap": "S",
    "mcap": 13868447744,
    "mcap_usd": 420689430,
-   "per": 15.3,
+   "per": 16.6,
    "r1w": 19.38,
    "r1m": 28.97,
    "rel1w": 19.97,
@@ -3138,7 +3283,8 @@
    "above50": true,
    "above200": false,
    "score": 49.35,
-   "rs": 60
+   "rs": 60,
+   "psr": 0.73
   },
   {
    "ticker": "5263.TWO",
@@ -3162,7 +3308,8 @@
    "above50": true,
    "above200": false,
    "score": 30.77,
-   "rs": 76
+   "rs": 76,
+   "psr": 3.3
   },
   {
    "ticker": "6965.TW",
@@ -3184,7 +3331,9 @@
    "rel1m": -4.97,
    "above50": false,
    "above200": false,
-   "rs": 29
+   "rs": 29,
+   "per": null,
+   "psr": 0.45
   },
   {
    "ticker": "7710.TW",
@@ -3200,7 +3349,7 @@
    "cap": "S",
    "mcap": 9728274432,
    "mcap_usd": 295100238,
-   "per": 17.2,
+   "per": 15.6,
    "r1w": 14.88,
    "r1m": 45.4,
    "rel1w": 15.47,
@@ -3208,7 +3357,8 @@
    "above50": null,
    "above200": null,
    "score": 61.27,
-   "rs": null
+   "rs": null,
+   "psr": 2.79
   },
   {
    "ticker": "8932.TWO",
@@ -3231,7 +3381,8 @@
    "rel1m": -42.89,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "psr": 4.82
   },
   {
    "ticker": "8076.TWO",
@@ -3247,7 +3398,7 @@
    "cap": "S",
    "mcap": 6004989440,
    "mcap_usd": 182157054,
-   "per": 30.7,
+   "per": 27.9,
    "r1w": 17.43,
    "r1m": 25.69,
    "rel1w": 18.02,
@@ -3255,7 +3406,8 @@
    "above50": true,
    "above200": false,
    "score": 44.11,
-   "rs": 54
+   "rs": 54,
+   "psr": 2.17
   },
   {
    "ticker": "7861.TW",
@@ -3277,7 +3429,9 @@
    "rel1m": -34.12,
    "above50": false,
    "above200": false,
-   "rs": 2
+   "rs": 2,
+   "per": 10.4,
+   "psr": 3.47
   },
   {
    "ticker": "6620.TWO",
@@ -3300,7 +3454,8 @@
    "rel1m": 0.28,
    "above50": false,
    "above200": false,
-   "rs": 35
+   "rs": 35,
+   "psr": 13.98
   },
   {
    "ticker": "4569.TW",
@@ -3324,7 +3479,8 @@
    "above50": false,
    "above200": false,
    "score": 3.75,
-   "rs": 40
+   "rs": 40,
+   "psr": 2.06
   },
   {
    "ticker": "6205.TW",
@@ -3340,7 +3496,7 @@
    "cap": "S",
    "mcap": 4836086272,
    "mcap_usd": 146699213,
-   "per": 27.2,
+   "per": 26.5,
    "r1w": 4.17,
    "r1m": 33.85,
    "rel1w": 4.77,
@@ -3348,7 +3504,8 @@
    "above50": true,
    "above200": false,
    "score": 39.03,
-   "rs": 83
+   "rs": 83,
+   "psr": 3.68
   },
   {
    "ticker": "6122.TWO",
@@ -3372,7 +3529,8 @@
    "above50": true,
    "above200": true,
    "score": 26.52,
-   "rs": 91
+   "rs": 91,
+   "psr": 1.05
   },
   {
    "ticker": "4119.TW",
@@ -3388,14 +3546,15 @@
    "cap": "S",
    "mcap": 5389839360,
    "mcap_usd": 163496917,
-   "per": 59.3,
+   "per": 60.9,
    "r1w": 0.78,
    "r1m": -3.22,
    "rel1w": 1.38,
    "rel1m": -2.81,
    "above50": false,
    "above200": false,
-   "rs": 53
+   "rs": 53,
+   "psr": 3.58
   },
   {
    "ticker": "2033.TW",
@@ -3418,7 +3577,8 @@
    "rel1m": 3.31,
    "above50": true,
    "above200": true,
-   "rs": 99
+   "rs": 99,
+   "psr": 12.63
   },
   {
    "ticker": "4927.TW",
@@ -3440,7 +3600,9 @@
    "rel1m": -12.84,
    "above50": false,
    "above200": false,
-   "rs": 43
+   "rs": 43,
+   "per": null,
+   "psr": 0.71
   },
   {
    "ticker": "7822.TW",
@@ -3463,7 +3625,8 @@
    "rel1m": -13.53,
    "above50": false,
    "above200": false,
-   "rs": 1
+   "rs": 1,
+   "psr": 6.22
   },
   {
    "ticker": "6209.TW",
@@ -3486,7 +3649,8 @@
    "rel1m": -16.23,
    "above50": false,
    "above200": false,
-   "rs": 14
+   "rs": 14,
+   "psr": 1.6
   },
   {
    "ticker": "8155.TWO",
@@ -3509,7 +3673,8 @@
    "rel1m": -19.54,
    "above50": false,
    "above200": false,
-   "rs": 3
+   "rs": 3,
+   "psr": 1.61
   },
   {
    "ticker": "8234.TWO",
@@ -3525,7 +3690,7 @@
    "cap": "S",
    "mcap": 11721796608,
    "mcap_usd": 355572305,
-   "per": 127.7,
+   "per": 126.5,
    "r1w": 16.41,
    "r1m": 90.8,
    "rel1w": 17.0,
@@ -3533,7 +3698,8 @@
    "above50": true,
    "above200": true,
    "score": 108.21,
-   "rs": 94
+   "rs": 94,
+   "psr": 1.78
   },
   {
    "ticker": "1525.TW",
@@ -3557,7 +3723,8 @@
    "above50": true,
    "above200": true,
    "score": 13.68,
-   "rs": 80
+   "rs": 80,
+   "psr": 3.59
   },
   {
    "ticker": "6715.TW",
@@ -3573,14 +3740,15 @@
    "cap": "S",
    "mcap": 13759168512,
    "mcap_usd": 417374523,
-   "per": 106.9,
+   "per": 118.5,
    "r1w": -14.87,
    "r1m": -31.99,
    "rel1w": -14.28,
    "rel1m": -31.59,
    "above50": false,
    "above200": false,
-   "rs": 22
+   "rs": 22,
+   "psr": 7.48
   },
   {
    "ticker": "6957.TW",
@@ -3604,7 +3772,8 @@
    "above50": true,
    "above200": true,
    "score": 26.37,
-   "rs": 98
+   "rs": 98,
+   "psr": 6.24
   },
   {
    "ticker": "6215.TW",
@@ -3620,7 +3789,7 @@
    "cap": "S",
    "mcap": 7172804096,
    "mcap_usd": 217581875,
-   "per": 21.6,
+   "per": 23.6,
    "r1w": 4.62,
    "r1m": 38.49,
    "rel1w": 5.22,
@@ -3628,7 +3797,8 @@
    "above50": true,
    "above200": false,
    "score": 44.11,
-   "rs": 43
+   "rs": 43,
+   "psr": 2.16
   },
   {
    "ticker": "1423.TW",
@@ -3652,7 +3822,8 @@
    "above50": true,
    "above200": false,
    "score": 10.22,
-   "rs": 57
+   "rs": 57,
+   "psr": 39.81
   },
   {
    "ticker": "6416.TW",
@@ -3668,7 +3839,7 @@
    "cap": "S",
    "mcap": 12982595584,
    "mcap_usd": 393817739,
-   "per": 26.1,
+   "per": 22.1,
    "r1w": 13.83,
    "r1m": 70.19,
    "rel1w": 14.42,
@@ -3676,7 +3847,8 @@
    "above50": true,
    "above200": true,
    "score": 85.02,
-   "rs": 98
+   "rs": 98,
+   "psr": 2.22
   },
   {
    "ticker": "7827.TW",
@@ -3699,7 +3871,9 @@
    "above50": false,
    "above200": false,
    "score": 10.59,
-   "rs": 11
+   "rs": 11,
+   "per": null,
+   "psr": 433.17
   },
   {
    "ticker": "3693.TWO",
@@ -3723,7 +3897,8 @@
    "above50": false,
    "above200": false,
    "score": 9.68,
-   "rs": 76
+   "rs": 76,
+   "psr": 2.05
   },
   {
    "ticker": "6907.TWO",
@@ -3744,7 +3919,9 @@
    "above50": true,
    "above200": false,
    "score": 62.14,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7848.TWO",
@@ -3765,7 +3942,9 @@
    "above50": false,
    "above200": false,
    "score": 35.75,
-   "rs": 20
+   "rs": 20,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7869.TWO",
@@ -3785,7 +3964,9 @@
    "rel1m": -21.44,
    "above50": false,
    "above200": false,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "8930.TWO",
@@ -3799,7 +3980,7 @@
    "w1": 1.04,
    "w1_prev": 0.35,
    "cap": "U",
-   "per": 12.0,
+   "per": 11.9,
    "r1w": 1.22,
    "r1m": 5.63,
    "rel1w": 1.81,
@@ -3807,7 +3988,8 @@
    "above50": true,
    "above200": false,
    "score": 7.84,
-   "rs": 75
+   "rs": 75,
+   "psr": null
   },
   {
    "ticker": "6617.TWO",
@@ -3828,7 +4010,9 @@
    "above50": false,
    "above200": true,
    "score": 8.53,
-   "rs": 83
+   "rs": 83,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "1104.TW",
@@ -3842,7 +4026,7 @@
    "w1": -1.17,
    "w1_prev": 3.64,
    "cap": "U",
-   "per": 10.0,
+   "per": 10.1,
    "r1w": -0.59,
    "r1m": 1.81,
    "rel1w": 0.01,
@@ -3850,7 +4034,8 @@
    "above50": false,
    "above200": false,
    "score": 2.22,
-   "rs": 58
+   "rs": 58,
+   "psr": null
   },
   {
    "ticker": "7772.TWO",
@@ -3870,7 +4055,9 @@
    "rel1m": -6.31,
    "above50": false,
    "above200": false,
-   "rs": 5
+   "rs": 5,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "2610.TW",
@@ -3884,14 +4071,15 @@
    "w1": -1.64,
    "w1_prev": 3.15,
    "cap": "U",
-   "per": 8.8,
+   "per": 8.9,
    "r1w": -3.23,
    "r1m": -4.77,
    "rel1w": -2.64,
    "rel1m": -4.37,
    "above50": false,
    "above200": true,
-   "rs": 83
+   "rs": 83,
+   "psr": null
   },
   {
    "ticker": "6604.TWO",
@@ -3911,7 +4099,9 @@
    "rel1m": 0.86,
    "above50": false,
    "above200": false,
-   "rs": 34
+   "rs": 34,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "6913.TWO",
@@ -3931,7 +4121,9 @@
    "rel1m": -3.78,
    "above50": false,
    "above200": false,
-   "rs": 63
+   "rs": 63,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7889.TWO",
@@ -3951,7 +4143,9 @@
    "rel1m": -7.16,
    "above50": false,
    "above200": false,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7803.TW",
@@ -3971,7 +4165,9 @@
    "rel1m": -3.63,
    "above50": false,
    "above200": null,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7872.TWO",
@@ -3991,7 +4187,9 @@
    "rel1m": -20.83,
    "above50": false,
    "above200": false,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   }
  ],
  "top_w1": [
@@ -8034,7 +8232,7 @@
    "cap": "L",
    "mcap": 703769804800,
    "mcap_usd": 21348352994,
-   "per": 41.1,
+   "per": 39.5,
    "r1w": 14.31,
    "r1m": 45.41,
    "rel1w": 14.9,
@@ -8042,7 +8240,8 @@
    "above50": true,
    "above200": true,
    "score": 60.71,
-   "rs": 98
+   "rs": 98,
+   "psr": 6.99
   },
   {
    "ticker": "6446.TW",
@@ -8058,7 +8257,7 @@
    "cap": "L",
    "mcap": 597360967680,
    "mcap_usd": 18120517129,
-   "per": 65.5,
+   "per": 55.8,
    "r1w": 14.29,
    "r1m": 33.95,
    "rel1w": 14.88,
@@ -8066,7 +8265,8 @@
    "above50": true,
    "above200": true,
    "score": 49.24,
-   "rs": 98
+   "rs": 98,
+   "psr": 20.64
   },
   {
    "ticker": "2379.TW",
@@ -8082,7 +8282,7 @@
    "cap": "L",
    "mcap": 425703669760,
    "mcap_usd": 12913415936,
-   "per": 29.3,
+   "per": 22.5,
    "r1w": 22.06,
    "r1m": 18.74,
    "rel1w": 22.65,
@@ -8090,7 +8290,8 @@
    "above50": true,
    "above200": true,
    "score": 41.8,
-   "rs": 95
+   "rs": 95,
+   "psr": 2.61
   },
   {
    "ticker": "6669.TW",
@@ -8106,7 +8307,7 @@
    "cap": "L",
    "mcap": 978243420160,
    "mcap_usd": 29674313540,
-   "per": 14.9,
+   "per": 13.6,
    "r1w": 7.03,
    "r1m": 17.13,
    "rel1w": 7.62,
@@ -8114,7 +8315,8 @@
    "above50": true,
    "above200": false,
    "score": 25.16,
-   "rs": 82
+   "rs": 82,
+   "psr": 0.73
   },
   {
    "ticker": "2382.TW",
@@ -8130,7 +8332,7 @@
    "cap": "L",
    "mcap": 1213457498112,
    "mcap_usd": 36809364136,
-   "per": 13.4,
+   "per": 12.5,
    "r1w": 9.43,
    "r1m": 13.41,
    "rel1w": 10.02,
@@ -8138,7 +8340,8 @@
    "above50": true,
    "above200": false,
    "score": 23.84,
-   "rs": 61
+   "rs": 61,
+   "psr": 0.32
   },
   {
    "ticker": "2301.TW",
@@ -8154,7 +8357,7 @@
    "cap": "L",
    "mcap": 487857291264,
    "mcap_usd": 14798801531,
-   "per": 22.1,
+   "per": 21.7,
    "r1w": 0.7,
    "r1m": 13.76,
    "rel1w": 1.3,
@@ -8162,7 +8365,8 @@
    "above50": false,
    "above200": false,
    "score": 15.46,
-   "rs": 84
+   "rs": 84,
+   "psr": 2.42
   },
   {
    "ticker": "2317.TW",
@@ -8178,7 +8382,7 @@
    "cap": "L",
    "mcap": 3166709219328,
    "mcap_usd": 96059856195,
-   "per": 13.7,
+   "per": 13.6,
    "r1w": 4.17,
    "r1m": 8.96,
    "rel1w": 4.76,
@@ -8186,7 +8390,8 @@
    "above50": false,
    "above200": false,
    "score": 14.13,
-   "rs": 70
+   "rs": 70,
+   "psr": 0.3
   },
   {
    "ticker": "8299.TWO",
@@ -8210,7 +8415,8 @@
    "above50": false,
    "above200": false,
    "score": 12.62,
-   "rs": 54
+   "rs": 54,
+   "psr": 1.62
   },
   {
    "ticker": "1301.TW",
@@ -8226,7 +8432,7 @@
    "cap": "L",
    "mcap": 375578722304,
    "mcap_usd": 11392911554,
-   "per": 22.3,
+   "per": 20.6,
    "r1w": 2.43,
    "r1m": 3.87,
    "rel1w": 3.02,
@@ -8234,7 +8440,8 @@
    "above50": false,
    "above200": true,
    "score": 7.3,
-   "rs": 90
+   "rs": 90,
+   "psr": 2.1
   },
   {
    "ticker": "1326.TW",
@@ -8250,7 +8457,7 @@
    "cap": "L",
    "mcap": 351525863424,
    "mcap_usd": 10663285307,
-   "per": 20.2,
+   "per": 18.7,
    "r1w": 3.98,
    "r1m": 1.69,
    "rel1w": 4.57,
@@ -8258,7 +8465,8 @@
    "above50": false,
    "above200": true,
    "score": 6.67,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.03
   },
   {
    "ticker": "2357.TW",
@@ -8274,7 +8482,7 @@
    "cap": "L",
    "mcap": 583066779648,
    "mcap_usd": 17686913173,
-   "per": 9.5,
+   "per": 9.3,
    "r1w": 3.43,
    "r1m": 2.08,
    "rel1w": 4.02,
@@ -8282,7 +8490,8 @@
    "above50": false,
    "above200": true,
    "score": 6.51,
-   "rs": 87
+   "rs": 87,
+   "psr": 0.6
   },
   {
    "ticker": "2412.TW",
@@ -8298,7 +8507,7 @@
    "cap": "L",
    "mcap": 1318765985792,
    "mcap_usd": 40003821689,
-   "per": 31.2,
+   "per": 31.7,
    "r1w": -0.58,
    "r1m": 3.98,
    "rel1w": 0.01,
@@ -8306,7 +8515,8 @@
    "above50": true,
    "above200": true,
    "score": 4.39,
-   "rs": 93
+   "rs": 93,
+   "psr": 5.26
   },
   {
    "ticker": "2603.TW",
@@ -8322,7 +8532,7 @@
    "cap": "L",
    "mcap": 554250993664,
    "mcap_usd": 16812806942,
-   "per": 7.0,
+   "per": 6.9,
    "r1w": 1.59,
    "r1m": 1.39,
    "rel1w": 2.18,
@@ -8330,7 +8540,8 @@
    "above50": false,
    "above200": true,
    "score": 3.97,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.28
   },
   {
    "ticker": "3529.TWO",
@@ -8346,7 +8557,7 @@
    "cap": "M",
    "mcap": 259163897856,
    "mcap_usd": 7823579601,
-   "per": 115.6,
+   "per": 109.3,
    "r1w": 14.33,
    "r1m": 99.46,
    "rel1w": 14.92,
@@ -8354,7 +8565,8 @@
    "above50": true,
    "above200": true,
    "score": 114.78,
-   "rs": 95
+   "rs": 95,
+   "psr": null
   },
   {
    "ticker": "1795.TW",
@@ -8370,7 +8582,7 @@
    "cap": "M",
    "mcap": 48974618624,
    "mcap_usd": 1485609981,
-   "per": 21.9,
+   "per": 20.1,
    "r1w": 9.23,
    "r1m": 85.35,
    "rel1w": 9.82,
@@ -8378,7 +8590,8 @@
    "above50": true,
    "above200": false,
    "score": 95.58,
-   "rs": 61
+   "rs": 61,
+   "psr": 1.52
   },
   {
    "ticker": "3596.TW",
@@ -8394,7 +8607,7 @@
    "cap": "M",
    "mcap": 45833633792,
    "mcap_usd": 1390330455,
-   "per": 16.2,
+   "per": 11.6,
    "r1w": 35.95,
    "r1m": 58.17,
    "rel1w": 36.54,
@@ -8402,7 +8615,8 @@
    "above50": true,
    "above200": true,
    "score": 95.12,
-   "rs": 92
+   "rs": 92,
+   "psr": 0.64
   },
   {
    "ticker": "4576.TW",
@@ -8418,7 +8632,7 @@
    "cap": "M",
    "mcap": 34802438144,
    "mcap_usd": 1055707036,
-   "per": 60.4,
+   "per": 59.9,
    "r1w": 10.88,
    "r1m": 74.47,
    "rel1w": 11.47,
@@ -8426,7 +8640,8 @@
    "above50": true,
    "above200": true,
    "score": 86.35,
-   "rs": 98
+   "rs": 98,
+   "psr": 8.96
   },
   {
    "ticker": "2049.TW",
@@ -8442,7 +8657,7 @@
    "cap": "M",
    "mcap": 139571052544,
    "mcap_usd": 4233787919,
-   "per": 44.9,
+   "per": 36.9,
    "r1w": 23.09,
    "r1m": 49.72,
    "rel1w": 23.68,
@@ -8450,7 +8665,8 @@
    "above50": true,
    "above200": true,
    "score": 73.8,
-   "rs": 96
+   "rs": 96,
+   "psr": 4.32
   },
   {
    "ticker": "6285.TW",
@@ -8466,7 +8682,7 @@
    "cap": "M",
    "mcap": 134624403456,
    "mcap_usd": 4083734862,
-   "per": 23.3,
+   "per": 20.9,
    "r1w": 9.0,
    "r1m": 58.69,
    "rel1w": 9.6,
@@ -8474,7 +8690,8 @@
    "above50": true,
    "above200": true,
    "score": 68.7,
-   "rs": 97
+   "rs": 97,
+   "psr": 0.84
   },
   {
    "ticker": "4919.TW",
@@ -8497,7 +8714,9 @@
    "above50": true,
    "above200": false,
    "score": 65.28,
-   "rs": 92
+   "rs": 92,
+   "per": null,
+   "psr": 1.5
   },
   {
    "ticker": "6214.TW",
@@ -8513,7 +8732,7 @@
    "cap": "M",
    "mcap": 64113242112,
    "mcap_usd": 1944829282,
-   "per": 23.9,
+   "per": 19.2,
    "r1w": 23.3,
    "r1m": 39.35,
    "rel1w": 23.89,
@@ -8521,7 +8740,8 @@
    "above50": true,
    "above200": true,
    "score": 63.65,
-   "rs": 97
+   "rs": 97,
+   "psr": 0.91
   },
   {
    "ticker": "6526.TW",
@@ -8537,7 +8757,7 @@
    "cap": "M",
    "mcap": 145897340928,
    "mcap_usd": 4425691346,
-   "per": 45.4,
+   "per": 36.3,
    "r1w": 13.56,
    "r1m": 43.97,
    "rel1w": 14.15,
@@ -8545,7 +8765,8 @@
    "above50": true,
    "above200": true,
    "score": 58.52,
-   "rs": 96
+   "rs": 96,
+   "psr": 5.51
   },
   {
    "ticker": "6472.TW",
@@ -8561,7 +8782,7 @@
    "cap": "M",
    "mcap": 48536313856,
    "mcap_usd": 1472314319,
-   "per": 30.4,
+   "per": 26.6,
    "r1w": 12.24,
    "r1m": 40.67,
    "rel1w": 12.84,
@@ -8569,7 +8790,8 @@
    "above50": true,
    "above200": false,
    "score": 53.91,
-   "rs": 45
+   "rs": 45,
+   "psr": 2.0
   },
   {
    "ticker": "3036.TW",
@@ -8585,7 +8807,7 @@
    "cap": "M",
    "mcap": 288834289664,
    "mcap_usd": 8761581316,
-   "per": 9.2,
+   "per": 8.3,
    "r1w": 15.32,
    "r1m": 34.91,
    "rel1w": 15.92,
@@ -8593,7 +8815,8 @@
    "above50": true,
    "above200": true,
    "score": 51.23,
-   "rs": 87
+   "rs": 87,
+   "psr": 0.13
   },
   {
    "ticker": "3706.TW",
@@ -8609,7 +8832,7 @@
    "cap": "M",
    "mcap": 110560411648,
    "mcap_usd": 3353770905,
-   "per": 15.1,
+   "per": 12.6,
    "r1w": 17.34,
    "r1m": 30.57,
    "rel1w": 17.94,
@@ -8617,7 +8840,8 @@
    "above50": true,
    "above200": false,
    "score": 48.92,
-   "rs": 73
+   "rs": 73,
+   "psr": 0.65
   },
   {
    "ticker": "2548.TW",
@@ -8633,7 +8857,7 @@
    "cap": "M",
    "mcap": 39421673472,
    "mcap_usd": 1195828231,
-   "per": 11.5,
+   "per": 10.4,
    "r1w": 16.34,
    "r1m": 30.85,
    "rel1w": 16.93,
@@ -8641,7 +8865,8 @@
    "above50": true,
    "above200": true,
    "score": 48.18,
-   "rs": 92
+   "rs": 92,
+   "psr": 1.69
   },
   {
    "ticker": "2464.TW",
@@ -8657,7 +8882,7 @@
    "cap": "M",
    "mcap": 42859032576,
    "mcap_usd": 1300098058,
-   "per": 58.5,
+   "per": 61.6,
    "r1w": 4.43,
    "r1m": 42.26,
    "rel1w": 5.03,
@@ -8665,7 +8890,8 @@
    "above50": true,
    "above200": true,
    "score": 47.7,
-   "rs": 97
+   "rs": 97,
+   "psr": 5.3
   },
   {
    "ticker": "3260.TWO",
@@ -8681,7 +8907,7 @@
    "cap": "M",
    "mcap": 114171011072,
    "mcap_usd": 3463295852,
-   "per": 3.0,
+   "per": 2.8,
    "r1w": 7.99,
    "r1m": 38.52,
    "rel1w": 8.58,
@@ -8689,7 +8915,8 @@
    "above50": true,
    "above200": false,
    "score": 47.51,
-   "rs": 85
+   "rs": 85,
+   "psr": 0.81
   },
   {
    "ticker": "1519.TW",
@@ -8705,7 +8932,7 @@
    "cap": "M",
    "mcap": 212303609856,
    "mcap_usd": 6440077955,
-   "per": 40.0,
+   "per": 41.5,
    "r1w": 4.62,
    "r1m": 41.11,
    "rel1w": 5.22,
@@ -8713,7 +8940,8 @@
    "above50": true,
    "above200": false,
    "score": 46.74,
-   "rs": 40
+   "rs": 40,
+   "psr": 8.82
   },
   {
    "ticker": "2849.TW",
@@ -8729,7 +8957,7 @@
    "cap": "M",
    "mcap": 39152185344,
    "mcap_usd": 1187653502,
-   "per": 20.4,
+   "per": 23.2,
    "r1w": 5.26,
    "r1m": 39.86,
    "rel1w": 5.86,
@@ -8737,7 +8965,8 @@
    "above50": true,
    "above200": true,
    "score": 46.13,
-   "rs": 95
+   "rs": 95,
+   "psr": 6.46
   },
   {
    "ticker": "7750.TW",
@@ -8753,7 +8982,7 @@
    "cap": "M",
    "mcap": 114020491264,
    "mcap_usd": 3458729942,
-   "per": 20.8,
+   "per": 21.3,
    "r1w": 4.95,
    "r1m": 38.26,
    "rel1w": 5.54,
@@ -8761,7 +8990,8 @@
    "above50": true,
    "above200": false,
    "score": 44.21,
-   "rs": 89
+   "rs": 89,
+   "psr": 4.75
   },
   {
    "ticker": "2451.TW",
@@ -8777,7 +9007,7 @@
    "cap": "M",
    "mcap": 128310173696,
    "mcap_usd": 3892197224,
-   "per": 4.3,
+   "per": 3.7,
    "r1w": 12.48,
    "r1m": 29.63,
    "rel1w": 13.07,
@@ -8785,7 +9015,8 @@
    "above50": true,
    "above200": true,
    "score": 43.11,
-   "rs": 91
+   "rs": 91,
+   "psr": 2.03
   },
   {
    "ticker": "5269.TW",
@@ -8801,7 +9032,7 @@
    "cap": "M",
    "mcap": 99739140096,
    "mcap_usd": 3025515382,
-   "per": 13.6,
+   "per": 12.3,
    "r1w": 13.98,
    "r1m": 26.29,
    "rel1w": 14.58,
@@ -8809,7 +9040,8 @@
    "above50": true,
    "above200": false,
    "score": 41.28,
-   "rs": 78
+   "rs": 78,
+   "psr": 7.24
   },
   {
    "ticker": "3702.TW",
@@ -8825,7 +9057,7 @@
    "cap": "M",
    "mcap": 165855100928,
    "mcap_usd": 5031095702,
-   "per": 6.0,
+   "per": 5.9,
    "r1w": 11.81,
    "r1m": 28.15,
    "rel1w": 12.4,
@@ -8833,7 +9065,8 @@
    "above50": true,
    "above200": false,
    "score": 40.95,
-   "rs": 81
+   "rs": 81,
+   "psr": 0.11
   },
   {
    "ticker": "8926.TW",
@@ -8849,7 +9082,7 @@
    "cap": "M",
    "mcap": 47824240640,
    "mcap_usd": 1450714088,
-   "per": 13.7,
+   "per": 12.3,
    "r1w": 4.92,
    "r1m": 32.87,
    "rel1w": 5.51,
@@ -8857,7 +9090,8 @@
    "above50": true,
    "above200": true,
    "score": 38.79,
-   "rs": 86
+   "rs": 86,
+   "psr": 0.82
   },
   {
    "ticker": "6414.TW",
@@ -8873,7 +9107,7 @@
    "cap": "M",
    "mcap": 54156226560,
    "mcap_usd": 1642790346,
-   "per": 14.9,
+   "per": 14.0,
    "r1w": 16.22,
    "r1m": 20.83,
    "rel1w": 16.81,
@@ -8881,7 +9115,8 @@
    "above50": true,
    "above200": true,
    "score": 38.04,
-   "rs": 88
+   "rs": 88,
+   "psr": 0.29
   },
   {
    "ticker": "3005.TW",
@@ -8897,7 +9132,7 @@
    "cap": "M",
    "mcap": 76538241024,
    "mcap_usd": 2321732725,
-   "per": 14.7,
+   "per": 12.0,
    "r1w": 11.36,
    "r1m": 25.38,
    "rel1w": 11.96,
@@ -8905,7 +9140,8 @@
    "above50": true,
    "above200": true,
    "score": 37.75,
-   "rs": 84
+   "rs": 84,
+   "psr": 1.61
   },
   {
    "ticker": "6944.TW",
@@ -8921,7 +9157,7 @@
    "cap": "M",
    "mcap": 59018846208,
    "mcap_usd": 1790294431,
-   "per": 18.4,
+   "per": 18.2,
    "r1w": 4.78,
    "r1m": 25.42,
    "rel1w": 5.37,
@@ -8929,7 +9165,8 @@
    "above50": false,
    "above200": false,
    "score": 31.2,
-   "rs": 61
+   "rs": 61,
+   "psr": 2.71
   },
   {
    "ticker": "2634.TW",
@@ -8953,7 +9190,8 @@
    "above50": true,
    "above200": true,
    "score": 30.32,
-   "rs": 83
+   "rs": 83,
+   "psr": 1.42
   },
   {
    "ticker": "8069.TWO",
@@ -8969,7 +9207,7 @@
    "cap": "M",
    "mcap": 167503003648,
    "mcap_usd": 5081083651,
-   "per": 16.3,
+   "per": 16.1,
    "r1w": 7.81,
    "r1m": 20.33,
    "rel1w": 8.4,
@@ -8977,7 +9215,8 @@
    "above50": true,
    "above200": false,
    "score": 29.14,
-   "rs": 57
+   "rs": 57,
+   "psr": 4.68
   },
   {
    "ticker": "9921.TW",
@@ -8993,7 +9232,7 @@
    "cap": "M",
    "mcap": 35896012800,
    "mcap_usd": 1088879840,
-   "per": 62.1,
+   "per": 62.6,
    "r1w": 8.95,
    "r1m": 18.59,
    "rel1w": 9.55,
@@ -9001,7 +9240,8 @@
    "above50": true,
    "above200": true,
    "score": 28.55,
-   "rs": 88
+   "rs": 88,
+   "psr": 0.63
   },
   {
    "ticker": "3533.TW",
@@ -9017,7 +9257,7 @@
    "cap": "M",
    "mcap": 201308635136,
    "mcap_usd": 6106553271,
-   "per": 22.5,
+   "per": 22.1,
    "r1w": 2.61,
    "r1m": 23.34,
    "rel1w": 3.2,
@@ -9025,7 +9265,8 @@
    "above50": true,
    "above200": false,
    "score": 26.95,
-   "rs": 79
+   "rs": 79,
+   "psr": 5.28
   },
   {
    "ticker": "9939.TW",
@@ -9041,7 +9282,7 @@
    "cap": "M",
    "mcap": 40818532352,
    "mcap_usd": 1238200945,
-   "per": 12.2,
+   "per": 11.9,
    "r1w": 9.96,
    "r1m": 15.48,
    "rel1w": 10.55,
@@ -9049,7 +9290,8 @@
    "above50": true,
    "above200": true,
    "score": 26.44,
-   "rs": 89
+   "rs": 89,
+   "psr": 1.38
   },
   {
    "ticker": "2645.TW",
@@ -9065,7 +9307,7 @@
    "cap": "M",
    "mcap": 64800780288,
    "mcap_usd": 1965685260,
-   "per": 20.5,
+   "per": 19.5,
    "r1w": 8.81,
    "r1m": 16.5,
    "rel1w": 9.4,
@@ -9073,7 +9315,8 @@
    "above50": true,
    "above200": true,
    "score": 26.31,
-   "rs": 87
+   "rs": 87,
+   "psr": 3.07
   },
   {
    "ticker": "3023.TW",
@@ -9097,7 +9340,8 @@
    "above50": true,
    "above200": true,
    "score": 26.14,
-   "rs": 87
+   "rs": 87,
+   "psr": 2.15
   },
   {
    "ticker": "7799.TW",
@@ -9120,7 +9364,9 @@
    "above50": true,
    "above200": true,
    "score": 25.02,
-   "rs": 86
+   "rs": 86,
+   "per": null,
+   "psr": 8301.88
   },
   {
    "ticker": "3491.TWO",
@@ -9136,7 +9382,7 @@
    "cap": "M",
    "mcap": 106756448256,
    "mcap_usd": 3238380400,
-   "per": 94.2,
+   "per": 99.7,
    "r1w": -0.32,
    "r1m": 23.51,
    "rel1w": 0.27,
@@ -9144,7 +9390,8 @@
    "above50": true,
    "above200": true,
    "score": 24.18,
-   "rs": 96
+   "rs": 96,
+   "psr": 31.38
   },
   {
    "ticker": "5536.TWO",
@@ -9168,7 +9415,8 @@
    "above50": true,
    "above200": false,
    "score": 23.07,
-   "rs": 34
+   "rs": 34,
+   "psr": 1.75
   },
   {
    "ticker": "1319.TW",
@@ -9184,7 +9432,7 @@
    "cap": "M",
    "mcap": 44952252416,
    "mcap_usd": 1363594383,
-   "per": 12.0,
+   "per": 11.3,
    "r1w": 5.12,
    "r1m": 16.74,
    "rel1w": 5.71,
@@ -9192,7 +9440,8 @@
    "above50": true,
    "above200": false,
    "score": 22.86,
-   "rs": 64
+   "rs": 64,
+   "psr": 1.88
   },
   {
    "ticker": "6691.TW",
@@ -9208,7 +9457,7 @@
    "cap": "M",
    "mcap": 76226600960,
    "mcap_usd": 2312279347,
-   "per": 15.5,
+   "per": 15.1,
    "r1w": 5.5,
    "r1m": 16.16,
    "rel1w": 6.1,
@@ -9216,7 +9465,8 @@
    "above50": false,
    "above200": false,
    "score": 22.67,
-   "rs": 71
+   "rs": 71,
+   "psr": 1.92
   },
   {
    "ticker": "2851.TW",
@@ -9240,7 +9490,8 @@
    "above50": true,
    "above200": true,
    "score": 21.41,
-   "rs": 94
+   "rs": 94,
+   "psr": 1.3
   },
   {
    "ticker": "3019.TW",
@@ -9256,7 +9507,7 @@
    "cap": "M",
    "mcap": 34626244608,
    "mcap_usd": 1050362331,
-   "per": 17.8,
+   "per": 17.2,
    "r1w": 5.08,
    "r1m": 14.81,
    "rel1w": 5.68,
@@ -9264,7 +9515,8 @@
    "above50": true,
    "above200": false,
    "score": 20.9,
-   "rs": 58
+   "rs": 58,
+   "psr": 1.15
   },
   {
    "ticker": "3090.TW",
@@ -9288,7 +9540,8 @@
    "above50": false,
    "above200": false,
    "score": 20.81,
-   "rs": 47
+   "rs": 47,
+   "psr": 1.76
   },
   {
    "ticker": "2312.TW",
@@ -9312,7 +9565,8 @@
    "above50": false,
    "above200": false,
    "score": 20.34,
-   "rs": 53
+   "rs": 53,
+   "psr": 0.22
   },
   {
    "ticker": "1736.TW",
@@ -9336,7 +9590,8 @@
    "above50": true,
    "above200": false,
    "score": 20.26,
-   "rs": 47
+   "rs": 47,
+   "psr": 0.57
   },
   {
    "ticker": "2923.TW",
@@ -9359,7 +9614,9 @@
    "above50": false,
    "above200": true,
    "score": 19.73,
-   "rs": 93
+   "rs": 93,
+   "per": null,
+   "psr": 5.14
   },
   {
    "ticker": "2352.TW",
@@ -9383,7 +9640,8 @@
    "above50": false,
    "above200": false,
    "score": 19.43,
-   "rs": 75
+   "rs": 75,
+   "psr": 0.2
   },
   {
    "ticker": "4763.TW",
@@ -9407,7 +9665,8 @@
    "above50": false,
    "above200": false,
    "score": 19.23,
-   "rs": 22
+   "rs": 22,
+   "psr": 3.02
   },
   {
    "ticker": "1503.TW",
@@ -9431,7 +9690,8 @@
    "above50": true,
    "above200": false,
    "score": 18.3,
-   "rs": 49
+   "rs": 49,
+   "psr": 2.25
   },
   {
    "ticker": "9933.TW",
@@ -9455,7 +9715,8 @@
    "above50": true,
    "above200": true,
    "score": 17.65,
-   "rs": 97
+   "rs": 97,
+   "psr": 0.67
   },
   {
    "ticker": "4749.TWO",
@@ -9479,7 +9740,8 @@
    "above50": false,
    "above200": false,
    "score": 16.36,
-   "rs": 32
+   "rs": 32,
+   "psr": 12.31
   },
   {
    "ticker": "2540.TW",
@@ -9503,7 +9765,8 @@
    "above50": true,
    "above200": false,
    "score": 16.08,
-   "rs": 79
+   "rs": 79,
+   "psr": 4.02
   },
   {
    "ticker": "1504.TW",
@@ -9519,7 +9782,7 @@
    "cap": "M",
    "mcap": 140279611392,
    "mcap_usd": 4255281544,
-   "per": 21.2,
+   "per": 20.4,
    "r1w": 4.18,
    "r1m": 9.93,
    "rel1w": 4.77,
@@ -9527,7 +9790,8 @@
    "above50": false,
    "above200": false,
    "score": 15.1,
-   "rs": 42
+   "rs": 42,
+   "psr": 2.22
   },
   {
    "ticker": "8272.TWO",
@@ -9551,7 +9815,8 @@
    "above50": true,
    "above200": true,
    "score": 219.47,
-   "rs": 99
+   "rs": 99,
+   "psr": null
   },
   {
    "ticker": "4174.TWO",
@@ -9574,7 +9839,9 @@
    "above50": true,
    "above200": true,
    "score": 186.84,
-   "rs": 99
+   "rs": 99,
+   "per": null,
+   "psr": 441.83
   },
   {
    "ticker": "7823.TW",
@@ -9597,7 +9864,9 @@
    "above50": true,
    "above200": true,
    "score": 182.43,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": 12.32
   },
   {
    "ticker": "7765.TW",
@@ -9613,7 +9882,7 @@
    "cap": "S",
    "mcap": 27988527104,
    "mcap_usd": 849011925,
-   "per": 59.0,
+   "per": 44.3,
    "r1w": 35.7,
    "r1m": 121.22,
    "rel1w": 36.29,
@@ -9621,7 +9890,8 @@
    "above50": true,
    "above200": true,
    "score": 157.92,
-   "rs": 99
+   "rs": 99,
+   "psr": 9.05
   },
   {
    "ticker": "6590.TWO",
@@ -9637,7 +9907,7 @@
    "cap": "S",
    "mcap": 6039582720,
    "mcap_usd": 183206416,
-   "per": 39.0,
+   "per": 37.8,
    "r1w": 12.57,
    "r1m": 128.8,
    "rel1w": 13.16,
@@ -9645,7 +9915,8 @@
    "above50": true,
    "above200": true,
    "score": 142.37,
-   "rs": 99
+   "rs": 99,
+   "psr": 8.01
   },
   {
    "ticker": "6245.TWO",
@@ -9661,7 +9932,7 @@
    "cap": "S",
    "mcap": 21844592640,
    "mcap_usd": 662640073,
-   "per": 29.6,
+   "per": 28.7,
    "r1w": 16.41,
    "r1m": 100.54,
    "rel1w": 17.0,
@@ -9669,7 +9940,8 @@
    "above50": true,
    "above200": true,
    "score": 117.95,
-   "rs": 98
+   "rs": 98,
+   "psr": 2.52
   },
   {
    "ticker": "5388.TW",
@@ -9693,7 +9965,8 @@
    "above50": true,
    "above200": true,
    "score": 110.93,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.44
   },
   {
    "ticker": "7714.TWO",
@@ -9717,7 +9990,8 @@
    "above50": true,
    "above200": true,
    "score": 109.91,
-   "rs": 97
+   "rs": 97,
+   "psr": 2.37
   },
   {
    "ticker": "8234.TWO",
@@ -9733,7 +10007,7 @@
    "cap": "S",
    "mcap": 11721796608,
    "mcap_usd": 355572305,
-   "per": 127.7,
+   "per": 126.5,
    "r1w": 16.41,
    "r1m": 90.8,
    "rel1w": 17.0,
@@ -9741,7 +10015,8 @@
    "above50": true,
    "above200": true,
    "score": 108.21,
-   "rs": 94
+   "rs": 94,
+   "psr": 1.78
   },
   {
    "ticker": "5490.TWO",
@@ -9757,7 +10032,7 @@
    "cap": "S",
    "mcap": 4676240384,
    "mcap_usd": 141850403,
-   "per": 18.2,
+   "per": 17.3,
    "r1w": 3.72,
    "r1m": 101.2,
    "rel1w": 4.31,
@@ -9765,7 +10040,8 @@
    "above50": true,
    "above200": true,
    "score": 105.92,
-   "rs": 98
+   "rs": 98,
+   "psr": 2.77
   },
   {
    "ticker": "6588.TWO",
@@ -9789,7 +10065,8 @@
    "above50": true,
    "above200": false,
    "score": 105.44,
-   "rs": 93
+   "rs": 93,
+   "psr": 10.54
   },
   {
    "ticker": "6231.TWO",
@@ -9805,7 +10082,7 @@
    "cap": "S",
    "mcap": 13024792576,
    "mcap_usd": 395097755,
-   "per": 36.7,
+   "per": 32.7,
    "r1w": 19.37,
    "r1m": 81.88,
    "rel1w": 19.97,
@@ -9813,7 +10090,8 @@
    "above50": true,
    "above200": true,
    "score": 102.25,
-   "rs": 91
+   "rs": 91,
+   "psr": 6.2
   },
   {
    "ticker": "6690.TWO",
@@ -9829,7 +10107,7 @@
    "cap": "S",
    "mcap": 11279894528,
    "mcap_usd": 342167522,
-   "per": 33.6,
+   "per": 32.8,
    "r1w": 8.36,
    "r1m": 88.0,
    "rel1w": 8.95,
@@ -9837,7 +10115,8 @@
    "above50": true,
    "above200": true,
    "score": 97.36,
-   "rs": 98
+   "rs": 98,
+   "psr": 4.25
   },
   {
    "ticker": "6550.TW",
@@ -9860,7 +10139,9 @@
    "above50": true,
    "above200": false,
    "score": 87.19,
-   "rs": 18
+   "rs": 18,
+   "per": null,
+   "psr": 143.45
   },
   {
    "ticker": "3704.TW",
@@ -9876,7 +10157,7 @@
    "cap": "S",
    "mcap": 22128168960,
    "mcap_usd": 671242157,
-   "per": 17.4,
+   "per": 14.7,
    "r1w": 14.92,
    "r1m": 70.94,
    "rel1w": 15.51,
@@ -9884,7 +10165,8 @@
    "above50": true,
    "above200": true,
    "score": 86.85,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.66
   },
   {
    "ticker": "3558.TWO",
@@ -9900,7 +10182,7 @@
    "cap": "S",
    "mcap": 7766505472,
    "mcap_usd": 235591381,
-   "per": 59.8,
+   "per": 49.3,
    "r1w": 33.1,
    "r1m": 52.38,
    "rel1w": 33.69,
@@ -9908,7 +10190,8 @@
    "above50": true,
    "above200": true,
    "score": 86.47,
-   "rs": 81
+   "rs": 81,
+   "psr": 0.44
   },
   {
    "ticker": "2359.TW",
@@ -9932,7 +10215,8 @@
    "above50": true,
    "above200": false,
    "score": 86.32,
-   "rs": 71
+   "rs": 71,
+   "psr": 4.72
   },
   {
    "ticker": "6416.TW",
@@ -9948,7 +10232,7 @@
    "cap": "S",
    "mcap": 12982595584,
    "mcap_usd": 393817739,
-   "per": 26.1,
+   "per": 22.1,
    "r1w": 13.83,
    "r1m": 70.19,
    "rel1w": 14.42,
@@ -9956,7 +10240,8 @@
    "above50": true,
    "above200": true,
    "score": 85.02,
-   "rs": 98
+   "rs": 98,
+   "psr": 2.22
   },
   {
    "ticker": "3564.TWO",
@@ -9972,7 +10257,7 @@
    "cap": "S",
    "mcap": 4245031680,
    "mcap_usd": 128769996,
-   "per": 107.2,
+   "per": 99.7,
    "r1w": 7.49,
    "r1m": 76.41,
    "rel1w": 8.08,
@@ -9980,7 +10265,8 @@
    "above50": true,
    "above200": true,
    "score": 84.9,
-   "rs": 97
+   "rs": 97,
+   "psr": 1.4
   },
   {
    "ticker": "6166.TW",
@@ -9996,7 +10282,7 @@
    "cap": "S",
    "mcap": 28523124736,
    "mcap_usd": 865228561,
-   "per": 23.3,
+   "per": 22.6,
    "r1w": 12.99,
    "r1m": 69.48,
    "rel1w": 13.58,
@@ -10004,7 +10290,8 @@
    "above50": true,
    "above200": true,
    "score": 83.47,
-   "rs": 96
+   "rs": 96,
+   "psr": 1.79
   },
   {
    "ticker": "4540.TW",
@@ -10020,7 +10307,7 @@
    "cap": "S",
    "mcap": 7844215296,
    "mcap_usd": 237948653,
-   "per": 46.6,
+   "per": 43.2,
    "r1w": 18.64,
    "r1m": 63.7,
    "rel1w": 19.23,
@@ -10028,7 +10315,8 @@
    "above50": true,
    "above200": true,
    "score": 83.34,
-   "rs": 95
+   "rs": 95,
+   "psr": 2.18
   },
   {
    "ticker": "2316.TW",
@@ -10052,7 +10340,8 @@
    "above50": true,
    "above200": true,
    "score": 78.55,
-   "rs": 90
+   "rs": 90,
+   "psr": 6.05
   },
   {
    "ticker": "6614.TW",
@@ -10068,7 +10357,7 @@
    "cap": "S",
    "mcap": 6549672960,
    "mcap_usd": 198679638,
-   "per": 53.1,
+   "per": 51.0,
    "r1w": -0.49,
    "r1m": 73.5,
    "rel1w": 0.1,
@@ -10076,7 +10365,8 @@
    "above50": true,
    "above200": true,
    "score": 74.01,
-   "rs": 98
+   "rs": 98,
+   "psr": 1.14
   },
   {
    "ticker": "6263.TWO",
@@ -10100,7 +10390,8 @@
    "above50": true,
    "above200": true,
    "score": 67.87,
-   "rs": 96
+   "rs": 96,
+   "psr": 6.63
   },
   {
    "ticker": "6922.TWO",
@@ -10116,7 +10407,7 @@
    "cap": "S",
    "mcap": 7223332352,
    "mcap_usd": 219114614,
-   "per": 23.2,
+   "per": 20.4,
    "r1w": 13.68,
    "r1m": 52.44,
    "rel1w": 14.27,
@@ -10124,7 +10415,8 @@
    "above50": true,
    "above200": true,
    "score": 67.11,
-   "rs": 96
+   "rs": 96,
+   "psr": 2.94
   },
   {
    "ticker": "4147.TWO",
@@ -10147,7 +10439,9 @@
    "above50": true,
    "above200": true,
    "score": 65.87,
-   "rs": 92
+   "rs": 92,
+   "per": null,
+   "psr": 30.41
   },
   {
    "ticker": "6423.TWO",
@@ -10171,7 +10465,8 @@
    "above50": true,
    "above200": true,
    "score": 65.52,
-   "rs": 95
+   "rs": 95,
+   "psr": 13.18
   },
   {
    "ticker": "3051.TW",
@@ -10187,7 +10482,7 @@
    "cap": "S",
    "mcap": 4479750144,
    "mcap_usd": 135890012,
-   "per": 13.7,
+   "per": 14.4,
    "r1w": 0.18,
    "r1m": 63.55,
    "rel1w": 0.78,
@@ -10195,7 +10490,8 @@
    "above50": true,
    "above200": true,
    "score": 64.74,
-   "rs": 93
+   "rs": 93,
+   "psr": 2.41
   },
   {
    "ticker": "8050.TWO",
@@ -10211,7 +10507,7 @@
    "cap": "S",
    "mcap": 13814144000,
    "mcap_usd": 419042165,
-   "per": 18.0,
+   "per": 16.9,
    "r1w": 16.75,
    "r1m": 46.5,
    "rel1w": 17.35,
@@ -10219,7 +10515,8 @@
    "above50": true,
    "above200": true,
    "score": 64.25,
-   "rs": 95
+   "rs": 95,
+   "psr": 1.93
   },
   {
    "ticker": "6752.TWO",
@@ -10243,7 +10540,8 @@
    "above50": true,
    "above200": true,
    "score": 62.7,
-   "rs": 94
+   "rs": 94,
+   "psr": 2.37
   },
   {
    "ticker": "7710.TW",
@@ -10259,7 +10557,7 @@
    "cap": "S",
    "mcap": 9728274432,
    "mcap_usd": 295100238,
-   "per": 17.2,
+   "per": 15.6,
    "r1w": 14.88,
    "r1m": 45.4,
    "rel1w": 15.47,
@@ -10267,7 +10565,8 @@
    "above50": null,
    "above200": null,
    "score": 61.27,
-   "rs": null
+   "rs": null,
+   "psr": 2.79
   },
   {
    "ticker": "7805.TWO",
@@ -10291,7 +10590,8 @@
    "above50": true,
    "above200": false,
    "score": 60.83,
-   "rs": 39
+   "rs": 39,
+   "psr": 2.62
   },
   {
    "ticker": "6541.TW",
@@ -10314,7 +10614,9 @@
    "above50": true,
    "above200": false,
    "score": 59.6,
-   "rs": 28
+   "rs": 28,
+   "per": null,
+   "psr": 11.65
   },
   {
    "ticker": "4510.TWO",
@@ -10330,7 +10632,7 @@
    "cap": "S",
    "mcap": 4473565696,
    "mcap_usd": 135702411,
-   "per": 38.4,
+   "per": 42.8,
    "r1w": 6.07,
    "r1m": 48.73,
    "rel1w": 6.67,
@@ -10338,7 +10640,8 @@
    "above50": true,
    "above200": false,
    "score": 55.81,
-   "rs": 68
+   "rs": 68,
+   "psr": 2.29
   },
   {
    "ticker": "4178.TW",
@@ -10361,7 +10664,9 @@
    "above50": true,
    "above200": false,
    "score": 55.51,
-   "rs": 44
+   "rs": 44,
+   "per": null,
+   "psr": 9.47
   },
   {
    "ticker": "3029.TW",
@@ -10377,7 +10682,7 @@
    "cap": "S",
    "mcap": 27341426688,
    "mcap_usd": 829382597,
-   "per": 22.3,
+   "per": 22.2,
    "r1w": 3.76,
    "r1m": 50.45,
    "rel1w": 4.36,
@@ -10385,7 +10690,8 @@
    "above50": true,
    "above200": true,
    "score": 55.22,
-   "rs": 96
+   "rs": 96,
+   "psr": 0.94
   },
   {
    "ticker": "1536.TW",
@@ -10408,7 +10714,9 @@
    "above50": true,
    "above200": false,
    "score": 53.16,
-   "rs": 44
+   "rs": 44,
+   "per": null,
+   "psr": 2.28
   },
   {
    "ticker": "2485.TW",
@@ -10432,7 +10740,8 @@
    "above50": true,
    "above200": false,
    "score": 53.07,
-   "rs": 41
+   "rs": 41,
+   "psr": 3.1
   },
   {
    "ticker": "3022.TW",
@@ -10448,7 +10757,7 @@
    "cap": "S",
    "mcap": 16635511808,
    "mcap_usd": 504626336,
-   "per": 12.1,
+   "per": 11.9,
    "r1w": 7.9,
    "r1m": 43.6,
    "rel1w": 8.5,
@@ -10456,7 +10765,8 @@
    "above50": true,
    "above200": true,
    "score": 52.5,
-   "rs": 93
+   "rs": 93,
+   "psr": 1.96
   },
   {
    "ticker": "1623.TW",
@@ -10480,7 +10790,8 @@
    "above50": true,
    "above200": false,
    "score": 51.51,
-   "rs": 48
+   "rs": 48,
+   "psr": 1.78
   },
   {
    "ticker": "5474.TWO",
@@ -10504,7 +10815,8 @@
    "above50": true,
    "above200": true,
    "score": 51.14,
-   "rs": 71
+   "rs": 71,
+   "psr": 4.3
   },
   {
    "ticker": "6794.TW",
@@ -10527,7 +10839,9 @@
    "above50": true,
    "above200": true,
    "score": 51.06,
-   "rs": 87
+   "rs": 87,
+   "per": null,
+   "psr": 228.98
   },
   {
    "ticker": "4590.TW",
@@ -10551,7 +10865,8 @@
    "above50": true,
    "above200": true,
    "score": 50.11,
-   "rs": 70
+   "rs": 70,
+   "psr": 3.51
   },
   {
    "ticker": "9802.TW",
@@ -10567,7 +10882,7 @@
    "cap": "S",
    "mcap": 13868447744,
    "mcap_usd": 420689430,
-   "per": 15.3,
+   "per": 16.6,
    "r1w": 19.38,
    "r1m": 28.97,
    "rel1w": 19.97,
@@ -10575,7 +10890,8 @@
    "above50": true,
    "above200": false,
    "score": 49.35,
-   "rs": 60
+   "rs": 60,
+   "psr": 0.73
   },
   {
    "ticker": "2365.TW",
@@ -10591,7 +10907,7 @@
    "cap": "S",
    "mcap": 5693282304,
    "mcap_usd": 172701641,
-   "per": 50.4,
+   "per": 49.8,
    "r1w": 11.26,
    "r1m": 34.91,
    "rel1w": 11.85,
@@ -10599,7 +10915,8 @@
    "above50": true,
    "above200": false,
    "score": 47.17,
-   "rs": 35
+   "rs": 35,
+   "psr": 5.32
   },
   {
    "ticker": "6183.TW",
@@ -10615,7 +10932,7 @@
    "cap": "S",
    "mcap": 17849999360,
    "mcap_usd": 541466947,
-   "per": 24.6,
+   "per": 22.8,
    "r1w": 7.69,
    "r1m": 38.21,
    "rel1w": 8.29,
@@ -10623,7 +10940,8 @@
    "above50": true,
    "above200": true,
    "score": 46.91,
-   "rs": 94
+   "rs": 94,
+   "psr": 5.93
   },
   {
    "ticker": "6215.TW",
@@ -10639,7 +10957,7 @@
    "cap": "S",
    "mcap": 7172804096,
    "mcap_usd": 217581875,
-   "per": 21.6,
+   "per": 23.6,
    "r1w": 4.62,
    "r1m": 38.49,
    "rel1w": 5.22,
@@ -10647,7 +10965,8 @@
    "above50": true,
    "above200": false,
    "score": 44.11,
-   "rs": 43
+   "rs": 43,
+   "psr": 2.16
   },
   {
    "ticker": "8076.TWO",
@@ -10663,7 +10982,7 @@
    "cap": "S",
    "mcap": 6004989440,
    "mcap_usd": 182157054,
-   "per": 30.7,
+   "per": 27.9,
    "r1w": 17.43,
    "r1m": 25.69,
    "rel1w": 18.02,
@@ -10671,7 +10990,8 @@
    "above50": true,
    "above200": false,
    "score": 44.11,
-   "rs": 54
+   "rs": 54,
+   "psr": 2.17
   },
   {
    "ticker": "5258.TW",
@@ -10687,7 +11007,7 @@
    "cap": "S",
    "mcap": 5787196928,
    "mcap_usd": 175550474,
-   "per": 11.8,
+   "per": 12.7,
    "r1w": 2.7,
    "r1m": 40.18,
    "rel1w": 3.3,
@@ -10695,7 +11015,8 @@
    "above50": true,
    "above200": true,
    "score": 43.89,
-   "rs": 88
+   "rs": 88,
+   "psr": 0.71
   },
   {
    "ticker": "1760.TW",
@@ -10719,7 +11040,8 @@
    "above50": true,
    "above200": false,
    "score": 43.74,
-   "rs": 56
+   "rs": 56,
+   "psr": 2.2
   },
   {
    "ticker": "6907.TWO",
@@ -10740,7 +11062,9 @@
    "above50": true,
    "above200": false,
    "score": 62.14,
-   "rs": null
+   "rs": null,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "7848.TWO",
@@ -10761,7 +11085,9 @@
    "above50": false,
    "above200": false,
    "score": 35.75,
-   "rs": 20
+   "rs": 20,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "6617.TWO",
@@ -10782,7 +11108,9 @@
    "above50": false,
    "above200": true,
    "score": 8.53,
-   "rs": 83
+   "rs": 83,
+   "per": null,
+   "psr": null
   },
   {
    "ticker": "8930.TWO",
@@ -10796,7 +11124,7 @@
    "w1": 1.04,
    "w1_prev": 0.35,
    "cap": "U",
-   "per": 12.0,
+   "per": 11.9,
    "r1w": 1.22,
    "r1m": 5.63,
    "rel1w": 1.81,
@@ -10804,7 +11132,8 @@
    "above50": true,
    "above200": false,
    "score": 7.84,
-   "rs": 75
+   "rs": 75,
+   "psr": null
   },
   {
    "ticker": "1104.TW",
@@ -10818,7 +11147,7 @@
    "w1": -1.17,
    "w1_prev": 3.64,
    "cap": "U",
-   "per": 10.0,
+   "per": 10.1,
    "r1w": -0.59,
    "r1m": 1.81,
    "rel1w": 0.01,
@@ -10826,7 +11155,8 @@
    "above50": false,
    "above200": false,
    "score": 2.22,
-   "rs": 58
+   "rs": 58,
+   "psr": null
   }
  ],
  "top_n": 50,
