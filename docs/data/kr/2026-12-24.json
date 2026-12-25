@@ -1,27 +1,12 @@
 {
  "market": "kr",
  "date": "2026-12-24",
- "generated_at": "2026-12-24T14:53:55+00:00",
+ "generated_at": "2026-12-25T07:18:45+00:00",
  "universe": 2667,
- "priced": 2539,
+ "priced": 2535,
  "criteria": "상승·양봉 마감 · 장중 52주(252거래일) 고가 돌파",
+ "coverage": 0.997,
  "newhigh": [
-  {
-   "ticker": "489460.KQ",
-   "name": "바이오비쥬",
-   "name_local": "",
-   "sector": "기타 화학제품 제조업",
-   "industry": "기타 화학제품 제조업",
-   "small": false,
-   "close": 19230.0,
-   "d1": 46.01,
-   "w1": 46.01,
-   "w1_prev": 0.0,
-   "low5": false,
-   "ref": 14180.0,
-   "ath": false,
-   "since": "2025-05-20"
-  },
   {
    "ticker": "212560.KQ",
    "name": "네오오토",
@@ -91,9 +76,9 @@
    "w1": 8.3,
    "w1_prev": 15.22,
    "low5": false,
-   "vol": 1170005,
+   "vol": 1162215,
    "vol5": 728025,
-   "vsurge": 60.7,
+   "vsurge": 59.6,
    "ref": 4300.0,
    "ath": false,
    "since": "2000-01-04"
@@ -148,9 +133,9 @@
    "w1": 6.09,
    "w1_prev": 27.85,
    "low5": false,
-   "vol": 100733,
+   "vol": 100127,
    "vol5": 133177,
-   "vsurge": -24.4,
+   "vsurge": -24.8,
    "ref": 78500.0,
    "ath": false,
    "since": "2000-01-04"
@@ -167,9 +152,9 @@
    "w1": 7.69,
    "w1_prev": 1.4,
    "low5": false,
-   "vol": 143587,
+   "vol": 140851,
    "vol5": 145830,
-   "vsurge": -1.5,
+   "vsurge": -3.4,
    "ref": 27000.0,
    "ath": false,
    "since": "2018-06-12"
@@ -196,43 +181,20 @@
  ],
  "top_d1": [
   {
-   "ticker": "476040.KQ",
-   "name": "오가노이드사이언스",
+   "ticker": "094800.KS",
+   "name": "맵스리얼티",
    "name_local": "",
-   "sector": "자연과학 및 공학 연구개발업",
-   "industry": "자연과학 및 공학 연구개발업",
+   "sector": "신탁업 및 집합투자업",
+   "industry": "신탁업 및 집합투자업",
    "small": false,
-   "close": 10330.0,
-   "d1": 89.19,
-   "w1": 89.19,
-   "w1_prev": 0.0,
-   "low5": false
-  },
-  {
-   "ticker": "489460.KQ",
-   "name": "바이오비쥬",
-   "name_local": "",
-   "sector": "기타 화학제품 제조업",
-   "industry": "기타 화학제품 제조업",
-   "small": false,
-   "close": 19230.0,
-   "d1": 46.01,
-   "w1": 46.01,
-   "w1_prev": 0.0,
-   "low5": false
-  },
-  {
-   "ticker": "435570.KQ",
-   "name": "에르코스",
-   "name_local": "",
-   "sector": "도시락 및 식사용 조리식품 제조업",
-   "industry": "도시락 및 식사용 조리식품 제조업",
-   "small": false,
-   "close": 8950.0,
-   "d1": 32.4,
-   "w1": 32.4,
-   "w1_prev": 0.0,
-   "low5": false
+   "close": 11731.53,
+   "d1": 65.23,
+   "w1": 71.26,
+   "w1_prev": 6.53,
+   "low5": false,
+   "vol": 56898,
+   "vol5": 40608,
+   "vsurge": 40.1
   },
   {
    "ticker": "900100.KQ",
@@ -294,9 +256,9 @@
    "w1": 21.86,
    "w1_prev": 1.55,
    "low5": false,
-   "vol": 6403607,
+   "vol": 6330381,
    "vol5": 198757,
-   "vsurge": 3121.8
+   "vsurge": 3085.0
   },
   {
    "ticker": "002780.KS",
@@ -310,9 +272,9 @@
    "w1": 26.13,
    "w1_prev": 0.99,
    "low5": false,
-   "vol": 1360646,
+   "vol": 1350856,
    "vol5": 109158,
-   "vsurge": 1146.5
+   "vsurge": 1137.5
   },
   {
    "ticker": "043710.KQ",
@@ -342,9 +304,9 @@
    "w1": -23.27,
    "w1_prev": -6.9,
    "low5": false,
-   "vol": 494010,
+   "vol": 474963,
    "vol5": 459928,
-   "vsurge": 7.4
+   "vsurge": 3.3
   },
   {
    "ticker": "347860.KQ",
@@ -390,9 +352,9 @@
    "w1": 12.94,
    "w1_prev": -8.53,
    "low5": false,
-   "vol": 53450,
+   "vol": 52457,
    "vol5": 5581,
-   "vsurge": 857.7
+   "vsurge": 839.9
   },
   {
    "ticker": "106240.KQ",
@@ -550,9 +512,9 @@
    "w1": 32.69,
    "w1_prev": 1.77,
    "low5": false,
-   "vol": 3189367,
+   "vol": 3157430,
    "vol5": 2089391,
-   "vsurge": 52.6
+   "vsurge": 51.1
   },
   {
    "ticker": "321260.KQ",
@@ -614,9 +576,9 @@
    "w1": 19.66,
    "w1_prev": -0.62,
    "low5": false,
-   "vol": 184191,
+   "vol": 182987,
    "vol5": 38872,
-   "vsurge": 373.8
+   "vsurge": 370.7
   },
   {
    "ticker": "060230.KQ",
@@ -662,9 +624,9 @@
    "w1": 26.61,
    "w1_prev": -9.39,
    "low5": false,
-   "vol": 311090,
+   "vol": 307411,
    "vol5": 140354,
-   "vsurge": 121.6
+   "vsurge": 119.0
   },
   {
    "ticker": "307950.KS",
@@ -678,9 +640,9 @@
    "w1": 20.05,
    "w1_prev": -2.12,
    "low5": false,
-   "vol": 236745,
+   "vol": 233779,
    "vol5": 140605,
-   "vsurge": 68.4
+   "vsurge": 66.3
   },
   {
    "ticker": "460470.KQ",
@@ -806,9 +768,9 @@
    "w1": 27.91,
    "w1_prev": -4.63,
    "low5": false,
-   "vol": 9439863,
+   "vol": 9382722,
    "vol5": 5138497,
-   "vsurge": 83.7
+   "vsurge": 82.6
   },
   {
    "ticker": "138080.KQ",
@@ -854,9 +816,9 @@
    "w1": 8.62,
    "w1_prev": -7.35,
    "low5": false,
-   "vol": 28138,
+   "vol": 27911,
    "vol5": 3284,
-   "vsurge": 756.8
+   "vsurge": 749.9
   },
   {
    "ticker": "0017J0.KQ",
@@ -966,9 +928,9 @@
    "w1": 7.82,
    "w1_prev": 6.7,
    "low5": false,
-   "vol": 2747710,
+   "vol": 2715000,
    "vol5": 2134957,
-   "vsurge": 28.7
+   "vsurge": 27.2
   },
   {
    "ticker": "274090.KQ",
@@ -1030,9 +992,9 @@
    "w1": 8.3,
    "w1_prev": 15.22,
    "low5": false,
-   "vol": 1170005,
+   "vol": 1162215,
    "vol5": 728025,
-   "vsurge": 60.7
+   "vsurge": 59.6
   },
   {
    "ticker": "448900.KQ",
@@ -1062,9 +1024,9 @@
    "w1": 6.86,
    "w1_prev": 2.43,
    "low5": false,
-   "vol": 358977,
+   "vol": 356284,
    "vol5": 132637,
-   "vsurge": 170.6
+   "vsurge": 168.6
   },
   {
    "ticker": "173130.KQ",
@@ -1174,9 +1136,9 @@
    "w1": 7.21,
    "w1_prev": -0.2,
    "low5": false,
-   "vol": 136118,
+   "vol": 135515,
    "vol5": 19143,
-   "vsurge": 611.1
+   "vsurge": 607.9
   },
   {
    "ticker": "403490.KQ",
@@ -1222,9 +1184,9 @@
    "w1": 8.09,
    "w1_prev": 0.0,
    "low5": false,
-   "vol": 151806,
+   "vol": 149207,
    "vol5": 37826,
-   "vsurge": 301.3
+   "vsurge": 294.5
   },
   {
    "ticker": "082850.KQ",
@@ -1382,9 +1344,9 @@
    "w1": 9.96,
    "w1_prev": 10.98,
    "low5": false,
-   "vol": 1033863,
+   "vol": 1014499,
    "vol5": 834515,
-   "vsurge": 23.9
+   "vsurge": 21.6
   },
   {
    "ticker": "082800.KQ",
@@ -1494,9 +1456,9 @@
    "w1": 6.47,
    "w1_prev": -17.26,
    "low5": false,
-   "vol": 7919,
+   "vol": 7878,
    "vol5": 28391,
-   "vsurge": -72.1
+   "vsurge": -72.3
   },
   {
    "ticker": "041920.KQ",
@@ -1542,9 +1504,9 @@
    "w1": 13.25,
    "w1_prev": -2.24,
    "low5": false,
-   "vol": 23317,
+   "vol": 22795,
    "vol5": 9899,
-   "vsurge": 135.5
+   "vsurge": 130.3
   },
   {
    "ticker": "101730.KQ",
@@ -1606,9 +1568,9 @@
    "w1": 5.64,
    "w1_prev": -3.89,
    "low5": false,
-   "vol": 7150,
+   "vol": 7129,
    "vol5": 2677,
-   "vsurge": 167.1
+   "vsurge": 166.3
   },
   {
    "ticker": "290090.KQ",
@@ -1750,9 +1712,9 @@
    "w1": 8.33,
    "w1_prev": 1.11,
    "low5": false,
-   "vol": 124840,
+   "vol": 123958,
    "vol5": 53537,
-   "vsurge": 133.2
+   "vsurge": 131.5
   },
   {
    "ticker": "039830.KQ",
@@ -1785,6 +1747,38 @@
    "vol": 307799,
    "vol5": 518587,
    "vsurge": -40.6
+  },
+  {
+   "ticker": "0091L0.KQ",
+   "name": "엔키화이트햇",
+   "name_local": "",
+   "sector": "소프트웨어 개발 및 공급업",
+   "industry": "소프트웨어 개발 및 공급업",
+   "small": false,
+   "close": 100900.0,
+   "d1": 4.34,
+   "w1": 26.44,
+   "w1_prev": 42.5,
+   "low5": false,
+   "vol": 7386934,
+   "vol5": 9415053,
+   "vsurge": -21.5
+  },
+  {
+   "ticker": "000950.KS",
+   "name": "전방",
+   "name_local": "",
+   "sector": "방적 및 가공사 제조업",
+   "industry": "방적 및 가공사 제조업",
+   "small": false,
+   "close": 31650.0,
+   "d1": 4.28,
+   "w1": -0.94,
+   "w1_prev": 8.12,
+   "low5": false,
+   "vol": 1016,
+   "vol5": 2480,
+   "vsurge": -59.0
   }
  ],
  "top_w1": [
@@ -3476,9 +3470,9 @@
    "w1": 21.86,
    "w1_prev": 1.55,
    "low5": false,
-   "vol": 6403607,
+   "vol": 6330381,
    "vol5": 198757,
-   "vsurge": 3121.8
+   "vsurge": 3085.0
   },
   {
    "ticker": "347860.KQ",
@@ -3556,9 +3550,9 @@
    "w1": 2.67,
    "w1_prev": 0.64,
    "low5": false,
-   "vol": 305894,
+   "vol": 304381,
    "vol5": 23443,
-   "vsurge": 1204.8
+   "vsurge": 1198.4
   },
   {
    "ticker": "002780.KS",
@@ -3572,9 +3566,9 @@
    "w1": 26.13,
    "w1_prev": 0.99,
    "low5": false,
-   "vol": 1360646,
+   "vol": 1350856,
    "vol5": 109158,
-   "vsurge": 1146.5
+   "vsurge": 1137.5
   },
   {
    "ticker": "003010.KS",
@@ -3588,9 +3582,9 @@
    "w1": 1.78,
    "w1_prev": 4.98,
    "low5": false,
-   "vol": 4518627,
+   "vol": 4509641,
    "vol5": 408897,
-   "vsurge": 1005.1
+   "vsurge": 1002.9
   },
   {
    "ticker": "031820.KS",
@@ -3604,9 +3598,9 @@
    "w1": 8.39,
    "w1_prev": -8.03,
    "low5": false,
-   "vol": 1067357,
+   "vol": 1063156,
    "vol5": 97701,
-   "vsurge": 992.5
+   "vsurge": 988.2
   },
   {
    "ticker": "038870.KQ",
@@ -3668,9 +3662,9 @@
    "w1": 8.62,
    "w1_prev": -7.35,
    "low5": false,
-   "vol": 28138,
+   "vol": 27911,
    "vol5": 3284,
-   "vsurge": 756.8
+   "vsurge": 749.9
   },
   {
    "ticker": "106240.KQ",
@@ -3732,9 +3726,9 @@
    "w1": 7.21,
    "w1_prev": -0.2,
    "low5": false,
-   "vol": 136118,
+   "vol": 135515,
    "vol5": 19143,
-   "vsurge": 611.1
+   "vsurge": 607.9
   },
   {
    "ticker": "274090.KQ",
@@ -3844,25 +3838,9 @@
    "w1": 19.66,
    "w1_prev": -0.62,
    "low5": false,
-   "vol": 184191,
+   "vol": 182987,
    "vol5": 38872,
-   "vsurge": 373.8
-  },
-  {
-   "ticker": "016590.KS",
-   "name": "신대양제지",
-   "name_local": "",
-   "sector": "골판지, 종이 상자 및 종이용기 제조업",
-   "industry": "골판지, 종이 상자 및 종이용기 제조업",
-   "small": false,
-   "close": 10200.0,
-   "d1": 2.1,
-   "w1": 5.15,
-   "w1_prev": -0.92,
-   "low5": false,
-   "vol": 29886,
-   "vol5": 6429,
-   "vsurge": 364.8
+   "vsurge": 370.7
   },
   {
    "ticker": "474610.KQ",
@@ -3972,9 +3950,9 @@
    "w1": 0.36,
    "w1_prev": 6.16,
    "low5": false,
-   "vol": 506515,
+   "vol": 505168,
    "vol5": 124859,
-   "vsurge": 305.7
+   "vsurge": 304.6
   },
   {
    "ticker": "210980.KS",
@@ -3988,9 +3966,9 @@
    "w1": 8.09,
    "w1_prev": 0.0,
    "low5": false,
-   "vol": 151806,
+   "vol": 149207,
    "vol5": 37826,
-   "vsurge": 301.3
+   "vsurge": 294.5
   },
   {
    "ticker": "272290.KQ",
@@ -4068,7 +4046,7 @@
    "w1": -0.97,
    "w1_prev": 1.77,
    "low5": false,
-   "vol": 373817,
+   "vol": 373813,
    "vol5": 111229,
    "vsurge": 236.1
   },
@@ -4100,9 +4078,9 @@
    "w1": 3.22,
    "w1_prev": 1.04,
    "low5": false,
-   "vol": 128793,
+   "vol": 127886,
    "vol5": 39459,
-   "vsurge": 226.4
+   "vsurge": 224.1
   },
   {
    "ticker": "209640.KQ",
@@ -4121,22 +4099,6 @@
    "vsurge": 221.6
   },
   {
-   "ticker": "019180.KS",
-   "name": "티에이치엔",
-   "name_local": "",
-   "sector": "기타 전기장비 제조업",
-   "industry": "기타 전기장비 제조업",
-   "small": false,
-   "close": 4540.0,
-   "d1": 2.71,
-   "w1": 8.22,
-   "w1_prev": -0.83,
-   "low5": false,
-   "vol": 133296,
-   "vol5": 41851,
-   "vsurge": 218.5
-  },
-  {
    "ticker": "212560.KQ",
    "name": "네오오토",
    "name_local": "",
@@ -4151,6 +4113,22 @@
    "vol": 1091470,
    "vol5": 345595,
    "vsurge": 215.8
+  },
+  {
+   "ticker": "019180.KS",
+   "name": "티에이치엔",
+   "name_local": "",
+   "sector": "기타 전기장비 제조업",
+   "industry": "기타 전기장비 제조업",
+   "small": false,
+   "close": 4540.0,
+   "d1": 2.71,
+   "w1": 8.22,
+   "w1_prev": -0.83,
+   "low5": false,
+   "vol": 131150,
+   "vol5": 41851,
+   "vsurge": 213.4
   },
   {
    "ticker": "405100.KQ",
@@ -4201,22 +4179,6 @@
    "vsurge": 194.9
   },
   {
-   "ticker": "003620.KS",
-   "name": "KG모빌리티",
-   "name_local": "",
-   "sector": "자동차용 엔진 및 자동차 제조업",
-   "industry": "자동차용 엔진 및 자동차 제조업",
-   "small": false,
-   "close": 2145.0,
-   "d1": -0.23,
-   "w1": 4.89,
-   "w1_prev": -5.32,
-   "low5": false,
-   "vol": 954607,
-   "vol5": 335676,
-   "vsurge": 184.4
-  },
-  {
    "ticker": "173130.KQ",
    "name": "오파스넷",
    "name_local": "",
@@ -4233,20 +4195,20 @@
    "vsurge": 183.2
   },
   {
-   "ticker": "007690.KS",
-   "name": "국도화학",
+   "ticker": "003620.KS",
+   "name": "KG모빌리티",
    "name_local": "",
-   "sector": "기초 화학물질 제조업",
-   "industry": "기초 화학물질 제조업",
+   "sector": "자동차용 엔진 및 자동차 제조업",
+   "industry": "자동차용 엔진 및 자동차 제조업",
    "small": false,
-   "close": 31100.0,
-   "d1": 0.65,
-   "w1": 2.98,
-   "w1_prev": 2.37,
+   "close": 2145.0,
+   "d1": -0.23,
+   "w1": 4.89,
+   "w1_prev": -5.32,
    "low5": false,
-   "vol": 13729,
-   "vol5": 5040,
-   "vsurge": 172.4
+   "vol": 949457,
+   "vol5": 335676,
+   "vsurge": 182.8
   },
   {
    "ticker": "086040.KQ",
@@ -4265,6 +4227,22 @@
    "vsurge": 171.3
   },
   {
+   "ticker": "007690.KS",
+   "name": "국도화학",
+   "name_local": "",
+   "sector": "기초 화학물질 제조업",
+   "industry": "기초 화학물질 제조업",
+   "small": false,
+   "close": 31100.0,
+   "d1": 0.65,
+   "w1": 2.98,
+   "w1_prev": 2.37,
+   "low5": false,
+   "vol": 13673,
+   "vol5": 5040,
+   "vsurge": 171.2
+  },
+  {
    "ticker": "001430.KS",
    "name": "세아베스틸지주",
    "name_local": "",
@@ -4276,25 +4254,9 @@
    "w1": 6.86,
    "w1_prev": 2.43,
    "low5": false,
-   "vol": 358977,
+   "vol": 356284,
    "vol5": 132637,
-   "vsurge": 170.6
-  },
-  {
-   "ticker": "006060.KS",
-   "name": "화승인더스트리",
-   "name_local": "",
-   "sector": "상품 종합 도매업",
-   "industry": "상품 종합 도매업",
-   "small": false,
-   "close": 2095.0,
-   "d1": 1.7,
-   "w1": 1.45,
-   "w1_prev": -0.48,
-   "low5": false,
-   "vol": 202687,
-   "vol5": 75412,
-   "vsurge": 168.8
+   "vsurge": 168.6
   },
   {
    "ticker": "012320.KS",
@@ -4308,9 +4270,9 @@
    "w1": 5.64,
    "w1_prev": -3.89,
    "low5": false,
-   "vol": 7150,
+   "vol": 7129,
    "vol5": 2677,
-   "vsurge": 167.1
+   "vsurge": 166.3
   },
   {
    "ticker": "069920.KQ",
@@ -4329,20 +4291,20 @@
    "vsurge": 166.1
   },
   {
-   "ticker": "229640.KS",
-   "name": "LS에코에너지",
+   "ticker": "006060.KS",
+   "name": "화승인더스트리",
    "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
+   "sector": "상품 종합 도매업",
+   "industry": "상품 종합 도매업",
    "small": false,
-   "close": 45000.0,
-   "d1": -12.45,
-   "w1": 10.57,
-   "w1_prev": 3.96,
+   "close": 2095.0,
+   "d1": 1.7,
+   "w1": 1.45,
+   "w1_prev": -0.48,
    "low5": false,
-   "vol": 947034,
-   "vol5": 366131,
-   "vsurge": 158.7
+   "vol": 198794,
+   "vol5": 75412,
+   "vsurge": 163.6
   },
   {
    "ticker": "014530.KS",
@@ -4356,9 +4318,25 @@
    "w1": 0.99,
    "w1_prev": 2.18,
    "low5": false,
-   "vol": 145797,
+   "vol": 145519,
    "vol5": 57695,
-   "vsurge": 152.7
+   "vsurge": 152.2
+  },
+  {
+   "ticker": "229640.KS",
+   "name": "LS에코에너지",
+   "name_local": "",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
+   "small": false,
+   "close": 45000.0,
+   "d1": -12.45,
+   "w1": 10.57,
+   "w1_prev": 3.96,
+   "low5": false,
+   "vol": 918253,
+   "vol5": 366131,
+   "vsurge": 150.8
   },
   {
    "ticker": "400760.KS",
@@ -4372,9 +4350,9 @@
    "w1": 5.54,
    "w1_prev": -0.64,
    "low5": false,
-   "vol": 175127,
+   "vol": 173983,
    "vol5": 71674,
-   "vsurge": 144.3
+   "vsurge": 142.7
   },
   {
    "ticker": "099430.KQ",
@@ -4404,25 +4382,9 @@
    "w1": 2.94,
    "w1_prev": -0.78,
    "low5": false,
-   "vol": 11634,
+   "vol": 11595,
    "vol5": 4823,
-   "vsurge": 141.2
-  },
-  {
-   "ticker": "036530.KS",
-   "name": "SNT홀딩스",
-   "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
-   "small": false,
-   "close": 44450.0,
-   "d1": 4.96,
-   "w1": 13.25,
-   "w1_prev": -2.24,
-   "low5": false,
-   "vol": 23317,
-   "vol5": 9899,
-   "vsurge": 135.5
+   "vsurge": 140.4
   },
   {
    "ticker": "011560.KQ",
@@ -4484,9 +4446,25 @@
    "w1": 8.33,
    "w1_prev": 1.11,
    "low5": false,
-   "vol": 124840,
+   "vol": 123958,
    "vol5": 53537,
-   "vsurge": 133.2
+   "vsurge": 131.5
+  },
+  {
+   "ticker": "036530.KS",
+   "name": "SNT홀딩스",
+   "name_local": "",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
+   "small": false,
+   "close": 44450.0,
+   "d1": 4.96,
+   "w1": 13.25,
+   "w1_prev": -2.24,
+   "low5": false,
+   "vol": 22795,
+   "vol5": 9899,
+   "vsurge": 130.3
   },
   {
    "ticker": "475400.KQ",
@@ -4521,38 +4499,6 @@
    "vsurge": 122.0
   },
   {
-   "ticker": "002020.KS",
-   "name": "코오롱",
-   "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
-   "small": false,
-   "close": 24550.0,
-   "d1": 9.6,
-   "w1": 26.61,
-   "w1_prev": -9.39,
-   "low5": false,
-   "vol": 311090,
-   "vol5": 140354,
-   "vsurge": 121.6
-  },
-  {
-   "ticker": "029530.KS",
-   "name": "신도리코",
-   "name_local": "",
-   "sector": "컴퓨터 및 주변장치 제조업",
-   "industry": "컴퓨터 및 주변장치 제조업",
-   "small": false,
-   "close": 47200.0,
-   "d1": -3.18,
-   "w1": 3.96,
-   "w1_prev": 2.6,
-   "low5": false,
-   "vol": 29984,
-   "vol5": 13563,
-   "vsurge": 121.1
-  },
-  {
    "ticker": "049520.KQ",
    "name": "유아이엘",
    "name_local": "",
@@ -4569,6 +4515,38 @@
    "vsurge": 119.4
   },
   {
+   "ticker": "029530.KS",
+   "name": "신도리코",
+   "name_local": "",
+   "sector": "컴퓨터 및 주변장치 제조업",
+   "industry": "컴퓨터 및 주변장치 제조업",
+   "small": false,
+   "close": 47200.0,
+   "d1": -3.18,
+   "w1": 3.96,
+   "w1_prev": 2.6,
+   "low5": false,
+   "vol": 29761,
+   "vol5": 13563,
+   "vsurge": 119.4
+  },
+  {
+   "ticker": "002020.KS",
+   "name": "코오롱",
+   "name_local": "",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
+   "small": false,
+   "close": 24550.0,
+   "d1": 9.6,
+   "w1": 26.61,
+   "w1_prev": -9.39,
+   "low5": false,
+   "vol": 307411,
+   "vol5": 140354,
+   "vsurge": 119.0
+  },
+  {
    "ticker": "000430.KS",
    "name": "대원강업",
    "name_local": "",
@@ -4580,9 +4558,9 @@
    "w1": 3.5,
    "w1_prev": 1.42,
    "low5": false,
-   "vol": 152399,
+   "vol": 151856,
    "vol5": 69747,
-   "vsurge": 118.5
+   "vsurge": 117.7
   },
   {
    "ticker": "475430.KQ",
@@ -4612,9 +4590,9 @@
    "w1": 8.03,
    "w1_prev": 3.95,
    "low5": false,
-   "vol": 106890,
+   "vol": 106465,
    "vol5": 49539,
-   "vsurge": 115.8
+   "vsurge": 114.9
   },
   {
    "ticker": "007860.KS",
@@ -4628,9 +4606,9 @@
    "w1": 8.76,
    "w1_prev": -2.84,
    "low5": false,
-   "vol": 91234,
+   "vol": 90999,
    "vol5": 42935,
-   "vsurge": 112.5
+   "vsurge": 111.9
   },
   {
    "ticker": "096350.KQ",
@@ -4676,25 +4654,9 @@
    "w1": 19.41,
    "w1_prev": -4.67,
    "low5": false,
-   "vol": 581425,
+   "vol": 579744,
    "vol5": 279683,
-   "vsurge": 107.9
-  },
-  {
-   "ticker": "004690.KS",
-   "name": "삼천리",
-   "name_local": "",
-   "sector": "연료용 가스 제조 및 배관공급업",
-   "industry": "연료용 가스 제조 및 배관공급업",
-   "small": false,
-   "close": 152400.0,
-   "d1": -0.07,
-   "w1": 3.74,
-   "w1_prev": -2.72,
-   "low5": false,
-   "vol": 19737,
-   "vol5": 9547,
-   "vsurge": 106.7
+   "vsurge": 107.3
   },
   {
    "ticker": "046440.KQ",
@@ -4724,9 +4686,25 @@
    "w1": 5.41,
    "w1_prev": -1.65,
    "low5": false,
-   "vol": 78321,
+   "vol": 78317,
    "vol5": 38007,
    "vsurge": 106.1
+  },
+  {
+   "ticker": "004690.KS",
+   "name": "삼천리",
+   "name_local": "",
+   "sector": "연료용 가스 제조 및 배관공급업",
+   "industry": "연료용 가스 제조 및 배관공급업",
+   "small": false,
+   "close": 152400.0,
+   "d1": -0.07,
+   "w1": 3.74,
+   "w1_prev": -2.72,
+   "low5": false,
+   "vol": 19544,
+   "vol5": 9547,
+   "vsurge": 104.7
   },
   {
    "ticker": "001500.KS",
@@ -4740,9 +4718,9 @@
    "w1": 4.49,
    "w1_prev": -2.65,
    "low5": false,
-   "vol": 205699,
+   "vol": 204698,
    "vol5": 100196,
-   "vsurge": 105.3
+   "vsurge": 104.3
   },
   {
    "ticker": "457600.KQ",
@@ -4804,41 +4782,9 @@
    "w1": 4.13,
    "w1_prev": 3.38,
    "low5": false,
-   "vol": 191071,
+   "vol": 190064,
    "vol5": 95129,
-   "vsurge": 100.9
-  },
-  {
-   "ticker": "002840.KS",
-   "name": "미원상사",
-   "name_local": "",
-   "sector": "기타 화학제품 제조업",
-   "industry": "기타 화학제품 제조업",
-   "small": false,
-   "close": 144700.0,
-   "d1": 3.21,
-   "w1": 4.18,
-   "w1_prev": -1.28,
-   "low5": false,
-   "vol": 4044,
-   "vol5": 2032,
-   "vsurge": 99.0
-  },
-  {
-   "ticker": "334890.KS",
-   "name": "이지스밸류플러스리츠",
-   "name_local": "",
-   "sector": "부동산 임대 및 공급업",
-   "industry": "부동산 임대 및 공급업",
-   "small": false,
-   "close": 2775.0,
-   "d1": -0.72,
-   "w1": 0.73,
-   "w1_prev": 1.47,
-   "low5": false,
-   "vol": 214891,
-   "vol5": 108398,
-   "vsurge": 98.2
+   "vsurge": 99.8
   },
   {
    "ticker": "027410.KS",
@@ -4871,6 +4817,22 @@
    "vol": 47009,
    "vol5": 23990,
    "vsurge": 96.0
+  },
+  {
+   "ticker": "002840.KS",
+   "name": "미원상사",
+   "name_local": "",
+   "sector": "기타 화학제품 제조업",
+   "industry": "기타 화학제품 제조업",
+   "small": false,
+   "close": 144700.0,
+   "d1": 3.21,
+   "w1": 4.18,
+   "w1_prev": -1.28,
+   "low5": false,
+   "vol": 3979,
+   "vol5": 2032,
+   "vsurge": 95.8
   },
   {
    "ticker": "033270.KS",
@@ -4921,22 +4883,6 @@
    "vsurge": 87.1
   },
   {
-   "ticker": "192400.KS",
-   "name": "쿠쿠홀딩스",
-   "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
-   "small": false,
-   "close": 27600.0,
-   "d1": 0.36,
-   "w1": 6.36,
-   "w1_prev": -2.44,
-   "low5": false,
-   "vol": 32672,
-   "vol5": 17463,
-   "vsurge": 87.1
-  },
-  {
    "ticker": "290550.KQ",
    "name": "디케이티",
    "name_local": "",
@@ -4951,22 +4897,6 @@
    "vol": 809115,
    "vol5": 435188,
    "vsurge": 85.9
-  },
-  {
-   "ticker": "010690.KS",
-   "name": "화신",
-   "name_local": "",
-   "sector": "자동차 신품 부품 제조업",
-   "industry": "자동차 신품 부품 제조업",
-   "small": false,
-   "close": 7510.0,
-   "d1": 1.76,
-   "w1": 6.68,
-   "w1_prev": 2.62,
-   "low5": false,
-   "vol": 582625,
-   "vol5": 314090,
-   "vsurge": 85.5
   },
   {
    "ticker": "215000.KQ",
@@ -5001,6 +4931,22 @@
    "vsurge": 84.8
   },
   {
+   "ticker": "010690.KS",
+   "name": "화신",
+   "name_local": "",
+   "sector": "자동차 신품 부품 제조업",
+   "industry": "자동차 신품 부품 제조업",
+   "small": false,
+   "close": 7510.0,
+   "d1": 1.76,
+   "w1": 6.68,
+   "w1_prev": 2.62,
+   "low5": false,
+   "vol": 580205,
+   "vol5": 314090,
+   "vsurge": 84.7
+  },
+  {
    "ticker": "0015N0.KQ",
    "name": "아로마티카",
    "name_local": "",
@@ -5015,22 +4961,6 @@
    "vol": 157932,
    "vol5": 85872,
    "vsurge": 83.9
-  },
-  {
-   "ticker": "012030.KS",
-   "name": "DB",
-   "name_local": "",
-   "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-   "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-   "small": false,
-   "close": 2635.0,
-   "d1": 7.99,
-   "w1": 27.91,
-   "w1_prev": -4.63,
-   "low5": false,
-   "vol": 9439863,
-   "vol5": 5138497,
-   "vsurge": 83.7
   },
   {
    "ticker": "469610.KQ",
@@ -5049,36 +4979,36 @@
    "vsurge": 82.9
   },
   {
-   "ticker": "000020.KS",
-   "name": "동화약품",
-   "name_local": "",
-   "sector": "의약품 제조업",
-   "industry": "의약품 제조업",
-   "small": false,
-   "close": 5210.0,
-   "d1": -1.14,
-   "w1": 1.96,
-   "w1_prev": 0.99,
-   "low5": false,
-   "vol": 108184,
-   "vol5": 59504,
-   "vsurge": 81.8
-  },
-  {
-   "ticker": "004150.KS",
-   "name": "한솔홀딩스",
+   "ticker": "192400.KS",
+   "name": "쿠쿠홀딩스",
    "name_local": "",
    "sector": "기타 금융업",
    "industry": "기타 금융업",
    "small": false,
-   "close": 3490.0,
-   "d1": -0.43,
-   "w1": 5.92,
-   "w1_prev": -2.66,
+   "close": 27600.0,
+   "d1": 0.36,
+   "w1": 6.36,
+   "w1_prev": -2.44,
    "low5": false,
-   "vol": 187985,
-   "vol5": 103393,
-   "vsurge": 81.8
+   "vol": 31924,
+   "vol5": 17463,
+   "vsurge": 82.8
+  },
+  {
+   "ticker": "012030.KS",
+   "name": "DB",
+   "name_local": "",
+   "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+   "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+   "small": false,
+   "close": 2635.0,
+   "d1": 7.99,
+   "w1": 27.91,
+   "w1_prev": -4.63,
+   "low5": false,
+   "vol": 9382722,
+   "vol5": 5138497,
+   "vsurge": 82.6
   },
   {
    "ticker": "127120.KQ",
@@ -5113,20 +5043,36 @@
    "vsurge": 80.3
   },
   {
-   "ticker": "000120.KS",
-   "name": "CJ대한통운",
+   "ticker": "334890.KS",
+   "name": "이지스밸류플러스리츠",
    "name_local": "",
-   "sector": "도로 화물 운송업",
-   "industry": "도로 화물 운송업",
+   "sector": "부동산 임대 및 공급업",
+   "industry": "부동산 임대 및 공급업",
    "small": false,
-   "close": 71700.0,
-   "d1": 3.31,
-   "w1": 8.14,
-   "w1_prev": -3.46,
+   "close": 2775.0,
+   "d1": -0.72,
+   "w1": 0.73,
+   "w1_prev": 1.47,
    "low5": false,
-   "vol": 99609,
-   "vol5": 55888,
-   "vsurge": 78.2
+   "vol": 194421,
+   "vol5": 108398,
+   "vsurge": 79.4
+  },
+  {
+   "ticker": "004150.KS",
+   "name": "한솔홀딩스",
+   "name_local": "",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
+   "small": false,
+   "close": 3490.0,
+   "d1": -0.43,
+   "w1": 5.92,
+   "w1_prev": -2.66,
+   "low5": false,
+   "vol": 184655,
+   "vol5": 103393,
+   "vsurge": 78.6
   },
   {
    "ticker": "126700.KQ",
@@ -5156,9 +5102,9 @@
    "w1": 20.25,
    "w1_prev": -0.95,
    "low5": false,
-   "vol": 1319631,
+   "vol": 1315078,
    "vol5": 741838,
-   "vsurge": 77.9
+   "vsurge": 77.3
   },
   {
    "ticker": "038500.KQ",
@@ -5177,20 +5123,20 @@
    "vsurge": 77.1
   },
   {
-   "ticker": "001460.KS",
-   "name": "BYC",
+   "ticker": "000120.KS",
+   "name": "CJ대한통운",
    "name_local": "",
-   "sector": "봉제의복 제조업",
-   "industry": "봉제의복 제조업",
+   "sector": "도로 화물 운송업",
+   "industry": "도로 화물 운송업",
    "small": false,
-   "close": 37550.0,
-   "d1": 3.16,
-   "w1": 1.9,
-   "w1_prev": 0.27,
+   "close": 71700.0,
+   "d1": 3.31,
+   "w1": 8.14,
+   "w1_prev": -3.46,
    "low5": false,
-   "vol": 8675,
-   "vol5": 4940,
-   "vsurge": 75.6
+   "vol": 98495,
+   "vol5": 55888,
+   "vsurge": 76.2
   },
   {
    "ticker": "023410.KQ",
@@ -5204,9 +5150,25 @@
    "w1": 2.83,
    "w1_prev": -2.04,
    "low5": false,
-   "vol": 175298,
+   "vol": 175130,
    "vol5": 99880,
-   "vsurge": 75.5
+   "vsurge": 75.3
+  },
+  {
+   "ticker": "001460.KS",
+   "name": "BYC",
+   "name_local": "",
+   "sector": "봉제의복 제조업",
+   "industry": "봉제의복 제조업",
+   "small": false,
+   "close": 37550.0,
+   "d1": 3.16,
+   "w1": 1.9,
+   "w1_prev": 0.27,
+   "low5": false,
+   "vol": 8656,
+   "vol5": 4940,
+   "vsurge": 75.2
   },
   {
    "ticker": "035810.KQ",
@@ -5223,6 +5185,22 @@
    "vol": 207852,
    "vol5": 119484,
    "vsurge": 74.0
+  },
+  {
+   "ticker": "000020.KS",
+   "name": "동화약품",
+   "name_local": "",
+   "sector": "의약품 제조업",
+   "industry": "의약품 제조업",
+   "small": false,
+   "close": 5210.0,
+   "d1": -1.14,
+   "w1": 1.96,
+   "w1_prev": 0.99,
+   "low5": false,
+   "vol": 103271,
+   "vol5": 59504,
+   "vsurge": 73.6
   },
   {
    "ticker": "036190.KQ",
@@ -5257,22 +5235,6 @@
    "vsurge": 70.6
   },
   {
-   "ticker": "000540.KS",
-   "name": "흥국화재",
-   "name_local": "",
-   "sector": "보험업",
-   "industry": "보험업",
-   "small": false,
-   "close": 3215.0,
-   "d1": 2.39,
-   "w1": 5.58,
-   "w1_prev": 3.57,
-   "low5": false,
-   "vol": 100520,
-   "vol5": 59023,
-   "vsurge": 70.3
-  },
-  {
    "ticker": "086280.KS",
    "name": "현대글로비스",
    "name_local": "",
@@ -5287,22 +5249,6 @@
    "vol": 273390,
    "vol5": 161803,
    "vsurge": 69.0
-  },
-  {
-   "ticker": "307950.KS",
-   "name": "현대오토에버",
-   "name_local": "",
-   "sector": "소프트웨어 개발 및 공급업",
-   "industry": "소프트웨어 개발 및 공급업",
-   "small": false,
-   "close": 500000.0,
-   "d1": 9.17,
-   "w1": 20.05,
-   "w1_prev": -2.12,
-   "low5": false,
-   "vol": 236745,
-   "vol5": 140605,
-   "vsurge": 68.4
   },
   {
    "ticker": "117580.KS",
@@ -5321,20 +5267,20 @@
    "vsurge": 68.3
   },
   {
-   "ticker": "268280.KS",
-   "name": "미원에스씨",
+   "ticker": "307950.KS",
+   "name": "현대오토에버",
    "name_local": "",
-   "sector": "기초 화학물질 제조업",
-   "industry": "기초 화학물질 제조업",
+   "sector": "소프트웨어 개발 및 공급업",
+   "industry": "소프트웨어 개발 및 공급업",
    "small": false,
-   "close": 140100.0,
-   "d1": 1.16,
-   "w1": 4.32,
-   "w1_prev": 2.6,
+   "close": 500000.0,
+   "d1": 9.17,
+   "w1": 20.05,
+   "w1_prev": -2.12,
    "low5": false,
-   "vol": 2954,
-   "vol5": 1779,
-   "vsurge": 66.0
+   "vol": 233779,
+   "vol5": 140605,
+   "vsurge": 66.3
   },
   {
    "ticker": "005160.KQ",
@@ -5348,9 +5294,9 @@
    "w1": -2.28,
    "w1_prev": 0.33,
    "low5": false,
-   "vol": 142998,
+   "vol": 142811,
    "vol5": 86214,
-   "vsurge": 65.9
+   "vsurge": 65.6
   },
   {
    "ticker": "001510.KS",
@@ -5364,9 +5310,9 @@
    "w1": 1.51,
    "w1_prev": -1.38,
    "low5": false,
-   "vol": 1380750,
+   "vol": 1367009,
    "vol5": 837380,
-   "vsurge": 64.9
+   "vsurge": 63.2
   },
   {
    "ticker": "000070.KS",
@@ -5380,25 +5326,9 @@
    "w1": 7.88,
    "w1_prev": -2.01,
    "low5": false,
-   "vol": 19006,
+   "vol": 18957,
    "vol5": 11657,
-   "vsurge": 63.0
-  },
-  {
-   "ticker": "006360.KS",
-   "name": "GS건설",
-   "name_local": "",
-   "sector": "건물 건설업",
-   "industry": "건물 건설업",
-   "small": false,
-   "close": 32800.0,
-   "d1": 2.34,
-   "w1": 10.44,
-   "w1_prev": -1.98,
-   "low5": false,
-   "vol": 945049,
-   "vol5": 580026,
-   "vsurge": 62.9
+   "vsurge": 62.6
   },
   {
    "ticker": "150900.KQ",
@@ -5417,22 +5347,6 @@
    "vsurge": 62.1
   },
   {
-   "ticker": "007390.KQ",
-   "name": "네이처셀",
-   "name_local": "",
-   "sector": "기초 의약물질 제조업",
-   "industry": "기초 의약물질 제조업",
-   "small": false,
-   "close": 19620.0,
-   "d1": 0.87,
-   "w1": -0.3,
-   "w1_prev": -0.2,
-   "low5": false,
-   "vol": 290943,
-   "vol5": 179539,
-   "vsurge": 62.0
-  },
-  {
    "ticker": "125490.KQ",
    "name": "한라캐스트",
    "name_local": "",
@@ -5449,36 +5363,68 @@
    "vsurge": 61.7
   },
   {
-   "ticker": "004100.KS",
-   "name": "태양금속공업",
+   "ticker": "000540.KS",
+   "name": "흥국화재",
    "name_local": "",
-   "sector": "자동차 신품 부품 제조업",
-   "industry": "자동차 신품 부품 제조업",
+   "sector": "보험업",
+   "industry": "보험업",
    "small": false,
-   "close": 4305.0,
-   "d1": 6.82,
-   "w1": 8.3,
-   "w1_prev": 15.22,
+   "close": 3215.0,
+   "d1": 2.39,
+   "w1": 5.58,
+   "w1_prev": 3.57,
    "low5": false,
-   "vol": 1170005,
-   "vol5": 728025,
+   "vol": 95181,
+   "vol5": 59023,
+   "vsurge": 61.3
+  },
+  {
+   "ticker": "268280.KS",
+   "name": "미원에스씨",
+   "name_local": "",
+   "sector": "기초 화학물질 제조업",
+   "industry": "기초 화학물질 제조업",
+   "small": false,
+   "close": 140100.0,
+   "d1": 1.16,
+   "w1": 4.32,
+   "w1_prev": 2.6,
+   "low5": false,
+   "vol": 2863,
+   "vol5": 1779,
+   "vsurge": 60.9
+  },
+  {
+   "ticker": "006360.KS",
+   "name": "GS건설",
+   "name_local": "",
+   "sector": "건물 건설업",
+   "industry": "건물 건설업",
+   "small": false,
+   "close": 32800.0,
+   "d1": 2.34,
+   "w1": 10.44,
+   "w1_prev": -1.98,
+   "low5": false,
+   "vol": 932049,
+   "vol5": 580026,
    "vsurge": 60.7
   },
   {
-   "ticker": "001200.KS",
-   "name": "유진증권",
+   "ticker": "007390.KQ",
+   "name": "네이처셀",
    "name_local": "",
-   "sector": "금융 지원 서비스업",
-   "industry": "금융 지원 서비스업",
+   "sector": "기초 의약물질 제조업",
+   "industry": "기초 의약물질 제조업",
    "small": false,
-   "close": 3805.0,
-   "d1": 0.93,
-   "w1": 4.68,
-   "w1_prev": -1.49,
+   "close": 19620.0,
+   "d1": 0.87,
+   "w1": -0.3,
+   "w1_prev": -0.2,
    "low5": false,
-   "vol": 389773,
-   "vol5": 243113,
-   "vsurge": 60.3
+   "vol": 288180,
+   "vol5": 179539,
+   "vsurge": 60.5
   },
   {
    "ticker": "225570.KQ",
@@ -5497,6 +5443,38 @@
    "vsurge": 59.9
   },
   {
+   "ticker": "004100.KS",
+   "name": "태양금속공업",
+   "name_local": "",
+   "sector": "자동차 신품 부품 제조업",
+   "industry": "자동차 신품 부품 제조업",
+   "small": false,
+   "close": 4305.0,
+   "d1": 6.82,
+   "w1": 8.3,
+   "w1_prev": 15.22,
+   "low5": false,
+   "vol": 1162215,
+   "vol5": 728025,
+   "vsurge": 59.6
+  },
+  {
+   "ticker": "001200.KS",
+   "name": "유진증권",
+   "name_local": "",
+   "sector": "금융 지원 서비스업",
+   "industry": "금융 지원 서비스업",
+   "small": false,
+   "close": 3805.0,
+   "d1": 0.93,
+   "w1": 4.68,
+   "w1_prev": -1.49,
+   "low5": false,
+   "vol": 386641,
+   "vol5": 243113,
+   "vsurge": 59.0
+  },
+  {
    "ticker": "171090.KQ",
    "name": "선익시스템",
    "name_local": "",
@@ -5511,54 +5489,6 @@
    "vol": 78645,
    "vol5": 49487,
    "vsurge": 58.9
-  },
-  {
-   "ticker": "015360.KS",
-   "name": "INVENI",
-   "name_local": "",
-   "sector": "회사 본부 및 경영 컨설팅 서비스업",
-   "industry": "회사 본부 및 경영 컨설팅 서비스업",
-   "small": false,
-   "close": 13660.0,
-   "d1": -0.44,
-   "w1": 3.88,
-   "w1_prev": 1.23,
-   "low5": false,
-   "vol": 23498,
-   "vol5": 14840,
-   "vsurge": 58.3
-  },
-  {
-   "ticker": "005810.KS",
-   "name": "풍산홀딩스",
-   "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
-   "small": false,
-   "close": 35750.0,
-   "d1": 0.99,
-   "w1": 4.69,
-   "w1_prev": -5.66,
-   "low5": false,
-   "vol": 21250,
-   "vol5": 13434,
-   "vsurge": 58.2
-  },
-  {
-   "ticker": "033530.KS",
-   "name": "SJG세종",
-   "name_local": "",
-   "sector": "자동차 신품 부품 제조업",
-   "industry": "자동차 신품 부품 제조업",
-   "small": false,
-   "close": 6770.0,
-   "d1": 0.0,
-   "w1": 3.52,
-   "w1_prev": 0.93,
-   "low5": false,
-   "vol": 46937,
-   "vol5": 29697,
-   "vsurge": 58.1
   },
   {
    "ticker": "089790.KQ",
@@ -5577,6 +5507,22 @@
    "vsurge": 57.8
   },
   {
+   "ticker": "015360.KS",
+   "name": "INVENI",
+   "name_local": "",
+   "sector": "회사 본부 및 경영 컨설팅 서비스업",
+   "industry": "회사 본부 및 경영 컨설팅 서비스업",
+   "small": false,
+   "close": 13660.0,
+   "d1": -0.44,
+   "w1": 3.88,
+   "w1_prev": 1.23,
+   "low5": false,
+   "vol": 23201,
+   "vol5": 14840,
+   "vsurge": 56.3
+  },
+  {
    "ticker": "065710.KQ",
    "name": "서호전기",
    "name_local": "",
@@ -5593,20 +5539,20 @@
    "vsurge": 56.1
   },
   {
-   "ticker": "064960.KS",
-   "name": "SNT모티브",
+   "ticker": "005810.KS",
+   "name": "풍산홀딩스",
    "name_local": "",
-   "sector": "자동차 신품 부품 제조업",
-   "industry": "자동차 신품 부품 제조업",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
    "small": false,
-   "close": 26850.0,
-   "d1": 0.56,
-   "w1": 5.09,
-   "w1_prev": -3.95,
+   "close": 35750.0,
+   "d1": 0.99,
+   "w1": 4.69,
+   "w1_prev": -5.66,
    "low5": false,
-   "vol": 38651,
-   "vol5": 24834,
-   "vsurge": 55.6
+   "vol": 20919,
+   "vol5": 13434,
+   "vsurge": 55.7
   },
   {
    "ticker": "489500.KQ",
@@ -5689,6 +5635,22 @@
    "vsurge": 53.4
   },
   {
+   "ticker": "033530.KS",
+   "name": "SJG세종",
+   "name_local": "",
+   "sector": "자동차 신품 부품 제조업",
+   "industry": "자동차 신품 부품 제조업",
+   "small": false,
+   "close": 6770.0,
+   "d1": 0.0,
+   "w1": 3.52,
+   "w1_prev": 0.93,
+   "low5": false,
+   "vol": 45224,
+   "vol5": 29697,
+   "vsurge": 52.3
+  },
+  {
    "ticker": "145720.KS",
    "name": "덴티움",
    "name_local": "",
@@ -5700,41 +5662,9 @@
    "w1": 1.13,
    "w1_prev": 1.02,
    "low5": false,
-   "vol": 52175,
+   "vol": 51818,
    "vol5": 34162,
-   "vsurge": 52.7
-  },
-  {
-   "ticker": "002870.KS",
-   "name": "신풍",
-   "name_local": "",
-   "sector": "기타 전문 도매업",
-   "industry": "기타 전문 도매업",
-   "small": false,
-   "close": 1299.0,
-   "d1": 11.98,
-   "w1": 32.69,
-   "w1_prev": 1.77,
-   "low5": false,
-   "vol": 3189367,
-   "vol5": 2089391,
-   "vsurge": 52.6
-  },
-  {
-   "ticker": "377190.KS",
-   "name": "디앤디플랫폼리츠",
-   "name_local": "",
-   "sector": "부동산 임대 및 공급업",
-   "industry": "부동산 임대 및 공급업",
-   "small": false,
-   "close": 1798.0,
-   "d1": 3.81,
-   "w1": 3.45,
-   "w1_prev": 6.89,
-   "low5": false,
-   "vol": 203194,
-   "vol5": 133641,
-   "vsurge": 52.0
+   "vsurge": 51.7
   },
   {
    "ticker": "083310.KQ",
@@ -5753,6 +5683,38 @@
    "vsurge": 51.2
   },
   {
+   "ticker": "064960.KS",
+   "name": "SNT모티브",
+   "name_local": "",
+   "sector": "자동차 신품 부품 제조업",
+   "industry": "자동차 신품 부품 제조업",
+   "small": false,
+   "close": 26850.0,
+   "d1": 0.56,
+   "w1": 5.09,
+   "w1_prev": -3.95,
+   "low5": false,
+   "vol": 37512,
+   "vol5": 24834,
+   "vsurge": 51.1
+  },
+  {
+   "ticker": "002870.KS",
+   "name": "신풍",
+   "name_local": "",
+   "sector": "기타 전문 도매업",
+   "industry": "기타 전문 도매업",
+   "small": false,
+   "close": 1299.0,
+   "d1": 11.98,
+   "w1": 32.69,
+   "w1_prev": 1.77,
+   "low5": false,
+   "vol": 3157430,
+   "vol5": 2089391,
+   "vsurge": 51.1
+  },
+  {
    "ticker": "005680.KS",
    "name": "삼영전자공업",
    "name_local": "",
@@ -5764,9 +5726,9 @@
    "w1": 5.14,
    "w1_prev": 1.74,
    "low5": false,
-   "vol": 68534,
+   "vol": 68410,
    "vol5": 45313,
-   "vsurge": 51.2
+   "vsurge": 51.0
   },
   {
    "ticker": "263860.KQ",
@@ -5801,22 +5763,6 @@
    "vsurge": 49.8
   },
   {
-   "ticker": "007540.KS",
-   "name": "샘표",
-   "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
-   "small": false,
-   "close": 47650.0,
-   "d1": 1.6,
-   "w1": 2.36,
-   "w1_prev": 0.54,
-   "low5": false,
-   "vol": 6970,
-   "vol5": 4658,
-   "vsurge": 49.6
-  },
-  {
    "ticker": "114810.KQ",
    "name": "한솔아이원스",
    "name_local": "",
@@ -5833,20 +5779,20 @@
    "vsurge": 49.1
   },
   {
-   "ticker": "005440.KS",
-   "name": "현대지에프홀딩스",
+   "ticker": "004560.KS",
+   "name": "현대비앤지스틸",
    "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
+   "sector": "1차 철강 제조업",
+   "industry": "1차 철강 제조업",
    "small": false,
-   "close": 12990.0,
-   "d1": 1.48,
-   "w1": 12.96,
-   "w1_prev": -7.11,
+   "close": 12080.0,
+   "d1": -9.78,
+   "w1": 12.69,
+   "w1_prev": -4.03,
    "low5": false,
-   "vol": 315430,
-   "vol5": 211510,
-   "vsurge": 49.1
+   "vol": 476054,
+   "vol5": 324023,
+   "vsurge": 46.9
   },
   {
    "ticker": "000910.KS",
@@ -5860,41 +5806,25 @@
    "w1": 16.56,
    "w1_prev": 1.9,
    "low5": false,
-   "vol": 2232780,
+   "vol": 2215160,
    "vol5": 1509689,
-   "vsurge": 47.9
+   "vsurge": 46.7
   },
   {
-   "ticker": "004560.KS",
-   "name": "현대비앤지스틸",
+   "ticker": "005440.KS",
+   "name": "현대지에프홀딩스",
    "name_local": "",
-   "sector": "1차 철강 제조업",
-   "industry": "1차 철강 제조업",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
    "small": false,
-   "close": 12080.0,
-   "d1": -9.78,
-   "w1": 12.69,
-   "w1_prev": -4.03,
+   "close": 12990.0,
+   "d1": 1.48,
+   "w1": 12.96,
+   "w1_prev": -7.11,
    "low5": false,
-   "vol": 477228,
-   "vol5": 324023,
-   "vsurge": 47.3
-  },
-  {
-   "ticker": "001250.KS",
-   "name": "GS글로벌",
-   "name_local": "",
-   "sector": "상품 종합 도매업",
-   "industry": "상품 종합 도매업",
-   "small": false,
-   "close": 2665.0,
-   "d1": -2.02,
-   "w1": -0.19,
-   "w1_prev": -4.47,
-   "low5": false,
-   "vol": 399466,
-   "vol5": 273015,
-   "vsurge": 46.3
+   "vol": 309958,
+   "vol5": 211510,
+   "vsurge": 46.5
   },
   {
    "ticker": "060980.KS",
@@ -5913,6 +5843,22 @@
    "vsurge": 46.1
   },
   {
+   "ticker": "007540.KS",
+   "name": "샘표",
+   "name_local": "",
+   "sector": "기타 금융업",
+   "industry": "기타 금융업",
+   "small": false,
+   "close": 47650.0,
+   "d1": 1.6,
+   "w1": 2.36,
+   "w1_prev": 0.54,
+   "low5": false,
+   "vol": 6808,
+   "vol5": 4658,
+   "vsurge": 46.1
+  },
+  {
    "ticker": "061970.KQ",
    "name": "LB세미콘",
    "name_local": "",
@@ -5927,6 +5873,22 @@
    "vol": 485126,
    "vol5": 334019,
    "vsurge": 45.2
+  },
+  {
+   "ticker": "001250.KS",
+   "name": "GS글로벌",
+   "name_local": "",
+   "sector": "상품 종합 도매업",
+   "industry": "상품 종합 도매업",
+   "small": false,
+   "close": 2665.0,
+   "d1": -2.02,
+   "w1": -0.19,
+   "w1_prev": -4.47,
+   "low5": false,
+   "vol": 392699,
+   "vol5": 273015,
+   "vsurge": 43.8
   },
   {
    "ticker": "475040.KQ",
@@ -5993,22 +5955,6 @@
    "vsurge": 41.2
   },
   {
-   "ticker": "007340.KS",
-   "name": "DN오토모티브",
-   "name_local": "",
-   "sector": "일차전지 및 이차전지 제조업",
-   "industry": "일차전지 및 이차전지 제조업",
-   "small": false,
-   "close": 49900.0,
-   "d1": -1.77,
-   "w1": 9.79,
-   "w1_prev": 9.52,
-   "low5": false,
-   "vol": 128972,
-   "vol5": 91345,
-   "vsurge": 41.2
-  },
-  {
    "ticker": "282620.KQ",
    "name": "기도산업",
    "name_local": "",
@@ -6023,6 +5969,22 @@
    "vol": 36507,
    "vol5": 25957,
    "vsurge": 40.6
+  },
+  {
+   "ticker": "094800.KS",
+   "name": "맵스리얼티",
+   "name_local": "",
+   "sector": "신탁업 및 집합투자업",
+   "industry": "신탁업 및 집합투자업",
+   "small": false,
+   "close": 11731.53,
+   "d1": 65.23,
+   "w1": 71.26,
+   "w1_prev": 6.53,
+   "low5": false,
+   "vol": 56898,
+   "vol5": 40608,
+   "vsurge": 40.1
   },
   {
    "ticker": "123840.KQ",
@@ -6057,22 +6019,6 @@
    "vsurge": 39.7
   },
   {
-   "ticker": "317450.KS",
-   "name": "명인제약",
-   "name_local": "",
-   "sector": "의약품 제조업",
-   "industry": "의약품 제조업",
-   "small": false,
-   "close": 43300.0,
-   "d1": 0.0,
-   "w1": 2.12,
-   "w1_prev": 0.12,
-   "low5": false,
-   "vol": 14474,
-   "vol5": 10368,
-   "vsurge": 39.6
-  },
-  {
    "ticker": "084690.KS",
    "name": "대상홀딩스",
    "name_local": "",
@@ -6089,20 +6035,20 @@
    "vsurge": 39.4
   },
   {
-   "ticker": "010130.KS",
-   "name": "고려아연",
+   "ticker": "007340.KS",
+   "name": "DN오토모티브",
    "name_local": "",
-   "sector": "1차 비철금속 제조업",
-   "industry": "1차 비철금속 제조업",
+   "sector": "일차전지 및 이차전지 제조업",
+   "industry": "일차전지 및 이차전지 제조업",
    "small": false,
-   "close": 981000.0,
-   "d1": -8.32,
-   "w1": 0.41,
-   "w1_prev": 1.77,
+   "close": 49900.0,
+   "d1": -1.77,
+   "w1": 9.79,
+   "w1_prev": 9.52,
    "low5": false,
-   "vol": 29193,
-   "vol5": 21139,
-   "vsurge": 38.1
+   "vol": 127206,
+   "vol5": 91345,
+   "vsurge": 39.3
   },
   {
    "ticker": "0017J0.KQ",
@@ -6121,22 +6067,6 @@
    "vsurge": 37.7
   },
   {
-   "ticker": "011170.KS",
-   "name": "롯데케미칼",
-   "name_local": "",
-   "sector": "기초 화학물질 제조업",
-   "industry": "기초 화학물질 제조업",
-   "small": false,
-   "close": 57800.0,
-   "d1": 2.48,
-   "w1": 9.89,
-   "w1_prev": 8.34,
-   "low5": false,
-   "vol": 139837,
-   "vol5": 102475,
-   "vsurge": 36.5
-  },
-  {
    "ticker": "008350.KS",
    "name": "남선알미늄",
    "name_local": "",
@@ -6148,9 +6078,9 @@
    "w1": 0.56,
    "w1_prev": -2.48,
    "low5": false,
-   "vol": 454001,
+   "vol": 453307,
    "vol5": 334260,
-   "vsurge": 35.8
+   "vsurge": 35.6
   },
   {
    "ticker": "000680.KS",
@@ -6164,9 +6094,25 @@
    "w1": 6.52,
    "w1_prev": -0.43,
    "low5": false,
-   "vol": 126212,
+   "vol": 125850,
    "vol5": 93242,
-   "vsurge": 35.4
+   "vsurge": 35.0
+  },
+  {
+   "ticker": "317450.KS",
+   "name": "명인제약",
+   "name_local": "",
+   "sector": "의약품 제조업",
+   "industry": "의약품 제조업",
+   "small": false,
+   "close": 43300.0,
+   "d1": 0.0,
+   "w1": 2.12,
+   "w1_prev": 0.12,
+   "low5": false,
+   "vol": 13965,
+   "vol5": 10368,
+   "vsurge": 34.7
   },
   {
    "ticker": "308430.KQ",
@@ -6201,20 +6147,20 @@
    "vsurge": 34.1
   },
   {
-   "ticker": "006260.KS",
-   "name": "LS",
+   "ticker": "011170.KS",
+   "name": "롯데케미칼",
    "name_local": "",
-   "sector": "기타 금융업",
-   "industry": "기타 금융업",
+   "sector": "기초 화학물질 제조업",
+   "industry": "기초 화학물질 제조업",
    "small": false,
-   "close": 235500.0,
-   "d1": 0.21,
-   "w1": 6.08,
-   "w1_prev": 3.5,
+   "close": 57800.0,
+   "d1": 2.48,
+   "w1": 9.89,
+   "w1_prev": 8.34,
    "low5": false,
-   "vol": 128135,
-   "vol5": 95634,
-   "vsurge": 34.0
+   "vol": 137387,
+   "vol5": 102475,
+   "vsurge": 34.1
   },
   {
    "ticker": "092200.KS",
@@ -6233,6 +6179,38 @@
    "vsurge": 33.2
   },
   {
+   "ticker": "010130.KS",
+   "name": "고려아연",
+   "name_local": "",
+   "sector": "1차 비철금속 제조업",
+   "industry": "1차 비철금속 제조업",
+   "small": false,
+   "close": 981000.0,
+   "d1": -8.32,
+   "w1": 0.41,
+   "w1_prev": 1.77,
+   "low5": false,
+   "vol": 28042,
+   "vol5": 21139,
+   "vsurge": 32.7
+  },
+  {
+   "ticker": "377190.KS",
+   "name": "디앤디플랫폼리츠",
+   "name_local": "",
+   "sector": "부동산 임대 및 공급업",
+   "industry": "부동산 임대 및 공급업",
+   "small": false,
+   "close": 1798.0,
+   "d1": 3.81,
+   "w1": 3.45,
+   "w1_prev": 6.89,
+   "low5": false,
+   "vol": 176610,
+   "vol5": 133641,
+   "vsurge": 32.2
+  },
+  {
    "ticker": "037440.KQ",
    "name": "희림",
    "name_local": "",
@@ -6247,22 +6225,6 @@
    "vol": 151971,
    "vol5": 115495,
    "vsurge": 31.6
-  },
-  {
-   "ticker": "005300.KS",
-   "name": "롯데칠성음료",
-   "name_local": "",
-   "sector": "비알코올음료 및 얼음 제조업",
-   "industry": "비알코올음료 및 얼음 제조업",
-   "small": false,
-   "close": 102500.0,
-   "d1": -3.21,
-   "w1": 1.18,
-   "w1_prev": -4.52,
-   "low5": false,
-   "vol": 11909,
-   "vol5": 9054,
-   "vsurge": 31.5
   }
  ],
  "masig": [],
