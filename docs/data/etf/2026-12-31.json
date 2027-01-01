@@ -1,18 +1,18 @@
 {
  "market": "etf",
  "date": "2026-12-31",
- "generated_at": "2026-12-31T22:35:45+00:00",
+ "generated_at": "2027-01-01T02:41:20+00:00",
  "universe": 5904,
- "priced": 352,
+ "priced": 697,
  "skipped": {
-  "lev": 810,
-  "young": 417,
-  "small": 3891
+  "lev": 874,
+  "young": 519,
+  "small": 3789
  },
  "w1_week": "2026-12-14~2026-12-18",
- "coverage": 0.927,
- "min_aum_usd": 751642339,
- "krw": 1330.42,
+ "coverage": 0.996,
+ "min_aum_usd": 751704490,
+ "krw": 1330.31,
  "strength": [
   {
    "ticker": "WCBR",
@@ -31,7 +31,7 @@
    "ticker": "CIBR",
    "label": "사이버보안 (대형)",
    "trend": "강세",
-   "rs": 98,
+   "rs": 99,
    "score": 28.66,
    "r1w": 3.86,
    "r1m": 21.18,
@@ -83,7 +83,7 @@
    "ticker": "XLV",
    "label": "헬스케어",
    "trend": "횡보",
-   "rs": 96,
+   "rs": 97,
    "score": 2.94,
    "r1w": -0.06,
    "r1m": -0.63,
@@ -148,7 +148,7 @@
    "ticker": "UFO",
    "label": "우주",
    "trend": "약세",
-   "rs": 23,
+   "rs": 22,
    "score": 0.07,
    "r1w": -3.53,
    "r1m": -0.02,
@@ -278,7 +278,7 @@
    "ticker": "SOXX",
    "label": "반도체",
    "trend": "약세",
-   "rs": 26,
+   "rs": 25,
    "score": -7.94,
    "r1w": -5.21,
    "r1m": -6.34,
@@ -290,6 +290,67 @@
  ],
  "w1_crit": "aum1조-6m-h10",
  "top_d1": [
+  {
+   "ticker": "COPX",
+   "name": "Global X Copper Miners ETF",
+   "aum": 4709425700,
+   "close": 62.87,
+   "d1": 7.29,
+   "w1": 2.66,
+   "w1_prev": 0.41,
+   "holdings": [
+    {
+     "symbol": "BOL.ST",
+     "name": "Boliden AB",
+     "pct": 5.42
+    },
+    {
+     "symbol": "BHP.AX",
+     "name": "BHP Group Ltd",
+     "pct": 5.39
+    },
+    {
+     "symbol": "TECK-B.TO",
+     "name": "Teck Resources Ltd Class B (Sub Voting)",
+     "pct": 5.2
+    },
+    {
+     "symbol": "AAL.L",
+     "name": "Anglo American PLC",
+     "pct": 4.99
+    },
+    {
+     "symbol": "HBM.TO",
+     "name": "Hudbay Minerals Inc",
+     "pct": 4.92
+    },
+    {
+     "symbol": "ANTO.L",
+     "name": "Antofagasta PLC",
+     "pct": 4.89
+    },
+    {
+     "symbol": "02899",
+     "name": "Zijin Mining Group Co Ltd Class H",
+     "pct": 4.85
+    },
+    {
+     "symbol": "GLEN.L",
+     "name": "Glencore PLC",
+     "pct": 4.79
+    },
+    {
+     "symbol": "FM.TO",
+     "name": "First Quantum Minerals Ltd",
+     "pct": 4.55
+    },
+    {
+     "symbol": "5713.T",
+     "name": "Sumitomo Metal Mining Co Ltd",
+     "pct": 4.51
+    }
+   ]
+  },
   {
    "ticker": "PICK",
    "name": "iShares MSCI Global Select Metals & Mining Producers Fund",
@@ -535,6 +596,128 @@
    ]
   },
   {
+   "ticker": "GDXJ",
+   "name": "VanEck Junior Gold Miners ETF",
+   "aum": 6955841500,
+   "close": 90.48,
+   "d1": 1.77,
+   "w1": -4.35,
+   "w1_prev": 1.49,
+   "holdings": [
+    {
+     "symbol": "AGI.TO",
+     "name": "Alamos Gold Inc Class A",
+     "pct": 6.73
+    },
+    {
+     "symbol": "EQX.TO",
+     "name": "Equinox Gold Corp Ordinary Shares Class A",
+     "pct": 6.3
+    },
+    {
+     "symbol": "CDE",
+     "name": "Coeur Mining Inc",
+     "pct": 5.83
+    },
+    {
+     "symbol": "IMG.TO",
+     "name": "Iamgold Corp",
+     "pct": 5.79
+    },
+    {
+     "symbol": "EDV.L",
+     "name": "Endeavour Mining PLC",
+     "pct": 5.39
+    },
+    {
+     "symbol": "PE&OLES.MX",
+     "name": "Industrias Penoles SAB de CV",
+     "pct": 2.41
+    },
+    {
+     "symbol": "LUG.TO",
+     "name": "Lundin Gold Inc",
+     "pct": 2.34
+    },
+    {
+     "symbol": "GMIN.TO",
+     "name": "G Mining Ventures Corp",
+     "pct": 2.23
+    },
+    {
+     "symbol": "HL",
+     "name": "Hecla Mining Co",
+     "pct": 2.06
+    },
+    {
+     "symbol": "GMD.AX",
+     "name": "Genesis Minerals Ltd",
+     "pct": 2.02
+    }
+   ]
+  },
+  {
+   "ticker": "RING",
+   "name": "iShares MSCI Global Gold Miners ETF",
+   "aum": 2044852100,
+   "close": 65.97,
+   "d1": 1.48,
+   "w1": -3.3,
+   "w1_prev": 2.14,
+   "holdings": [
+    {
+     "symbol": "NEM",
+     "name": "Newmont Corp",
+     "pct": 16.66
+    },
+    {
+     "symbol": "AEM.TO",
+     "name": "Agnico Eagle Mines Ltd",
+     "pct": 12.51
+    },
+    {
+     "symbol": "ABX.TO",
+     "name": "Barrick Mining Corp",
+     "pct": 7.75
+    },
+    {
+     "symbol": "WPM.TO",
+     "name": "Wheaton Precious Metals Corp",
+     "pct": 7.73
+    },
+    {
+     "symbol": "GFI.JO",
+     "name": "Gold Fields Ltd",
+     "pct": 4.59
+    },
+    {
+     "symbol": "AU",
+     "name": "Anglogold Ashanti PLC",
+     "pct": 4.39
+    },
+    {
+     "symbol": "K.TO",
+     "name": "Kinross Gold Corp",
+     "pct": 4.2
+    },
+    {
+     "symbol": "PAAS.TO",
+     "name": "Pan American Silver Corp",
+     "pct": 2.72
+    },
+    {
+     "symbol": "CDE",
+     "name": "Coeur Mining Inc",
+     "pct": 2.68
+    },
+    {
+     "symbol": "GMD.AX",
+     "name": "Genesis Minerals Ltd",
+     "pct": 2.65
+    }
+   ]
+  },
+  {
    "ticker": "URNM",
    "name": "Sprott Uranium Miners ETF",
    "aum": 1543394940,
@@ -592,6 +775,67 @@
      "symbol": "BMN.AX",
      "name": "Bannerman Energy Ltd",
      "pct": 3.28
+    }
+   ]
+  },
+  {
+   "ticker": "GDX",
+   "name": "VanEck Gold Miners ETF",
+   "aum": 24550414300,
+   "close": 75.06,
+   "d1": 1.32,
+   "w1": -3.42,
+   "w1_prev": 0.84,
+   "holdings": [
+    {
+     "symbol": "AEM.TO",
+     "name": "Agnico Eagle Mines Ltd",
+     "pct": 11.59
+    },
+    {
+     "symbol": "NEM",
+     "name": "Newmont Corp",
+     "pct": 11.44
+    },
+    {
+     "symbol": "ABX.TO",
+     "name": "Barrick Mining Corp",
+     "pct": 7.93
+    },
+    {
+     "symbol": "FNV.TO",
+     "name": "Franco-Nevada Corp",
+     "pct": 6.18
+    },
+    {
+     "symbol": "WPM.TO",
+     "name": "Wheaton Precious Metals Corp",
+     "pct": 6.04
+    },
+    {
+     "symbol": "AU",
+     "name": "Anglogold Ashanti PLC",
+     "pct": 4.77
+    },
+    {
+     "symbol": "GFI",
+     "name": "Gold Fields Ltd ADR",
+     "pct": 4.26
+    },
+    {
+     "symbol": "K.TO",
+     "name": "Kinross Gold Corp",
+     "pct": 3.5
+    },
+    {
+     "symbol": "NST.AX",
+     "name": "Northern Star Resources Ltd",
+     "pct": 2.98
+    },
+    {
+     "symbol": "RGLD",
+     "name": "Royal Gold Inc",
+     "pct": 2.39
     }
    ]
   },
@@ -657,6 +901,67 @@
    ]
   },
   {
+   "ticker": "CQQQ",
+   "name": "Invesco China Technology ETF",
+   "aum": 1654048000,
+   "close": 35.71,
+   "d1": 1.19,
+   "w1": -3.62,
+   "w1_prev": -0.51,
+   "holdings": [
+    {
+     "symbol": "PDD",
+     "name": "PDD Holdings Inc ADR",
+     "pct": 13.66
+    },
+    {
+     "symbol": "3690.HK",
+     "name": "Meituan Class B",
+     "pct": 10.97
+    },
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 9.99
+    },
+    {
+     "symbol": "9888.HK",
+     "name": "Baidu Inc",
+     "pct": 5.65
+    },
+    {
+     "symbol": "1024.HK",
+     "name": "Kuaishou Technology Ordinary Shares - Class B",
+     "pct": 3.06
+    },
+    {
+     "symbol": "688256.SS",
+     "name": "Cambricon Technologies Corp Ltd Class A",
+     "pct": 2.51
+    },
+    {
+     "symbol": "1347.HK",
+     "name": "Hua Hong Grace Semiconductor Ltd Class H",
+     "pct": 2.43
+    },
+    {
+     "symbol": "2382.HK",
+     "name": "Sunny Optical Technology (Group) Co Ltd",
+     "pct": 1.92
+    },
+    {
+     "symbol": "1698.HK",
+     "name": "Tencent Music Entertainment Group Class A",
+     "pct": 1.76
+    },
+    {
+     "symbol": "688041.SS",
+     "name": "Hygon Information Technology Co Ltd Class A",
+     "pct": 1.61
+    }
+   ]
+  },
+  {
    "ticker": "GUNR",
    "name": "Northern Trust Morningstar Global Upstream Natural Resources ETF",
    "aum": 6598621700,
@@ -718,6 +1023,128 @@
    ]
   },
   {
+   "ticker": "FXI",
+   "name": "iShares China Large-Cap ETF",
+   "aum": 3650819580,
+   "close": 31.78,
+   "d1": 1.05,
+   "w1": 0.03,
+   "w1_prev": 3.82,
+   "holdings": [
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 10.11
+    },
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 8.13
+    },
+    {
+     "symbol": "9988.HK",
+     "name": "Alibaba Group Holding Ltd Ordinary Shares",
+     "pct": 8.03
+    },
+    {
+     "symbol": "01398",
+     "name": "Industrial And Commercial Bank Of China Ltd Class H",
+     "pct": 6.86
+    },
+    {
+     "symbol": "1810.HK",
+     "name": "Xiaomi Corp Class B",
+     "pct": 5.13
+    },
+    {
+     "symbol": "03988",
+     "name": "Bank Of China Ltd Class H",
+     "pct": 4.86
+    },
+    {
+     "symbol": "3690.HK",
+     "name": "Meituan Class B",
+     "pct": 4.46
+    },
+    {
+     "symbol": "02318",
+     "name": "Ping An Insurance (Group) Co. of China Ltd Class H",
+     "pct": 3.92
+    },
+    {
+     "symbol": "9999.HK",
+     "name": "NetEase Inc Ordinary Shares",
+     "pct": 3.63
+    },
+    {
+     "symbol": "9618.HK",
+     "name": "JD.com Inc Ordinary Shares - Class A",
+     "pct": 3.15
+    }
+   ]
+  },
+  {
+   "ticker": "MCHI",
+   "name": "iShares MSCI China ETF",
+   "aum": 5413842900,
+   "close": 47.33,
+   "d1": 0.96,
+   "w1": -0.57,
+   "w1_prev": 2.56,
+   "holdings": [
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 12.69
+    },
+    {
+     "symbol": "9988.HK",
+     "name": "Alibaba Group Holding Ltd Ordinary Shares",
+     "pct": 8.92
+    },
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 4.92
+    },
+    {
+     "symbol": "01398",
+     "name": "Industrial And Commercial Bank Of China Ltd Class H",
+     "pct": 2.88
+    },
+    {
+     "symbol": "1810.HK",
+     "name": "Xiaomi Corp Class B",
+     "pct": 2.63
+    },
+    {
+     "symbol": "03988",
+     "name": "Bank Of China Ltd Class H",
+     "pct": 2.35
+    },
+    {
+     "symbol": "3690.HK",
+     "name": "Meituan Class B",
+     "pct": 2.0
+    },
+    {
+     "symbol": "02318",
+     "name": "Ping An Insurance (Group) Co. of China Ltd Class H",
+     "pct": 1.91
+    },
+    {
+     "symbol": "PDD",
+     "name": "PDD Holdings Inc ADR",
+     "pct": 1.84
+    },
+    {
+     "symbol": "9999.HK",
+     "name": "NetEase Inc Ordinary Shares",
+     "pct": 1.69
+    }
+   ]
+  },
+  {
    "ticker": "NANR",
    "name": "State Street SPDR S&P North American Natural Resources ETF",
    "aum": 775397950,
@@ -775,6 +1202,67 @@
      "symbol": "WPM.TO",
      "name": "Wheaton Precious Metals Corp",
      "pct": 2.0
+    }
+   ]
+  },
+  {
+   "ticker": "GNR",
+   "name": "State Street SPDR S&P Global Natural Resources ETF",
+   "aum": 4962945500,
+   "close": 68.19,
+   "d1": 0.86,
+   "w1": -0.06,
+   "w1_prev": 2.63,
+   "holdings": [
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 5.35
+    },
+    {
+     "symbol": "NTR.TO",
+     "name": "Nutrien Ltd",
+     "pct": 5.1
+    },
+    {
+     "symbol": "XOM",
+     "name": "ExxonMobil Holdings Corp",
+     "pct": 5.0
+    },
+    {
+     "symbol": "BHP.AX",
+     "name": "BHP Group Ltd",
+     "pct": 4.34
+    },
+    {
+     "symbol": "TTE.PA",
+     "name": "TotalEnergies SE",
+     "pct": 3.58
+    },
+    {
+     "symbol": "CVX",
+     "name": "Chevron Corp",
+     "pct": 2.97
+    },
+    {
+     "symbol": "UPM.HE",
+     "name": "UPM-Kymmene Oyj",
+     "pct": 2.82
+    },
+    {
+     "symbol": "NEM",
+     "name": "Newmont Corp",
+     "pct": 2.79
+    },
+    {
+     "symbol": "BP.L",
+     "name": "BP PLC",
+     "pct": 2.28
+    },
+    {
+     "symbol": "VYLR",
+     "name": "Vylor Inc",
+     "pct": 2.26
     }
    ]
   },
@@ -967,7 +1455,7 @@
    "aum": 903524100,
    "close": 34.29,
    "d1": 0.59,
-   "w1": -2.58,
+   "w1": -2.59,
    "w1_prev": 0.11,
    "holdings": [
     {
@@ -1019,6 +1507,189 @@
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries Ltd",
      "pct": 0.9
+    }
+   ]
+  },
+  {
+   "ticker": "ASHR",
+   "name": "Xtrackers Harvest CSI 300 China A-Shares ETF",
+   "aum": 1286276860,
+   "close": 29.07,
+   "d1": 0.55,
+   "w1": 0.73,
+   "w1_prev": -1.54,
+   "holdings": [
+    {
+     "symbol": "600519.SS",
+     "name": "Kweichow Moutai Co Ltd Class A",
+     "pct": 3.93
+    },
+    {
+     "symbol": "601318.SS",
+     "name": "Ping An Insurance (Group) Co. of China Ltd Class A",
+     "pct": 2.55
+    },
+    {
+     "symbol": "300308.SZ",
+     "name": "Zhongji Innolight Co Ltd Class A",
+     "pct": 2.55
+    },
+    {
+     "symbol": "300750.SZ",
+     "name": "Contemporary Amperex Technology Co Ltd Class A",
+     "pct": 2.49
+    },
+    {
+     "symbol": "600036.SS",
+     "name": "China Merchants Bank Co Ltd Class A",
+     "pct": 2.24
+    },
+    {
+     "symbol": "000333.SZ",
+     "name": "Midea Group Co Ltd Class A",
+     "pct": 1.98
+    },
+    {
+     "symbol": "601899.SS",
+     "name": "Zijin Mining Group Co Ltd Class A",
+     "pct": 1.77
+    },
+    {
+     "symbol": "603259.SS",
+     "name": "Wuxi AppTec Co Ltd Class A",
+     "pct": 1.65
+    },
+    {
+     "symbol": "600900.SS",
+     "name": "China Yangtze Power Co Ltd Class A",
+     "pct": 1.64
+    },
+    {
+     "symbol": "688256.SS",
+     "name": "Cambricon Technologies Corp Ltd Class A",
+     "pct": 1.56
+    }
+   ]
+  },
+  {
+   "ticker": "EYLD",
+   "name": "Cambria Emerging Shareholder Yield ETF",
+   "aum": 888818430,
+   "close": 41.42,
+   "d1": 0.53,
+   "w1": -0.19,
+   "w1_prev": 2.52,
+   "holdings": [
+    {
+     "symbol": "FXFXX",
+     "name": "First American Treasury Obligs X",
+     "pct": 3.91
+    },
+    {
+     "symbol": "105560.KQ",
+     "name": "KB Financial Group Inc",
+     "pct": 1.51
+    },
+    {
+     "symbol": "033780.KQ",
+     "name": "KT&G Corp",
+     "pct": 1.41
+    },
+    {
+     "symbol": "TUPRS.IS",
+     "name": "Tupras-Turkiye Petrol Rafineleri AS",
+     "pct": 1.4
+    },
+    {
+     "symbol": "005830.KQ",
+     "name": "DB Insurance Co Ltd",
+     "pct": 1.38
+    },
+    {
+     "symbol": "3044.TW",
+     "name": "Tripod Technology Corp",
+     "pct": 1.35
+    },
+    {
+     "symbol": "CSMG3.SA",
+     "name": "Compania de Saneamento de Minas Gerais - COPASA MG",
+     "pct": 1.29
+    },
+    {
+     "symbol": "3808.HK",
+     "name": "Sinotruk (Hong Kong) Ltd",
+     "pct": 1.29
+    },
+    {
+     "symbol": "03328",
+     "name": "Bank of Communications Co Ltd Class H",
+     "pct": 1.28
+    },
+    {
+     "symbol": "KBANK-R",
+     "name": "Kasikornbank Public Co Ltd Units Non-Voting Depository Receipt",
+     "pct": 1.26
+    }
+   ]
+  },
+  {
+   "ticker": "EEMV",
+   "name": "iShares MSCI Emerging Markets Min Vol Factor ETF",
+   "aum": 2822420990,
+   "close": 68.51,
+   "d1": 0.5,
+   "w1": 0.22,
+   "w1_prev": -0.51,
+   "holdings": [
+    {
+     "symbol": "TCS.NS",
+     "name": "Tata Consultancy Services Ltd",
+     "pct": 1.62
+    },
+    {
+     "symbol": "2330.TW",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+     "pct": 1.53
+    },
+    {
+     "symbol": "2222.SR",
+     "name": "Saudi Arabian Oil Co",
+     "pct": 1.47
+    },
+    {
+     "symbol": "2412.TW",
+     "name": "Chunghwa Telecom Co Ltd",
+     "pct": 1.46
+    },
+    {
+     "symbol": "005935",
+     "name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+     "pct": 1.46
+    },
+    {
+     "symbol": "03988",
+     "name": "Bank Of China Ltd Class H",
+     "pct": 1.42
+    },
+    {
+     "symbol": "01398",
+     "name": "Industrial And Commercial Bank Of China Ltd Class H",
+     "pct": 1.42
+    },
+    {
+     "symbol": "BHARTIARTL.NS",
+     "name": "Bharti Airtel Ltd",
+     "pct": 1.38
+    },
+    {
+     "symbol": "2317.TW",
+     "name": "Hon Hai Precision Industry Co Ltd",
+     "pct": 1.27
+    },
+    {
+     "symbol": "7010.SR",
+     "name": "Saudi Telecom Co",
+     "pct": 1.23
     }
    ]
   },
@@ -1145,6 +1816,189 @@
    ]
   },
   {
+   "ticker": "DGS",
+   "name": "WisdomTree Emerging Market SmallCap Fund",
+   "aum": 1528677630,
+   "close": 56.38,
+   "d1": 0.41,
+   "w1": -1.54,
+   "w1_prev": 1.08,
+   "holdings": [
+    {
+     "symbol": "GRT.JO",
+     "name": "Growthpoint Properties Ltd",
+     "pct": 1.22
+    },
+    {
+     "symbol": "OMU.JO",
+     "name": "Old Mutual Ltd Ordinary Shares",
+     "pct": 1.06
+    },
+    {
+     "symbol": "OMAB.MX",
+     "name": "Grupo Aeroportuario del Centro Norte SAB de CV Class B",
+     "pct": 0.81
+    },
+    {
+     "symbol": "2542.TW",
+     "name": "Highwealth Construction Corp",
+     "pct": 0.75
+    },
+    {
+     "symbol": "016360.KQ",
+     "name": "Samsung Securities Co Ltd",
+     "pct": 0.74
+    },
+    {
+     "symbol": "RDF.JO",
+     "name": "Redefine Properties Ltd",
+     "pct": 0.68
+    },
+    {
+     "symbol": "1015.KL",
+     "name": "AMMB Holdings Bhd",
+     "pct": 0.66
+    },
+    {
+     "symbol": "TBS.JO",
+     "name": "Tiger Brands Ltd",
+     "pct": 0.63
+    },
+    {
+     "symbol": "MTM.JO",
+     "name": "Momentum Group Ltd",
+     "pct": 0.57
+    },
+    {
+     "symbol": "TISCO-R",
+     "name": "TISCO Financial Group PCL Units Non-Voting Depository Receipt",
+     "pct": 0.57
+    }
+   ]
+  },
+  {
+   "ticker": "EDIV",
+   "name": "State Street SPDR S&P Emerging Markets Dividend ETF",
+   "aum": 1153666820,
+   "close": 39.62,
+   "d1": 0.41,
+   "w1": 0.71,
+   "w1_prev": -0.08,
+   "holdings": [
+    {
+     "symbol": "2688.HK",
+     "name": "ENN Energy Holdings Ltd",
+     "pct": 3.28
+    },
+    {
+     "symbol": "NED.JO",
+     "name": "Nedbank Group Ltd",
+     "pct": 2.66
+    },
+    {
+     "symbol": "0288.HK",
+     "name": "WH Group Ltd Shs Unitary 144A/Reg S",
+     "pct": 2.33
+    },
+    {
+     "symbol": "ITC.NS",
+     "name": "ITC Ltd",
+     "pct": 2.26
+    },
+    {
+     "symbol": "5876.TW",
+     "name": "The Shanghai Commercial and Savings Bank",
+     "pct": 2.16
+    },
+    {
+     "symbol": "1155.KL",
+     "name": "Malayan Banking Bhd",
+     "pct": 2.14
+    },
+    {
+     "symbol": "0788.HK",
+     "name": "China Tower Corp Ltd Ordinary Shares - Class H",
+     "pct": 2.12
+    },
+    {
+     "symbol": "1023.KL",
+     "name": "CIMB Group Holdings Bhd",
+     "pct": 2.03
+    },
+    {
+     "symbol": "SANB11",
+     "name": "Banco Santander (Brasil) SA Units Cons of 1 Sh ' 1 Pfd Sh",
+     "pct": 1.92
+    },
+    {
+     "symbol": "ETISALAT.AB",
+     "name": "Emirates Telecommunications Group Co PJSC",
+     "pct": 1.9
+    }
+   ]
+  },
+  {
+   "ticker": "AVES",
+   "name": "Avantis Emerging Markets Value ETF",
+   "aum": 1462433150,
+   "close": 56.92,
+   "d1": 0.39,
+   "w1": -0.3,
+   "w1_prev": 0.37,
+   "holdings": [
+    {
+     "symbol": "ASX",
+     "name": "ASE Technology Holding Co Ltd ADR",
+     "pct": 1.33
+    },
+    {
+     "symbol": "2881.TW",
+     "name": "Fubon Financial Holdings Co Ltd",
+     "pct": 1.21
+    },
+    {
+     "symbol": "086790.KQ",
+     "name": "Hana Financial Group Inc",
+     "pct": 1.18
+    },
+    {
+     "symbol": "066570.KQ",
+     "name": "LG Electronics Inc",
+     "pct": 1.05
+    },
+    {
+     "symbol": "316140.KQ",
+     "name": "Woori Financial Group Inc",
+     "pct": 0.94
+    },
+    {
+     "symbol": "2882.TW",
+     "name": "Cathay Financial Holding Co Ltd",
+     "pct": 0.93
+    },
+    {
+     "symbol": "KB",
+     "name": "KB Financial Group Inc ADR",
+     "pct": 0.9
+    },
+    {
+     "symbol": "SHG",
+     "name": "Shinhan Financial Group Co Ltd ADR",
+     "pct": 0.82
+    },
+    {
+     "symbol": "2328.HK",
+     "name": "PICC Property and Casualty Co Ltd Class H",
+     "pct": 0.79
+    },
+    {
+     "symbol": "3481.TW",
+     "name": "Innolux Corp",
+     "pct": 0.79
+    }
+   ]
+  },
+  {
    "ticker": "IYM",
    "name": "iShares U.S. Basic Materials ETF",
    "aum": 907096510,
@@ -1267,6 +2121,128 @@
    ]
   },
   {
+   "ticker": "FLGB",
+   "name": "Franklin FTSE United Kingdom ETF",
+   "aum": 850651970,
+   "close": 35.17,
+   "d1": 0.31,
+   "w1": -1.26,
+   "w1_prev": 3.46,
+   "holdings": [
+    {
+     "symbol": "HSBA.L",
+     "name": "HSBC Holdings PLC",
+     "pct": 8.75
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 8.73
+    },
+    {
+     "symbol": "AZN.L",
+     "name": "AstraZeneca PLC",
+     "pct": 8.41
+    },
+    {
+     "symbol": "RR.L",
+     "name": "Rolls-Royce Holdings PLC",
+     "pct": 4.48
+    },
+    {
+     "symbol": "ULVR.L",
+     "name": "Unilever PLC",
+     "pct": 4.19
+    },
+    {
+     "symbol": "BATS.L",
+     "name": "British American Tobacco PLC",
+     "pct": 3.79
+    },
+    {
+     "symbol": "BP.L",
+     "name": "BP PLC",
+     "pct": 3.57
+    },
+    {
+     "symbol": "GSK.L",
+     "name": "GSK PLC",
+     "pct": 3.14
+    },
+    {
+     "symbol": "NG.L",
+     "name": "National Grid PLC",
+     "pct": 2.54
+    },
+    {
+     "symbol": "RIO.L",
+     "name": "Rio Tinto PLC Ordinary Shares",
+     "pct": 2.47
+    }
+   ]
+  },
+  {
+   "ticker": "EWS",
+   "name": "iShares MSCI Singapore ETF",
+   "aum": 851679940,
+   "close": 26.91,
+   "d1": 0.3,
+   "w1": -0.74,
+   "w1_prev": 2.22,
+   "holdings": [
+    {
+     "symbol": "O39.SI",
+     "name": "Oversea-Chinese Banking Corp Ltd",
+     "pct": 23.95
+    },
+    {
+     "symbol": "D05.SI",
+     "name": "DBS Group Holdings Ltd",
+     "pct": 23.74
+    },
+    {
+     "symbol": "SE",
+     "name": "Sea Ltd ADR",
+     "pct": 5.07
+    },
+    {
+     "symbol": "S68.SI",
+     "name": "Singapore Exchange Ltd",
+     "pct": 5.03
+    },
+    {
+     "symbol": "Z74.SI",
+     "name": "Singapore Telecommunications Ltd",
+     "pct": 4.85
+    },
+    {
+     "symbol": "U11.SI",
+     "name": "United Overseas Bank Ltd",
+     "pct": 4.82
+    },
+    {
+     "symbol": "S63.SI",
+     "name": "Singapore Technologies Engineering Ltd",
+     "pct": 4.81
+    },
+    {
+     "symbol": "GRAB",
+     "name": "Grab Holdings Ltd Class A",
+     "pct": 4.75
+    },
+    {
+     "symbol": "BS6.SI",
+     "name": "Yangzijiang Shipbuilding (Holdings) Ltd",
+     "pct": 4.62
+    },
+    {
+     "symbol": "C6L.SI",
+     "name": "Singapore Airlines Ltd",
+     "pct": 4.61
+    }
+   ]
+  },
+  {
    "ticker": "IXC",
    "name": "iShares Global Energy ETF",
    "aum": 2308228350,
@@ -1324,6 +2300,311 @@
      "symbol": "VLO",
      "name": "Valero Energy Corp",
      "pct": 2.66
+    }
+   ]
+  },
+  {
+   "ticker": "DDWM",
+   "name": "WisdomTree Dynamic International Equity Fund",
+   "aum": 1420726780,
+   "close": 46.2,
+   "d1": 0.26,
+   "w1": -1.08,
+   "w1_prev": 3.01,
+   "holdings": [
+    {
+     "symbol": "ROP.SW",
+     "name": "Roche Holding AG Ordinary Shares new",
+     "pct": 1.55
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 1.38
+    },
+    {
+     "symbol": "ALV.DE",
+     "name": "Allianz SE",
+     "pct": 1.23
+    },
+    {
+     "symbol": "BHP.AX",
+     "name": "BHP Group Ltd",
+     "pct": 1.19
+    },
+    {
+     "symbol": "HSBA.L",
+     "name": "HSBC Holdings PLC",
+     "pct": 1.19
+    },
+    {
+     "symbol": "NESN.SW",
+     "name": "Nestle SA",
+     "pct": 1.16
+    },
+    {
+     "symbol": "ITX.MC",
+     "name": "Industria De Diseno Textil SA Share From Split",
+     "pct": 1.1
+    },
+    {
+     "symbol": "7203.T",
+     "name": "Toyota Motor Corp",
+     "pct": 1.1
+    },
+    {
+     "symbol": "NOVN.SW",
+     "name": "Novartis AG Registered Shares",
+     "pct": 1.06
+    },
+    {
+     "symbol": "8306.T",
+     "name": "Mitsubishi UFJ Financial Group Inc",
+     "pct": 0.99
+    }
+   ]
+  },
+  {
+   "ticker": "DVYE",
+   "name": "iShares Emerging Markets Dividend Index Fund Exchange Traded Fund",
+   "aum": 1080930430,
+   "close": 30.98,
+   "d1": 0.26,
+   "w1": 0.45,
+   "w1_prev": 2.53,
+   "holdings": [
+    {
+     "symbol": "2603.TW",
+     "name": "Evergreen Marine Corp (Taiwan) Ltd",
+     "pct": 4.05
+    },
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 3.76
+    },
+    {
+     "symbol": "PETR4",
+     "name": "Petroleo Brasileiro SA Petrobras",
+     "pct": 3.76
+    },
+    {
+     "symbol": "03988",
+     "name": "Bank Of China Ltd Class H",
+     "pct": 2.8
+    },
+    {
+     "symbol": "01398",
+     "name": "Industrial And Commercial Bank Of China Ltd Class H",
+     "pct": 2.78
+    },
+    {
+     "symbol": "GFNORTEO.MX",
+     "name": "Grupo Financiero Banorte SAB de CV Class O",
+     "pct": 2.61
+    },
+    {
+     "symbol": "VALE3.SA",
+     "name": "Vale SA",
+     "pct": 2.41
+    },
+    {
+     "symbol": "ITSA4",
+     "name": "Itausa Investimentos ITAU SA",
+     "pct": 2.41
+    },
+    {
+     "symbol": "1919.HK",
+     "name": "COSCO SHIPPING Holdings Co Ltd Class H",
+     "pct": 2.32
+    },
+    {
+     "symbol": "3034.TW",
+     "name": "Novatek Microelectronics Corp",
+     "pct": 2.17
+    }
+   ]
+  },
+  {
+   "ticker": "AAXJ",
+   "name": "iShares MSCI All Country Asia ex Japan ETF",
+   "aum": 3514964990,
+   "close": 97.08,
+   "d1": 0.21,
+   "w1": -1.22,
+   "w1_prev": -0.13,
+   "holdings": [
+    {
+     "symbol": "2330.TW",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+     "pct": 17.46
+    },
+    {
+     "symbol": "005930.KQ",
+     "name": "Samsung Electronics Co Ltd",
+     "pct": 6.93
+    },
+    {
+     "symbol": "000660.KQ",
+     "name": "SK hynix Inc",
+     "pct": 5.38
+    },
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 2.87
+    },
+    {
+     "symbol": "9988.HK",
+     "name": "Alibaba Group Holding Ltd Ordinary Shares",
+     "pct": 2.03
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "pct": 1.79
+    },
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 1.12
+    },
+    {
+     "symbol": "HDFCBANK.NS",
+     "name": "HDFC Bank Ltd",
+     "pct": 1.11
+    },
+    {
+     "symbol": "D05.SI",
+     "name": "DBS Group Holdings Ltd",
+     "pct": 1.09
+    },
+    {
+     "symbol": "1299.HK",
+     "name": "AIA Group Ltd",
+     "pct": 1.0
+    }
+   ]
+  },
+  {
+   "ticker": "DEM",
+   "name": "WisdomTree Emerging Markets High Dividend Fund",
+   "aum": 3901855740,
+   "close": 51.83,
+   "d1": 0.21,
+   "w1": -0.88,
+   "w1_prev": 1.97,
+   "holdings": [
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 4.12
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "pct": 2.83
+    },
+    {
+     "symbol": "01398",
+     "name": "Industrial And Commercial Bank Of China Ltd Class H",
+     "pct": 2.45
+    },
+    {
+     "symbol": "000333.SZ",
+     "name": "Midea Group Co Ltd Class A",
+     "pct": 2.33
+    },
+    {
+     "symbol": "GFNORTEO.MX",
+     "name": "Grupo Financiero Banorte SAB de CV Class O",
+     "pct": 2.22
+    },
+    {
+     "symbol": "2317.TW",
+     "name": "Hon Hai Precision Industry Co Ltd",
+     "pct": 1.94
+    },
+    {
+     "symbol": "005380.KQ",
+     "name": "Hyundai Motor Co",
+     "pct": 1.91
+    },
+    {
+     "symbol": "PETR3.SA",
+     "name": "Petroleo Brasileiro SA Petrobras",
+     "pct": 1.88
+    },
+    {
+     "symbol": "2222.SR",
+     "name": "Saudi Arabian Oil Co",
+     "pct": 1.74
+    },
+    {
+     "symbol": "02318",
+     "name": "Ping An Insurance (Group) Co. of China Ltd Class H",
+     "pct": 1.74
+    }
+   ]
+  },
+  {
+   "ticker": "FENY",
+   "name": "Fidelity MSCI Energy Index ETF",
+   "aum": 2092008830,
+   "close": 34.19,
+   "d1": 0.21,
+   "w1": 1.0,
+   "w1_prev": 3.87,
+   "holdings": [
+    {
+     "symbol": "XOM",
+     "name": "ExxonMobil Holdings Corp",
+     "pct": 22.2
+    },
+    {
+     "symbol": "CVX",
+     "name": "Chevron Corp",
+     "pct": 15.02
+    },
+    {
+     "symbol": "COP",
+     "name": "ConocoPhillips",
+     "pct": 6.52
+    },
+    {
+     "symbol": "MPC",
+     "name": "Marathon Petroleum Corp",
+     "pct": 4.21
+    },
+    {
+     "symbol": "VLO",
+     "name": "Valero Energy Corp",
+     "pct": 3.92
+    },
+    {
+     "symbol": "PSX",
+     "name": "Phillips 66",
+     "pct": 3.8
+    },
+    {
+     "symbol": "WMB",
+     "name": "Williams Companies Inc",
+     "pct": 3.21
+    },
+    {
+     "symbol": "EOG",
+     "name": "EOG Resources Inc",
+     "pct": 3.14
+    },
+    {
+     "symbol": "SLB",
+     "name": "SLB Ltd",
+     "pct": 2.84
+    },
+    {
+     "symbol": "LNG",
+     "name": "Cheniere Energy Inc",
+     "pct": 2.49
     }
    ]
   },
@@ -1511,6 +2792,67 @@
    ]
   },
   {
+   "ticker": "EEMA",
+   "name": "iShares MSCI Emerging Markets Asia ETF",
+   "aum": 762425920,
+   "close": 83.62,
+   "d1": 0.19,
+   "w1": -1.28,
+   "w1_prev": -0.11,
+   "holdings": [
+    {
+     "symbol": "2330.TW",
+     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+     "pct": 16.88
+    },
+    {
+     "symbol": "005930.KQ",
+     "name": "Samsung Electronics Co Ltd",
+     "pct": 5.65
+    },
+    {
+     "symbol": "000660.KQ",
+     "name": "SK hynix Inc",
+     "pct": 4.44
+    },
+    {
+     "symbol": "0700.HK",
+     "name": "Tencent Holdings Ltd",
+     "pct": 3.1
+    },
+    {
+     "symbol": "9988.HK",
+     "name": "Alibaba Group Holding Ltd Ordinary Shares",
+     "pct": 2.1
+    },
+    {
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "pct": 1.94
+    },
+    {
+     "symbol": "00939",
+     "name": "China Construction Bank Corp Class H",
+     "pct": 1.21
+    },
+    {
+     "symbol": "HDFCBANK.NS",
+     "name": "HDFC Bank Ltd",
+     "pct": 1.2
+    },
+    {
+     "symbol": "ICICIBANK.NS",
+     "name": "ICICI Bank Ltd",
+     "pct": 1.08
+    },
+    {
+     "symbol": "RELIANCE.NS",
+     "name": "Reliance Industries Ltd",
+     "pct": 0.96
+    }
+   ]
+  },
+  {
    "ticker": "SCHE",
    "name": "Schwab Emerging Markets Equity ETF",
    "aum": 12030612500,
@@ -1572,6 +2914,67 @@
    ]
   },
   {
+   "ticker": "EWU",
+   "name": "iShares MSCI United Kingdom ETF",
+   "aum": 3600009470,
+   "close": 45.9,
+   "d1": 0.17,
+   "w1": -1.35,
+   "w1_prev": 3.63,
+   "holdings": [
+    {
+     "symbol": "HSBA.L",
+     "name": "HSBC Holdings PLC",
+     "pct": 9.2
+    },
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell PLC",
+     "pct": 8.99
+    },
+    {
+     "symbol": "AZN.L",
+     "name": "AstraZeneca PLC",
+     "pct": 8.94
+    },
+    {
+     "symbol": "RR.L",
+     "name": "Rolls-Royce Holdings PLC",
+     "pct": 4.67
+    },
+    {
+     "symbol": "ULVR.L",
+     "name": "Unilever PLC",
+     "pct": 4.57
+    },
+    {
+     "symbol": "BATS.L",
+     "name": "British American Tobacco PLC",
+     "pct": 3.92
+    },
+    {
+     "symbol": "BP.L",
+     "name": "BP PLC",
+     "pct": 3.77
+    },
+    {
+     "symbol": "GSK.L",
+     "name": "GSK PLC",
+     "pct": 3.36
+    },
+    {
+     "symbol": "NG.L",
+     "name": "National Grid PLC",
+     "pct": 2.69
+    },
+    {
+     "symbol": "RIO.L",
+     "name": "Rio Tinto PLC Ordinary Shares",
+     "pct": 2.68
+    }
+   ]
+  },
+  {
    "ticker": "PIEQ",
    "name": "Principal International Equity ETF",
    "aum": 1303526910,
@@ -1629,6 +3032,67 @@
      "symbol": "DTG.DE",
      "name": "Daimler Truck Holding AG Ordinary Shares",
      "pct": 3.31
+    }
+   ]
+  },
+  {
+   "ticker": "EWH",
+   "name": "iShares MSCI Hong Kong Index Fund",
+   "aum": 1333076740,
+   "close": 22.16,
+   "d1": 0.14,
+   "w1": 0.09,
+   "w1_prev": 3.41,
+   "holdings": [
+    {
+     "symbol": "1299.HK",
+     "name": "AIA Group Ltd",
+     "pct": 22.02
+    },
+    {
+     "symbol": "0388.HK",
+     "name": "Hong Kong Exchanges and Clearing Ltd",
+     "pct": 14.76
+    },
+    {
+     "symbol": "0001.HK",
+     "name": "CK Hutchison Holdings Ltd",
+     "pct": 5.91
+    },
+    {
+     "symbol": "0669.HK",
+     "name": "Techtronic Industries Co Ltd",
+     "pct": 4.69
+    },
+    {
+     "symbol": "0016.HK",
+     "name": "Sun Hung Kai Properties Ltd",
+     "pct": 4.51
+    },
+    {
+     "symbol": "0002.HK",
+     "name": "CLP Holdings Ltd",
+     "pct": 4.37
+    },
+    {
+     "symbol": "2388.HK",
+     "name": "BOC Hong Kong Holdings Ltd",
+     "pct": 4.31
+    },
+    {
+     "symbol": "0823.HK",
+     "name": "Link Real Estate Investment Trust",
+     "pct": 3.82
+    },
+    {
+     "symbol": "0006.HK",
+     "name": "Power Assets Holdings Ltd",
+     "pct": 3.31
+    },
+    {
+     "symbol": "1113.HK",
+     "name": "CK Asset Holdings Ltd",
+     "pct": 3.21
     }
    ]
   },
@@ -1816,1527 +3280,63 @@
    ]
   },
   {
-   "ticker": "LVHI",
-   "name": "Franklin International Low Volatility High Dividend Index ETF",
-   "aum": 6664556000,
-   "close": 42.85,
-   "d1": 0.04,
-   "w1": -0.2,
-   "w1_prev": 3.17,
-   "holdings": [
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.59
-    },
-    {
-     "symbol": "CNQ.TO",
-     "name": "Canadian Natural Resources Ltd",
-     "pct": 2.31
-    },
-    {
-     "symbol": "SU.TO",
-     "name": "Suncor Energy Inc",
-     "pct": 2.28
-    },
-    {
-     "symbol": "ULVR.L",
-     "name": "Unilever PLC",
-     "pct": 2.24
-    },
-    {
-     "symbol": "BNS.TO",
-     "name": "Bank of Nova Scotia",
-     "pct": 2.08
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 1.97
-    },
-    {
-     "symbol": "BHP.AX",
-     "name": "BHP Group Ltd",
-     "pct": 1.93
-    },
-    {
-     "symbol": "8058.T",
-     "name": "Mitsubishi Corp",
-     "pct": 1.89
-    },
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.82
-    },
-    {
-     "symbol": "ALV.DE",
-     "name": "Allianz SE",
-     "pct": 1.78
-    }
-   ]
-  },
-  {
-   "ticker": "XSOE",
-   "name": "WisdomTree Emerging Markets Ex-State Owned Enterprises Fund",
-   "aum": 1949350400,
-   "close": 39.29,
-   "d1": 0.0,
-   "w1": -2.26,
-   "w1_prev": -0.94,
+   "ticker": "BBEM",
+   "name": "JPMorgan BetaBuilders Emerging Markets Equity ETF",
+   "aum": 858644350,
+   "close": 62.66,
+   "d1": 0.1,
+   "w1": -1.25,
+   "w1_prev": -1.08,
    "holdings": [
     {
      "symbol": "2330.TW",
      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-     "pct": 13.82
+     "pct": 14.49
     },
     {
      "symbol": "005930.KQ",
      "name": "Samsung Electronics Co Ltd",
-     "pct": 6.44
+     "pct": 5.79
     },
     {
      "symbol": "000660.KQ",
      "name": "SK hynix Inc",
-     "pct": 5.86
+     "pct": 4.55
     },
     {
      "symbol": "0700.HK",
      "name": "Tencent Holdings Ltd",
-     "pct": 2.19
-    },
-    {
-     "symbol": "2454.TW",
-     "name": "MediaTek Inc",
-     "pct": 1.87
+     "pct": 2.38
     },
     {
      "symbol": "9988.HK",
      "name": "Alibaba Group Holding Ltd Ordinary Shares",
-     "pct": 1.62
+     "pct": 1.79
     },
     {
-     "symbol": "1120.SR",
-     "name": "Al Rajhi Bank",
-     "pct": 1.17
-    },
-    {
-     "symbol": "HDFCBANK.NS",
-     "name": "HDFC Bank Ltd",
-     "pct": 1.01
-    },
-    {
-     "symbol": "RIGD",
-     "name": "Reliance Industries Ltd GDR - 144A",
-     "pct": 0.86
-    },
-    {
-     "symbol": "IBN",
-     "name": "ICICI Bank Ltd ADR",
-     "pct": 0.78
-    }
-   ]
-  },
-  {
-   "ticker": "PXH",
-   "name": "Invesco RAFI Emerging Markets ETF",
-   "aum": 1912331010,
-   "close": 26.26,
-   "d1": -0.04,
-   "w1": -0.64,
-   "w1_prev": 0.8,
-   "holdings": [
-    {
-     "symbol": "2330.TW",
-     "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-     "pct": 5.66
-    },
-    {
-     "symbol": "PETR4",
-     "name": "Petroleo Brasileiro SA Petrobras",
-     "pct": 3.84
+     "symbol": "2454.TW",
+     "name": "MediaTek Inc",
+     "pct": 1.64
     },
     {
      "symbol": "00939",
      "name": "China Construction Bank Corp Class H",
-     "pct": 2.97
-    },
-    {
-     "symbol": "9988.HK",
-     "name": "Alibaba Group Holding Ltd Ordinary Shares",
-     "pct": 2.74
-    },
-    {
-     "symbol": "2317.TW",
-     "name": "Hon Hai Precision Industry Co Ltd",
-     "pct": 2.48
-    },
-    {
-     "symbol": "01398",
-     "name": "Industrial And Commercial Bank Of China Ltd Class H",
-     "pct": 2.2
-    },
-    {
-     "symbol": "0700.HK",
-     "name": "Tencent Holdings Ltd",
-     "pct": 2.03
-    },
-    {
-     "symbol": "2454.TW",
-     "name": "MediaTek Inc",
-     "pct": 1.76
-    },
-    {
-     "symbol": "03988",
-     "name": "Bank Of China Ltd Class H",
-     "pct": 1.74
-    },
-    {
-     "symbol": "JD",
-     "name": "JD.com Inc ADR",
-     "pct": 1.71
-    }
-   ]
-  },
-  {
-   "ticker": "VSS",
-   "name": "Vanguard FTSE All-Wld ex-US SmCp Idx ETF",
-   "aum": 12815050800,
-   "close": 139.96,
-   "d1": -0.04,
-   "w1": -1.46,
-   "w1_prev": 1.73,
-   "holdings": [
-    {
-     "symbol": "STB.OL",
-     "name": "Storebrand ASA",
-     "pct": 0.23
-    },
-    {
-     "symbol": "GTT.PA",
-     "name": "Gaztransport et technigaz SA",
-     "pct": 0.2
-    },
-    {
-     "symbol": "CPX.TO",
-     "name": "Capital Power Corp",
-     "pct": 0.19
-    },
-    {
-     "symbol": "GMIN.TO",
-     "name": "G Mining Ventures Corp",
-     "pct": 0.19
-    },
-    {
-     "symbol": "ELD.TO",
-     "name": "Eldorado Gold Corp",
-     "pct": 0.19
-    },
-    {
-     "symbol": "SOBO.TO",
-     "name": "South Bow Corp",
-     "pct": 0.19
-    },
-    {
-     "symbol": "LTMC.MI",
-     "name": "Lottomatica Group SpA",
-     "pct": 0.19
-    },
-    {
-     "symbol": "DPM.TO",
-     "name": "DPM Metals Inc",
-     "pct": 0.19
-    },
-    {
-     "symbol": "AED.BR",
-     "name": "Aedifica SA",
-     "pct": 0.19
-    },
-    {
-     "symbol": "FRO",
-     "name": "Frontline PLC",
-     "pct": 0.18
-    }
-   ]
-  },
-  {
-   "ticker": "INDA",
-   "name": "iShares MSCI India ETF",
-   "aum": 7603914200,
-   "close": 51.09,
-   "d1": -0.08,
-   "w1": -1.64,
-   "w1_prev": -1.85,
-   "holdings": [
-    {
-     "symbol": "HDFCBANK.NS",
-     "name": "HDFC Bank Ltd",
-     "pct": 6.98
-    },
-    {
-     "symbol": "ICICIBANK.NS",
-     "name": "ICICI Bank Ltd",
-     "pct": 6.25
+     "pct": 1.09
     },
     {
      "symbol": "RELIANCE.NS",
      "name": "Reliance Industries Ltd",
-     "pct": 5.57
+     "pct": 0.98
     },
     {
-     "symbol": "BHARTIARTL.NS",
-     "name": "Bharti Airtel Ltd",
-     "pct": 4.22
+     "symbol": "HDFCBANK.NS",
+     "name": "HDFC Bank Ltd",
+     "pct": 0.93
     },
     {
-     "symbol": "INFY.NS",
-     "name": "Infosys Ltd",
-     "pct": 2.52
-    },
-    {
-     "symbol": "XTSLA",
-     "name": "BlackRock Cash Funds Treasury SL Agency",
-     "pct": 2.46
-    },
-    {
-     "symbol": "M&M.NS",
-     "name": "Mahindra & Mahindra Ltd",
-     "pct": 2.13
-    },
-    {
-     "symbol": "AXISBANK.BO",
-     "name": "Axis Bank Ltd",
-     "pct": 2.05
-    },
-    {
-     "symbol": "LT.NS",
-     "name": "Larsen & Toubro Ltd",
-     "pct": 1.98
-    },
-    {
-     "symbol": "KOTAKBANK.NS",
-     "name": "Kotak Mahindra Bank Ltd",
-     "pct": 1.96
-    }
-   ]
-  },
-  {
-   "ticker": "ICOW",
-   "name": "Pacer Developed Markets International Cash Cows 100 ETF",
-   "aum": 1737410050,
-   "close": 42.19,
-   "d1": -0.09,
-   "w1": -1.93,
-   "w1_prev": 3.14,
-   "holdings": [
-    {
-     "symbol": "4502.T",
-     "name": "Takeda Pharmaceutical Co Ltd",
-     "pct": 2.95
-    },
-    {
-     "symbol": "6758.T",
-     "name": "Sony Group Corp",
-     "pct": 2.55
-    },
-    {
-     "symbol": "SAN.PA",
-     "name": "Sanofi SA",
-     "pct": 2.4
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 2.26
-    },
-    {
-     "symbol": "SU.TO",
-     "name": "Suncor Energy Inc",
-     "pct": 2.14
-    },
-    {
-     "symbol": "DHL.DE",
-     "name": "DHL AG",
-     "pct": 2.13
-    },
-    {
-     "symbol": "IMB.L",
-     "name": "Imperial Brands PLC",
-     "pct": 2.13
-    },
-    {
-     "symbol": "9433.T",
-     "name": "KDDI Corp",
-     "pct": 2.11
-    },
-    {
-     "symbol": "AEM.TO",
-     "name": "Agnico Eagle Mines Ltd",
-     "pct": 2.11
-    },
-    {
-     "symbol": "4689.T",
-     "name": "LY Corp",
-     "pct": 2.06
-    }
-   ]
-  },
-  {
-   "ticker": "PGX",
-   "name": "Invesco Preferred ETF",
-   "aum": 3642297860,
-   "close": 9.56,
-   "d1": -0.1,
-   "w1": -0.31,
-   "w1_prev": -0.83,
-   "holdings": [
-    {
-     "symbol": "JPMpC",
-     "name": "JPMorgan Chase & Co 6% PRF PERPETUAL USD 25 - Dep rep 1/400 Ser EE",
-     "pct": 1.72
-    },
-    {
-     "symbol": "JPMpD",
-     "name": "JPMorgan Chase & Co Pfd",
-     "pct": 1.5
-    },
-    {
-     "symbol": "WFCpZ",
-     "name": "Wells Fargo & Co 4.75% PRF PERPETUAL USD 25 Series Z Class A",
-     "pct": 1.43
-    },
-    {
-     "symbol": "JPMpL",
-     "name": "JPMorgan Chase & Co PRF PERPETUAL USD - Ser LL 1/400th Int",
-     "pct": 1.32
-    },
-    {
-     "symbol": "JPMpM",
-     "name": "JPMorgan Chase & Co PRF PERPETUAL USD - Ser MM 1/400th",
-     "pct": 1.31
-    },
-    {
-     "symbol": "BACpB",
-     "name": "Bank of America Corp 6% PRF PERPETUAL USD 25 - Ser GG 1/1000th int",
-     "pct": 1.22
-    },
-    {
-     "symbol": "TpC",
-     "name": "AT&T Inc 4.75% PRF PERPETUAL USD 25 - 1/1000th Int Ser C",
-     "pct": 1.16
-    },
-    {
-     "symbol": "BACpM",
-     "name": "Bank of America Corp Pfd",
-     "pct": 1.13
-    },
-    {
-     "symbol": "JPMpK",
-     "name": "JPMorgan Chase & Co PRF PERPETUAL USD 25 - Ser JJ 1/400 int",
-     "pct": 1.05
-    },
-    {
-     "symbol": "COFpI",
-     "name": "Capital One Financial Corp Series I",
-     "pct": 1.05
-    }
-   ]
-  },
-  {
-   "ticker": "QAI",
-   "name": "NYLIM Hedge Multi-Strategy Tracker ETF",
-   "aum": 989874300,
-   "close": 34.45,
-   "d1": -0.14,
-   "w1": -2.93,
-   "w1_prev": 0.48,
-   "holdings": [
-    {
-     "symbol": "FLOT",
-     "name": "iShares Floating Rate Bond ETF",
-     "pct": 17.52
-    },
-    {
-     "symbol": "VGSH",
-     "name": "Vanguard Short-Term Treasury ETF",
-     "pct": 14.38
-    },
-    {
-     "symbol": "VEA",
-     "name": "Vanguard FTSE Developed Markets ETF",
-     "pct": 8.71
-    },
-    {
-     "symbol": "FLBL",
-     "name": "Franklin Senior Loan ETF",
-     "pct": 8.52
-    },
-    {
-     "symbol": "FLRN",
-     "name": "State Street® SPDR® Blmbg InvGrdFltRtETF",
-     "pct": 5.51
-    },
-    {
-     "symbol": "IJR",
-     "name": "iShares Core S&P Small-Cap ETF",
-     "pct": 4.65
-    },
-    {
-     "symbol": "EMXC",
-     "name": "iShares MSCI Emerging Mkts ex China ETF",
-     "pct": 4.48
-    },
-    {
-     "symbol": "DBMF",
-     "name": "iMGP DBi Managed Futures Strategy ETF",
-     "pct": 3.54
-    },
-    {
-     "symbol": "ICVT",
-     "name": "iShares Convertible Bond ETF",
-     "pct": 3.26
-    },
-    {
-     "symbol": "XLC",
-     "name": "State Street® CommServSelSectSPDR®ETF",
-     "pct": 3.21
-    }
-   ]
-  },
-  {
-   "ticker": "HEDJ",
-   "name": "WisdomTree Europe Hedged Equity Fund",
-   "aum": 1745671300,
-   "close": 58.02,
-   "d1": -0.15,
-   "w1": -1.07,
-   "w1_prev": 3.33,
-   "holdings": [
-    {
-     "symbol": "SAN.PA",
-     "name": "Sanofi SA",
-     "pct": 5.49
-    },
-    {
-     "symbol": "MC.PA",
-     "name": "Lvmh Moet Hennessy Louis Vuitton SE",
-     "pct": 4.85
-    },
-    {
-     "symbol": "DTE.DE",
-     "name": "Deutsche Telekom AG",
-     "pct": 4.51
-    },
-    {
-     "symbol": "BBVA.MC",
-     "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 4.29
-    },
-    {
-     "symbol": "SAN.MC",
-     "name": "Banco Santander SA",
-     "pct": 3.9
-    },
-    {
-     "symbol": "OR.PA",
-     "name": "L'Oreal SA",
-     "pct": 3.56
-    },
-    {
-     "symbol": "SIE.DE",
-     "name": "Siemens AG",
-     "pct": 3.41
-    },
-    {
-     "symbol": "ABI.BR",
-     "name": "Anheuser-Busch InBev SA/NV",
-     "pct": 3.23
-    },
-    {
-     "symbol": "ASML.AS",
-     "name": "ASML Holding NV",
-     "pct": 3.17
-    },
-    {
-     "symbol": "SAP.DE",
-     "name": "SAP SE",
-     "pct": 2.8
-    }
-   ]
-  },
-  {
-   "ticker": "VAW",
-   "name": "Vanguard Materials ETF",
-   "aum": 4265338110,
-   "close": 214.81,
-   "d1": -0.15,
-   "w1": -1.67,
-   "w1_prev": 2.28,
-   "holdings": [
-    {
-     "symbol": "LIN",
-     "name": "Linde PLC",
-     "pct": 16.99
-    },
-    {
-     "symbol": "NEM",
-     "name": "Newmont Corp",
-     "pct": 7.68
-    },
-    {
-     "symbol": "SHW",
-     "name": "Sherwin-Williams Co",
-     "pct": 5.66
-    },
-    {
-     "symbol": "ECL",
-     "name": "Ecolab Inc",
-     "pct": 5.46
-    },
-    {
-     "symbol": "FCX",
-     "name": "Freeport-McMoRan Inc",
-     "pct": 5.07
-    },
-    {
-     "symbol": "CRH",
-     "name": "CRH PLC",
-     "pct": 4.49
-    },
-    {
-     "symbol": "APD",
-     "name": "Air Products and Chemicals Inc",
-     "pct": 4.3
-    },
-    {
-     "symbol": "NUE",
-     "name": "Nucor Corp",
-     "pct": 4.0
-    },
-    {
-     "symbol": "VMC",
-     "name": "Vulcan Materials Co",
-     "pct": 2.63
-    },
-    {
-     "symbol": "MLM",
-     "name": "Martin Marietta Materials Inc",
-     "pct": 2.27
-    }
-   ]
-  },
-  {
-   "ticker": "INFL",
-   "name": "Horizon Kinetics Inflation Beneficiaries ETF",
-   "aum": 1517166210,
-   "close": 50.87,
-   "d1": -0.16,
-   "w1": -0.97,
-   "w1_prev": 2.68,
-   "holdings": [
-    {
-     "symbol": "LB",
-     "name": "LandBridge Corp Class A shares",
-     "pct": 6.68
-    },
-    {
-     "symbol": "WPM.TO",
-     "name": "Wheaton Precious Metals Corp",
-     "pct": 6.1
-    },
-    {
-     "symbol": "FNV.TO",
-     "name": "Franco-Nevada Corp",
-     "pct": 5.81
-    },
-    {
-     "symbol": "ICE",
-     "name": "Intercontinental Exchange Inc",
-     "pct": 5.31
-    },
-    {
-     "symbol": "PSK.TO",
-     "name": "PrairieSky Royalty Ltd",
-     "pct": 5.21
-    },
-    {
-     "symbol": "WBI",
-     "name": "WaterBridge Infrastructure LLC Ordinary Shares - Class A",
-     "pct": 4.49
-    },
-    {
-     "symbol": "OR.TO",
-     "name": "OR Royalties Inc",
-     "pct": 3.84
-    },
-    {
-     "symbol": "TPL",
-     "name": "Texas Pacific Land Corp",
-     "pct": 3.71
-    },
-    {
-     "symbol": "PBT",
-     "name": "Permian Basin Royalty Trust",
-     "pct": 3.38
-    },
-    {
-     "symbol": "DB1.DE",
-     "name": "Deutsche Boerse AG",
-     "pct": 3.31
-    }
-   ]
-  },
-  {
-   "ticker": "JDVI",
-   "name": "John Hancock Disciplined Value International Select ETF",
-   "aum": 818087550,
-   "close": 36.3,
-   "d1": -0.17,
-   "w1": -2.29,
-   "w1_prev": 2.17,
-   "holdings": [
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 5.27
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 4.84
-    },
-    {
-     "symbol": "NTR.TO",
-     "name": "Nutrien Ltd",
-     "pct": 4.64
-    },
-    {
-     "symbol": "6501.T",
-     "name": "Hitachi Ltd",
-     "pct": 4.6
-    },
-    {
-     "symbol": "6758.T",
-     "name": "Sony Group Corp",
-     "pct": 4.24
-    },
-    {
-     "symbol": "8316.T",
-     "name": "Sumitomo Mitsui Financial Group Inc",
-     "pct": 4.09
-    },
-    {
-     "symbol": "K.TO",
-     "name": "Kinross Gold Corp",
-     "pct": 3.83
-    },
-    {
-     "symbol": "SMSN",
-     "name": "Samsung Electronics Co Ltd DR",
-     "pct": 3.8
-    },
-    {
-     "symbol": "TECK-B.TO",
-     "name": "Teck Resources Ltd Class B (Sub Voting)",
-     "pct": 3.2
-    },
-    {
-     "symbol": "6723.T",
-     "name": "Renesas Electronics Corp",
-     "pct": 3.19
-    }
-   ]
-  },
-  {
-   "ticker": "IDV",
-   "name": "iShares International Select Dividend ETF",
-   "aum": 8052687400,
-   "close": 40.55,
-   "d1": -0.2,
-   "w1": -1.39,
-   "w1_prev": 4.47,
-   "holdings": [
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 4.94
-    },
-    {
-     "symbol": "BATS.L",
-     "name": "British American Tobacco PLC",
-     "pct": 4.05
-    },
-    {
-     "symbol": "ENEL.MI",
-     "name": "Enel SpA",
-     "pct": 3.06
-    },
-    {
-     "symbol": "ENI.MI",
-     "name": "Eni SpA",
-     "pct": 3.03
-    },
-    {
-     "symbol": "REP.MC",
-     "name": "Repsol SA",
-     "pct": 2.4
-    },
-    {
-     "symbol": "RIO.L",
-     "name": "Rio Tinto PLC Ordinary Shares",
-     "pct": 2.33
-    },
-    {
-     "symbol": "ZURN.SW",
-     "name": "Zurich Insurance Group AG",
-     "pct": 2.24
-    },
-    {
-     "symbol": "IMB.L",
-     "name": "Imperial Brands PLC",
-     "pct": 2.08
-    },
-    {
-     "symbol": "TEF.MC",
-     "name": "Telefonica SA",
-     "pct": 2.06
-    },
-    {
-     "symbol": "OMV.VI",
-     "name": "OMV AG",
-     "pct": 1.95
-    }
-   ]
-  },
-  {
-   "ticker": "SDIV",
-   "name": "Global X SuperDividend ETF",
-   "aum": 1003802690,
-   "close": 20.57,
-   "d1": -0.24,
-   "w1": -1.86,
-   "w1_prev": 3.2,
-   "holdings": [
-    {
-     "symbol": "TFG-R",
-     "name": "Thai Foods Group PCL Units Non-Voting Depository Receipts",
-     "pct": 1.98
-    },
-    {
-     "symbol": "PRGO",
-     "name": "Perrigo Co PLC",
-     "pct": 1.73
-    },
-    {
-     "symbol": "VCT.L",
-     "name": "Victrex PLC",
-     "pct": 1.72
-    },
-    {
-     "symbol": "RHI",
-     "name": "Robert Half Inc",
-     "pct": 1.71
-    },
-    {
-     "symbol": "NAT",
-     "name": "Nordic American Tankers Ltd",
-     "pct": 1.69
-    },
-    {
-     "symbol": "PK",
-     "name": "Park Hotels & Resorts Inc",
-     "pct": 1.66
-    },
-    {
-     "symbol": "HAUTO.OL",
-     "name": "Hoegh Autoliners ASA",
-     "pct": 1.62
-    },
-    {
-     "symbol": "DNO.OL",
-     "name": "DNO ASA",
-     "pct": 1.52
-    },
-    {
-     "symbol": "INTB3.SA",
-     "name": "Intelbras SA Ordinary Shares",
-     "pct": 1.5
-    },
-    {
-     "symbol": "VARO.ST",
-     "name": "Var Energi ASA",
-     "pct": 1.48
-    }
-   ]
-  },
-  {
-   "ticker": "XLP",
-   "name": "State Street Consumer Staples Select Sector SPDR ETF",
-   "aum": 16066493400,
-   "close": 87.88,
-   "d1": -0.25,
-   "w1": -1.27,
-   "w1_prev": -0.15,
-   "holdings": [
-    {
-     "symbol": "WMT",
-     "name": "Walmart Inc",
-     "pct": 11.55
-    },
-    {
-     "symbol": "COST",
-     "name": "Costco Wholesale Corp",
-     "pct": 9.54
-    },
-    {
-     "symbol": "PG",
-     "name": "Procter & Gamble Co",
-     "pct": 8.01
-    },
-    {
-     "symbol": "KO",
-     "name": "Coca-Cola Co",
-     "pct": 7.4
-    },
-    {
-     "symbol": "PM",
-     "name": "Philip Morris International Inc",
-     "pct": 5.68
-    },
-    {
-     "symbol": "MO",
-     "name": "Altria Group Inc",
-     "pct": 4.53
-    },
-    {
-     "symbol": "CL",
-     "name": "Colgate-Palmolive Co",
-     "pct": 4.51
-    },
-    {
-     "symbol": "TGT",
-     "name": "Target Corp",
-     "pct": 4.37
-    },
-    {
-     "symbol": "MDLZ",
-     "name": "Mondelez International Inc Class A",
-     "pct": 4.32
-    },
-    {
-     "symbol": "PEP",
-     "name": "PepsiCo Inc",
-     "pct": 4.18
-    }
-   ]
-  },
-  {
-   "ticker": "IHDG",
-   "name": "WisdomTree International Hedged Quality Dividend Growth Fund",
-   "aum": 2066703230,
-   "close": 52.79,
-   "d1": -0.26,
-   "w1": -1.29,
-   "w1_prev": 2.85,
-   "holdings": [
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 3.4
-    },
-    {
-     "symbol": "7203.T",
-     "name": "Toyota Motor Corp",
-     "pct": 3.21
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 3.17
-    },
-    {
-     "symbol": "NOVO-B.CO",
-     "name": "Novo Nordisk AS Class B",
-     "pct": 2.84
-    },
-    {
-     "symbol": "AZN.L",
-     "name": "AstraZeneca PLC",
-     "pct": 2.76
-    },
-    {
-     "symbol": "ITX.MC",
-     "name": "Industria De Diseno Textil SA Share From Split",
-     "pct": 2.46
-    },
-    {
-     "symbol": "OR.PA",
-     "name": "L'Oreal SA",
-     "pct": 2.45
-    },
-    {
-     "symbol": "BBVA.MC",
-     "name": "Banco Bilbao Vizcaya Argentaria SA",
-     "pct": 2.43
-    },
-    {
-     "symbol": "MC.PA",
-     "name": "Lvmh Moet Hennessy Louis Vuitton SE",
-     "pct": 2.42
-    },
-    {
-     "symbol": "ULVR.L",
-     "name": "Unilever PLC",
-     "pct": 2.36
-    }
-   ]
-  },
-  {
-   "ticker": "VDC",
-   "name": "Vanguard Consumer Staples ETF",
-   "aum": 9966519300,
-   "close": 240.3,
-   "d1": -0.29,
-   "w1": -1.27,
-   "w1_prev": 1.0,
-   "holdings": [
-    {
-     "symbol": "WMT",
-     "name": "Walmart Inc",
-     "pct": 14.52
-    },
-    {
-     "symbol": "COST",
-     "name": "Costco Wholesale Corp",
-     "pct": 12.04
-    },
-    {
-     "symbol": "PG",
-     "name": "Procter & Gamble Co",
-     "pct": 9.79
-    },
-    {
-     "symbol": "KO",
-     "name": "Coca-Cola Co",
-     "pct": 8.99
-    },
-    {
-     "symbol": "PEP",
-     "name": "PepsiCo Inc",
-     "pct": 4.54
-    },
-    {
-     "symbol": "PM",
-     "name": "Philip Morris International Inc",
-     "pct": 4.3
-    },
-    {
-     "symbol": "MO",
-     "name": "Altria Group Inc",
-     "pct": 3.87
-    },
-    {
-     "symbol": "MDLZ",
-     "name": "Mondelez International Inc Class A",
-     "pct": 2.65
-    },
-    {
-     "symbol": "TGT",
-     "name": "Target Corp",
-     "pct": 2.41
-    },
-    {
-     "symbol": "CL",
-     "name": "Colgate-Palmolive Co",
-     "pct": 2.34
-    }
-   ]
-  },
-  {
-   "ticker": "IHF",
-   "name": "iShares U.S. Health Care Providers ETF",
-   "aum": 1415834110,
-   "close": 56.29,
-   "d1": -0.3,
-   "w1": -0.62,
-   "w1_prev": 1.8,
-   "holdings": [
-    {
-     "symbol": "UNH",
-     "name": "UnitedHealth Group Inc",
-     "pct": 20.51
-    },
-    {
-     "symbol": "CVS",
-     "name": "CVS Health Corp",
-     "pct": 11.53
-    },
-    {
-     "symbol": "ELV",
-     "name": "Elevance Health Inc",
-     "pct": 9.23
-    },
-    {
-     "symbol": "HCA",
-     "name": "HCA Healthcare Inc",
-     "pct": 5.28
-    },
-    {
-     "symbol": "HUM",
-     "name": "Humana Inc",
-     "pct": 4.69
-    },
-    {
-     "symbol": "VEEV",
-     "name": "Veeva Systems Inc Class A",
-     "pct": 4.61
-    },
-    {
-     "symbol": "CI",
-     "name": "The Cigna Group",
-     "pct": 4.43
-    },
-    {
-     "symbol": "CNC",
-     "name": "Centene Corp",
-     "pct": 4.3
-    },
-    {
-     "symbol": "LH",
-     "name": "Labcorp Holdings Inc",
-     "pct": 3.93
-    },
-    {
-     "symbol": "DGX",
-     "name": "Quest Diagnostics Inc",
-     "pct": 3.79
-    }
-   ]
-  },
-  {
-   "ticker": "IVLU",
-   "name": "iShares MSCI Intl Value Factor ETF",
-   "aum": 4502385200,
-   "close": 40.41,
-   "d1": -0.3,
-   "w1": -1.17,
-   "w1_prev": 3.55,
-   "holdings": [
-    {
-     "symbol": "7203.T",
-     "name": "Toyota Motor Corp",
-     "pct": 2.43
-    },
-    {
-     "symbol": "HSBA.L",
-     "name": "HSBC Holdings PLC",
-     "pct": 1.97
-    },
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 1.72
-    },
-    {
-     "symbol": "SAN.PA",
-     "name": "Sanofi SA",
-     "pct": 1.66
-    },
-    {
-     "symbol": "BNP.PA",
-     "name": "BNP Paribas Act. Cat.A",
-     "pct": 1.63
-    },
-    {
-     "symbol": "BATS.L",
-     "name": "British American Tobacco PLC",
-     "pct": 1.61
-    },
-    {
-     "symbol": "SAN.MC",
-     "name": "Banco Santander SA",
-     "pct": 1.58
-    },
-    {
-     "symbol": "285A.T",
-     "name": "Kioxia Holdings Corp Ordinary Shares",
-     "pct": 1.4
-    },
-    {
-     "symbol": "ROP.SW",
-     "name": "Roche Holding AG Ordinary Shares new",
-     "pct": 1.35
-    },
-    {
-     "symbol": "SIE.DE",
-     "name": "Siemens AG",
-     "pct": 1.26
-    }
-   ]
-  },
-  {
-   "ticker": "MOO",
-   "name": "VanEck Agribusiness ETF",
-   "aum": 997450110,
-   "close": 77.39,
-   "d1": -0.3,
-   "w1": -1.49,
-   "w1_prev": 0.89,
-   "holdings": [
-    {
-     "symbol": "BAYN.DE",
-     "name": "Bayer AG",
-     "pct": 8.79
-    },
-    {
-     "symbol": "DE",
-     "name": "Deere & Co",
-     "pct": 8.51
-    },
-    {
-     "symbol": "ZTS",
-     "name": "Zoetis Inc Class A",
-     "pct": 6.67
-    },
-    {
-     "symbol": "VYLR",
-     "name": "Vylor Inc",
-     "pct": 6.15
-    },
-    {
-     "symbol": "NTR.TO",
-     "name": "Nutrien Ltd",
-     "pct": 5.93
-    },
-    {
-     "symbol": "ADM",
-     "name": "Archer-Daniels-Midland Co",
-     "pct": 5.08
-    },
-    {
-     "symbol": "6326.T",
-     "name": "Kubota Corp",
-     "pct": 4.63
-    },
-    {
-     "symbol": "TSN",
-     "name": "Tyson Foods Inc Class A",
-     "pct": 4.58
-    },
-    {
-     "symbol": "CF",
-     "name": "CF Industries Holdings Inc",
-     "pct": 4.23
-    },
-    {
-     "symbol": "MOWI.OL",
-     "name": "Mowi ASA",
-     "pct": 3.56
-    }
-   ]
-  },
-  {
-   "ticker": "IPAC",
-   "name": "iShares Core MSCI Pacific ETF",
-   "aum": 2597485570,
-   "close": 78.56,
-   "d1": -0.32,
-   "w1": -0.68,
-   "w1_prev": 1.95,
-   "holdings": [
-    {
-     "symbol": "8306.T",
-     "name": "Mitsubishi UFJ Financial Group Inc",
-     "pct": 2.45
-    },
-    {
-     "symbol": "7203.T",
-     "name": "Toyota Motor Corp",
-     "pct": 2.29
-    },
-    {
-     "symbol": "CBA.AX",
-     "name": "Commonwealth Bank of Australia",
-     "pct": 2.13
-    },
-    {
-     "symbol": "BHP.AX",
-     "name": "BHP Group Ltd",
-     "pct": 2.11
-    },
-    {
-     "symbol": "6758.T",
-     "name": "Sony Group Corp",
-     "pct": 1.84
-    },
-    {
-     "symbol": "6501.T",
-     "name": "Hitachi Ltd",
-     "pct": 1.72
-    },
-    {
-     "symbol": "6098.T",
-     "name": "Recruit Holdings Co Ltd",
-     "pct": 1.61
-    },
-    {
-     "symbol": "8316.T",
-     "name": "Sumitomo Mitsui Financial Group Inc",
-     "pct": 1.58
-    },
-    {
-     "symbol": "6857.T",
-     "name": "Advantest Corp",
-     "pct": 1.46
-    },
-    {
-     "symbol": "8035.T",
-     "name": "Tokyo Electron Ltd",
-     "pct": 1.37
-    }
-   ]
-  },
-  {
-   "ticker": "KBE",
-   "name": "State Street SPDR S&P Bank ETF",
-   "aum": 1390017020,
-   "close": 56.06,
-   "d1": -0.32,
-   "w1": -2.57,
-   "w1_prev": 0.86,
-   "holdings": [
-    {
-     "symbol": "CBC",
-     "name": "Central Bancompany Inc Class A",
-     "pct": 1.12
-    },
-    {
-     "symbol": "RKT",
-     "name": "Rocket Companies Inc Ordinary Shares Class A",
-     "pct": 1.08
-    },
-    {
-     "symbol": "BANF",
-     "name": "BancFirst Corp",
-     "pct": 1.08
-    },
-    {
-     "symbol": "CRBG",
-     "name": "Corebridge Financial Inc",
-     "pct": 1.05
-    },
-    {
-     "symbol": "EQH",
-     "name": "Equitable Holdings Inc",
-     "pct": 1.05
-    },
-    {
-     "symbol": "FCNCA",
-     "name": "First Citizens BancShares Inc Class A",
-     "pct": 1.04
-    },
-    {
-     "symbol": "CUBI",
-     "name": "Customers Bancorp Inc",
-     "pct": 1.03
-    },
-    {
-     "symbol": "WD",
-     "name": "Walker & Dunlop Inc",
-     "pct": 1.03
-    },
-    {
-     "symbol": "VLY",
-     "name": "Valley National Bancorp",
-     "pct": 1.01
-    },
-    {
-     "symbol": "CATY",
-     "name": "Cathay General Bancorp",
-     "pct": 1.01
-    }
-   ]
-  },
-  {
-   "ticker": "HDEF",
-   "name": "Xtrackers MSCI EAFE High Dividend Yield Equity ETF",
-   "aum": 2304663040,
-   "close": 33.5,
-   "d1": -0.33,
-   "w1": -1.33,
-   "w1_prev": 3.89,
-   "holdings": [
-    {
-     "symbol": "SHEL.L",
-     "name": "Shell PLC",
-     "pct": 5.01
-    },
-    {
-     "symbol": "NESN.SW",
-     "name": "Nestle SA",
-     "pct": 4.98
-    },
-    {
-     "symbol": "ALV.DE",
-     "name": "Allianz SE",
-     "pct": 4.78
-    },
-    {
-     "symbol": "NOVN.SW",
-     "name": "Novartis AG Registered Shares",
-     "pct": 4.71
-    },
-    {
-     "symbol": "TTE.PA",
-     "name": "TotalEnergies SE",
-     "pct": 4.13
-    },
-    {
-     "symbol": "IBE.MC",
-     "name": "Iberdrola SA",
-     "pct": 3.91
-    },
-    {
-     "symbol": "ULVR.L",
-     "name": "Unilever PLC",
-     "pct": 3.46
-    },
-    {
-     "symbol": "NOVO-B.CO",
-     "name": "Novo Nordisk AS Class B",
-     "pct": 3.25
-    },
-    {
-     "symbol": "BATS.L",
-     "name": "British American Tobacco PLC",
-     "pct": 2.96
-    },
-    {
-     "symbol": "SAN.PA",
-     "name": "Sanofi SA",
-     "pct": 2.87
-    }
-   ]
-  },
-  {
-   "ticker": "OIH",
-   "name": "VanEck Oil Services ETF",
-   "aum": 1579758080,
-   "close": 347.71,
-   "d1": -0.33,
-   "w1": -1.18,
-   "w1_prev": 1.07,
-   "holdings": [
-    {
-     "symbol": "SLB",
-     "name": "SLB Ltd",
-     "pct": 20.95
-    },
-    {
-     "symbol": "BKR",
-     "name": "Baker Hughes Co Class A",
-     "pct": 10.7
-    },
-    {
-     "symbol": "HAL",
-     "name": "Halliburton Co",
-     "pct": 6.76
-    },
-    {
-     "symbol": "FTI",
-     "name": "TechnipFMC PLC",
-     "pct": 6.21
-    },
-    {
-     "symbol": "TS",
-     "name": "Tenaris SA ADR",
-     "pct": 5.93
-    },
-    {
-     "symbol": "RIG",
-     "name": "Transocean Ltd",
-     "pct": 4.92
-    },
-    {
-     "symbol": "SEI",
-     "name": "Solaris Energy Infrastructure Inc Class A",
-     "pct": 4.87
-    },
-    {
-     "symbol": "WFRD",
-     "name": "Weatherford International Corp Ordinary Shares - New",
-     "pct": 4.69
-    },
-    {
-     "symbol": "NOV",
-     "name": "NOV Inc",
-     "pct": 4.05
-    },
-    {
-     "symbol": "NE",
-     "name": "Noble Corp PLC Class A",
-     "pct": 3.97
-    }
-   ]
-  },
-  {
-   "ticker": "KXI",
-   "name": "iShares Global Consumer Staples ETF",
-   "aum": 1166856450,
-   "close": 70.03,
-   "d1": -0.34,
-   "w1": -1.64,
-   "w1_prev": 1.89,
-   "holdings": [
-    {
-     "symbol": "WMT",
-     "name": "Walmart Inc",
-     "pct": 7.72
-    },
-    {
-     "symbol": "COST",
-     "name": "Costco Wholesale Corp",
-     "pct": 6.38
-    },
-    {
-     "symbol": "PG",
-     "name": "Procter & Gamble Co",
-     "pct": 5.36
-    },
-    {
-     "symbol": "KO",
-     "name": "Coca-Cola Co",
-     "pct": 4.93
-    },
-    {
-     "symbol": "NESN.SW",
-     "name": "Nestle SA",
-     "pct": 4.46
-    },
-    {
-     "symbol": "PEP",
-     "name": "PepsiCo Inc",
-     "pct": 4.23
-    },
-    {
-     "symbol": "PM",
-     "name": "Philip Morris International Inc",
-     "pct": 4.07
-    },
-    {
-     "symbol": "ULVR.L",
-     "name": "Unilever PLC",
-     "pct": 3.62
-    },
-    {
-     "symbol": "BATS.L",
-     "name": "British American Tobacco PLC",
-     "pct": 3.37
-    },
-    {
-     "symbol": "MO",
-     "name": "Altria Group Inc",
-     "pct": 3.31
+     "symbol": "MGMXX",
+     "name": "JPMorgan US Government MMkt IM",
+     "pct": 0.88
     }
    ]
   }
@@ -6460,10 +6460,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       917782016
-      ],
-      [
        "2026-12-10",
        917782016
       ],
@@ -6517,6 +6513,10 @@
       ],
       [
        "2026-12-30",
+       917782016
+      ],
+      [
+       "2026-12-31",
        917782016
       ]
      ]
@@ -6583,10 +6583,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       393100000
-      ],
-      [
        "2026-12-10",
        393100000
       ],
@@ -6640,6 +6636,10 @@
       ],
       [
        "2026-12-30",
+       393100000
+      ],
+      [
+       "2026-12-31",
        393100000
       ]
      ]
@@ -6706,10 +6706,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       87559000
-      ],
-      [
        "2026-12-10",
        90373000
       ],
@@ -6764,6 +6760,10 @@
       [
        "2026-12-30",
        88216000
+      ],
+      [
+       "2026-12-31",
+       89088000
       ]
      ]
     },
@@ -6829,10 +6829,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       281049984
-      ],
-      [
        "2026-12-10",
        281049984
       ],
@@ -6886,6 +6882,10 @@
       ],
       [
        "2026-12-30",
+       281049984
+      ],
+      [
+       "2026-12-31",
        281049984
       ]
      ]
@@ -6958,10 +6958,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       689805000
-      ],
-      [
        "2026-12-10",
        713480000
       ],
@@ -7016,6 +7012,10 @@
       [
        "2026-12-30",
        661750000
+      ],
+      [
+       "2026-12-31",
+       665734000
       ]
      ]
     },
@@ -7081,10 +7081,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       196793000
-      ],
-      [
        "2026-12-10",
        201827000
       ],
@@ -7139,6 +7135,10 @@
       [
        "2026-12-30",
        194813000
+      ],
+      [
+       "2026-12-31",
+       195980000
       ]
      ]
     },
@@ -7204,10 +7204,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       210172000
-      ],
-      [
        "2026-12-10",
        210172000
       ],
@@ -7261,6 +7257,10 @@
       ],
       [
        "2026-12-30",
+       210172000
+      ],
+      [
+       "2026-12-31",
        210172000
       ]
      ]
@@ -7327,10 +7327,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       186424000
-      ],
-      [
        "2026-12-10",
        186424000
       ],
@@ -7384,6 +7380,10 @@
       ],
       [
        "2026-12-30",
+       186424000
+      ],
+      [
+       "2026-12-31",
        186424000
       ]
      ]
@@ -7450,10 +7450,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       883444992
-      ],
-      [
        "2026-12-10",
        883444992
       ],
@@ -7507,6 +7503,10 @@
       ],
       [
        "2026-12-30",
+       883444992
+      ],
+      [
+       "2026-12-31",
        883444992
       ]
      ]
@@ -7573,10 +7573,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       255804000
-      ],
-      [
        "2026-12-10",
        263610000
       ],
@@ -7631,6 +7627,10 @@
       [
        "2026-12-30",
        260647000
+      ],
+      [
+       "2026-12-31",
+       262127000
       ]
      ]
     },
@@ -7696,10 +7696,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       136626000
-      ],
-      [
        "2026-12-10",
        136626000
       ],
@@ -7753,6 +7749,10 @@
       ],
       [
        "2026-12-30",
+       136626000
+      ],
+      [
+       "2026-12-31",
        136626000
       ]
      ]
@@ -7819,10 +7819,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       71923696
-      ],
-      [
        "2026-12-10",
        71923696
       ],
@@ -7876,6 +7872,10 @@
       ],
       [
        "2026-12-30",
+       71923696
+      ],
+      [
+       "2026-12-31",
        71923696
       ]
      ]
@@ -7942,10 +7942,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       163274000
-      ],
-      [
        "2026-12-10",
        163274000
       ],
@@ -7999,6 +7995,10 @@
       ],
       [
        "2026-12-30",
+       163274000
+      ],
+      [
+       "2026-12-31",
        163274000
       ]
      ]
@@ -8065,10 +8065,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       187139000
-      ],
-      [
        "2026-12-10",
        190213000
       ],
@@ -8123,6 +8119,10 @@
       [
        "2026-12-30",
        183888000
+      ],
+      [
+       "2026-12-31",
+       186289000
       ]
      ]
     },
@@ -8188,10 +8188,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       201290000
-      ],
-      [
        "2026-12-10",
        205494000
       ],
@@ -8246,6 +8242,10 @@
       [
        "2026-12-30",
        194050000
+      ],
+      [
+       "2026-12-31",
+       196494000
       ]
      ]
     }
@@ -8317,10 +8317,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       7650000
-      ],
-      [
        "2026-12-10",
        7650000
       ],
@@ -8374,6 +8370,10 @@
       ],
       [
        "2026-12-30",
+       7650000
+      ],
+      [
+       "2026-12-31",
        7650000
       ]
      ]
@@ -8440,10 +8440,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       12500000
-      ],
-      [
        "2026-12-10",
        12500000
       ],
@@ -8497,6 +8493,10 @@
       ],
       [
        "2026-12-30",
+       12500000
+      ],
+      [
+       "2026-12-31",
        12500000
       ]
      ]
@@ -8563,10 +8563,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       164001000
-      ],
-      [
        "2026-12-10",
        173774000
       ],
@@ -8621,6 +8617,10 @@
       [
        "2026-12-30",
        153106000
+      ],
+      [
+       "2026-12-31",
+       148775000
       ]
      ]
     },
@@ -8686,10 +8686,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       4908000
-      ],
-      [
        "2026-12-10",
        5316000
       ],
@@ -8744,6 +8740,10 @@
       [
        "2026-12-30",
        4556000
+      ],
+      [
+       "2026-12-31",
+       4346000
       ]
      ]
     },
@@ -8809,10 +8809,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       37807000
-      ],
-      [
        "2026-12-10",
        40157000
       ],
@@ -8867,6 +8863,10 @@
       [
        "2026-12-30",
        37219000
+      ],
+      [
+       "2026-12-31",
+       37804000
       ]
      ]
     },
@@ -8882,59 +8882,55 @@
       {
        "symbol": "LLY",
        "name": "Eli Lilly and Co",
-       "pct": 22.74
+       "pct": 22.78
       },
       {
        "symbol": "MRK",
        "name": "Merck & Co Inc",
-       "pct": 11.83
+       "pct": 11.9
       },
       {
        "symbol": "NVO",
        "name": "Novo Nordisk AS ADR",
-       "pct": 5.54
+       "pct": 5.55
       },
       {
        "symbol": "MCK",
        "name": "McKesson Corp",
-       "pct": 4.98
+       "pct": 4.99
       },
       {
        "symbol": "PFE",
        "name": "Pfizer Inc",
-       "pct": 4.71
+       "pct": 4.73
       },
       {
        "symbol": "COR",
        "name": "Cencora Inc",
-       "pct": 4.53
-      },
-      {
-       "symbol": "TEVA.TA",
-       "name": "Teva Pharmaceutical Industries Ltd",
-       "pct": 4.38
+       "pct": 4.46
       },
       {
        "symbol": "BMY",
        "name": "Bristol-Myers Squibb Co",
-       "pct": 4.35
+       "pct": 4.43
+      },
+      {
+       "symbol": "TEVA.TA",
+       "name": "Teva Pharmaceutical Industries Ltd",
+       "pct": 4.4
       },
       {
        "symbol": "GSK",
        "name": "GSK PLC ADR",
-       "pct": 4.33
+       "pct": 4.34
       },
       {
        "symbol": "SNY",
        "name": "Sanofi SA ADR",
-       "pct": 3.95
+       "pct": 3.98
       }
      ],
      "shares": [
-      [
-       "2026-12-09",
-       11547000
-      ],
       [
        "2026-12-10",
        11547000
@@ -8989,6 +8985,10 @@
       ],
       [
        "2026-12-30",
+       11547000
+      ],
+      [
+       "2026-12-31",
        11547000
       ]
      ]
@@ -9055,10 +9055,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       1262000
-      ],
-      [
        "2026-12-10",
        1284000
       ],
@@ -9113,6 +9109,10 @@
       [
        "2026-12-30",
        1286000
+      ],
+      [
+       "2026-12-31",
+       1314000
       ]
      ]
     },
@@ -9178,10 +9178,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       29588000
-      ],
-      [
        "2026-12-10",
        29648000
       ],
@@ -9236,6 +9232,10 @@
       [
        "2026-12-30",
        29177000
+      ],
+      [
+       "2026-12-31",
+       28813000
       ]
      ]
     },
@@ -9301,10 +9301,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       161283000
-      ],
-      [
        "2026-12-10",
        161519000
       ],
@@ -9359,6 +9355,10 @@
       [
        "2026-12-30",
        155895000
+      ],
+      [
+       "2026-12-31",
+       156272000
       ]
      ]
     },
@@ -9424,10 +9424,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       10471000
-      ],
-      [
        "2026-12-10",
        10498000
       ],
@@ -9482,6 +9478,10 @@
       [
        "2026-12-30",
        10109000
+      ],
+      [
+       "2026-12-31",
+       10225000
       ]
      ]
     }
@@ -9553,10 +9553,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       237000
-      ],
-      [
        "2026-12-10",
        234000
       ],
@@ -9611,6 +9607,10 @@
       [
        "2026-12-30",
        237000
+      ],
+      [
+       "2026-12-31",
+       236000
       ]
      ]
     },
@@ -9676,10 +9676,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       87000
-      ],
-      [
        "2026-12-10",
        88000
       ],
@@ -9734,6 +9730,10 @@
       [
        "2026-12-30",
        86000
+      ],
+      [
+       "2026-12-31",
+       85000
       ]
      ]
     },
@@ -9799,10 +9799,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       117000
-      ],
-      [
        "2026-12-10",
        116000
       ],
@@ -9856,6 +9852,10 @@
       ],
       [
        "2026-12-30",
+       110000
+      ],
+      [
+       "2026-12-31",
        110000
       ]
      ]
@@ -9922,10 +9922,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       40000
-      ],
-      [
        "2026-12-10",
        40000
       ],
@@ -9979,6 +9975,10 @@
       ],
       [
        "2026-12-30",
+       40000
+      ],
+      [
+       "2026-12-31",
        40000
       ]
      ]
@@ -10045,10 +10045,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       175000
-      ],
-      [
        "2026-12-10",
        176000
       ],
@@ -10103,6 +10099,10 @@
       [
        "2026-12-30",
        183000
+      ],
+      [
+       "2026-12-31",
+       181000
       ]
      ]
     },
@@ -10168,10 +10168,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       111000
-      ],
-      [
        "2026-12-10",
        112000
       ],
@@ -10226,6 +10222,10 @@
       [
        "2026-12-30",
        107000
+      ],
+      [
+       "2026-12-31",
+       105000
       ]
      ]
     },
@@ -10291,10 +10291,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       112000
-      ],
-      [
        "2026-12-10",
        113000
       ],
@@ -10349,6 +10345,10 @@
       [
        "2026-12-30",
        109000
+      ],
+      [
+       "2026-12-31",
+       108000
       ]
      ]
     },
@@ -10414,10 +10414,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       48000
-      ],
-      [
        "2026-12-10",
        48000
       ],
@@ -10471,6 +10467,10 @@
       ],
       [
        "2026-12-30",
+       45000
+      ],
+      [
+       "2026-12-31",
        45000
       ]
      ]
@@ -10537,10 +10537,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       232000
-      ],
-      [
        "2026-12-10",
        235000
       ],
@@ -10594,6 +10590,10 @@
       ],
       [
        "2026-12-30",
+       228000
+      ],
+      [
+       "2026-12-31",
        228000
       ]
      ]
@@ -10660,10 +10660,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       138000
-      ],
-      [
        "2026-12-10",
        135000
       ],
@@ -10718,6 +10714,10 @@
       [
        "2026-12-30",
        132000
+      ],
+      [
+       "2026-12-31",
+       131000
       ]
      ]
     },
@@ -10783,10 +10783,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       213000
-      ],
-      [
        "2026-12-10",
        213000
       ],
@@ -10841,6 +10837,10 @@
       [
        "2026-12-30",
        203000
+      ],
+      [
+       "2026-12-31",
+       201000
       ]
      ]
     },
@@ -10906,10 +10906,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       67000
-      ],
-      [
        "2026-12-10",
        66000
       ],
@@ -10964,6 +10960,10 @@
       [
        "2026-12-30",
        65000
+      ],
+      [
+       "2026-12-31",
+       64000
       ]
      ]
     },
@@ -11029,10 +11029,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       108799000
-      ],
-      [
        "2026-12-10",
        108413000
       ],
@@ -11087,6 +11083,10 @@
       [
        "2026-12-30",
        106553000
+      ],
+      [
+       "2026-12-31",
+       105243000
       ]
      ]
     },
@@ -11152,10 +11152,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       50000
-      ],
-      [
        "2026-12-10",
        49000
       ],
@@ -11210,6 +11206,10 @@
       [
        "2026-12-30",
        51000
+      ],
+      [
+       "2026-12-31",
+       50000
       ]
      ]
     },
@@ -11275,10 +11275,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       633000
-      ],
-      [
        "2026-12-10",
        645000
       ],
@@ -11333,6 +11329,10 @@
       [
        "2026-12-30",
        657000
+      ],
+      [
+       "2026-12-31",
+       658000
       ]
      ]
     },
@@ -11398,10 +11398,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       367000
-      ],
-      [
        "2026-12-10",
        368000
       ],
@@ -11456,6 +11452,10 @@
       [
        "2026-12-30",
        366000
+      ],
+      [
+       "2026-12-31",
+       362000
       ]
      ]
     },
@@ -11521,10 +11521,6 @@
      ],
      "shares": [
       [
-       "2026-12-09",
-       99000
-      ],
-      [
        "2026-12-10",
        97000
       ],
@@ -11578,6 +11574,10 @@
       ],
       [
        "2026-12-30",
+       93000
+      ],
+      [
+       "2026-12-31",
        93000
       ]
      ]
